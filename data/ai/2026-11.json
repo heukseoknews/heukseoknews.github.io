@@ -1,5 +1,205 @@
 [
  {
+  "id": "14272ff625ee0dec",
+  "title": "딥브레인AI, 유해 딥페이크 생성부터 막는다…차단 근거까지 제공하는 ‘악의적 입력 필터’ 개발",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=42946",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-11-30T00:50:16+00:00",
+  "collected_at": "2026-11-30T00:51:18.297874+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "딥페이크"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "995cc6107bcc7fd2",
+  "title": "네이버클라우드, 해군 해양정보에 AI 접목…작전 의사결정부터 조난자 수색구조까지",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=42945",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-11-30T00:45:38+00:00",
+  "collected_at": "2026-11-30T00:51:18.297874+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "정부"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "네이버"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "72998df244e0c911",
+  "title": "잡코리아, 30년 채용 데이터 기반 ‘AI 이력서 에이전트’ 출시…작성부터 진단·재작성까지",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=42944",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-11-30T00:40:01+00:00",
+  "collected_at": "2026-11-30T00:51:18.297874+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "출시"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "611b81df227cf133",
+  "title": "‘저장만 하던 SSD의 반란’…KAIST, AI 연산까지 맡겨 온디바이스 AI 추론 속도 4.06배 높였다",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=42943",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-11-30T00:33:38+00:00",
+  "collected_at": "2026-11-30T00:51:18.297874+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "375c52b43b8fffdd",
+  "title": "[AI리더의 서가] AI 엔지니어를 위한 트랜스포머",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=217873",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-11-30T00:00:00+00:00",
+  "collected_at": "2026-11-30T00:51:18.297874+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "26a524f8bff7907c",
+  "title": "삼성, AI로 의료영상 진단 편차 줄인다…현장진단용 초음파 ‘EVO X10’ 첫 공개",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=42942",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-11-29T23:51:03+00:00",
+  "collected_at": "2026-11-30T00:51:18.297874+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "공개"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "a3fee5fc8afbd731",
+  "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+  "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-11-29T21:54:57+00:00",
+  "collected_at": "2026-11-30T00:51:18.297874+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "8e4bba6cb4448b8e",
+  "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+  "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-11-29T21:29:31+00:00",
+  "collected_at": "2026-11-30T00:51:18.297874+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "9c77eeab8437ce3d",
+  "title": "삼성전자, CES서 첫 휴머노이드 공개…로봇 손에 폴더블 기술",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=217915",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-11-29T21:23:32+00:00",
+  "collected_at": "2026-11-30T00:51:18.297874+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "공개"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "삼성전자"
+  ],
+  "orgs": [
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "352e67ee2ef042a8",
+  "title": "[AI 이슈트렌드] 조희대 탄핵 논란…젠슨 황 복귀에도 증시 출렁",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=217912",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-11-29T20:51:13+00:00",
+  "collected_at": "2026-11-30T00:51:18.297874+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
   "id": "357dfc9cdadffc92",
   "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
   "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
