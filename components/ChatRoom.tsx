@@ -311,7 +311,7 @@ export function Room({ me, be }: { me: string; be: ChatBackend }) {
           return <Fragment key={m.id}>
             {sep && <li className="chatDay" aria-hidden="false"><span>{dayLabel(m.created_at)}</span></li>}
             <li className={'msg' + (mine ? ' mine' : '') + (gone ? ' gone' : '')} data-id={m.id}>
-              <div className="msgHead"><b className="msgWho">{m.author_name}</b>{levels.has(m.user_id) && <RankBadge level={levels.get(m.user_id)!} size={16} />}<time dateTime={m.created_at}>{timeLabel(m.created_at)}</time>
+              <div className="msgHead"><b className="msgWho">{m.author_name}</b>{levels.has(m.user_id) && <RankBadge level={levels.get(m.user_id)!} size={20} />}<time dateTime={m.created_at}>{timeLabel(m.created_at)}</time>
                 {mine && !gone && readLabel(counts.get(m.id), reads) && <span className="msgRead">{readLabel(counts.get(m.id), reads)}</span>}
                 {canDelete(m, admin) && (removing === m.id ? <span className="msgState">지우는 중</span> : confirm === m.id
                   ? <span className="msgConfirm">지울까요? <button type="button" className="msgAct danger" onClick={() => remove(m.id)}>삭제</button><button type="button" className="msgAct" onClick={() => setConfirm(null)}>취소</button></span>

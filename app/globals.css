@@ -453,7 +453,7 @@ button:disabled{cursor:default}
 .expCheck{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px}
 .expCheck .confirm{display:inline-flex;align-items:center;gap:6px}
 .expStreak{font-weight:700;color:var(--text-2)}
-.expSub{margin:18px 0 6px;font-size:var(--fs-16, 1rem)}
+.dataPanel .expSub{margin:16px 0 6px;font-size:var(--fs-16, 1rem)}
 .expLog{list-style:none;margin:0;padding:0}
 .expLog li{display:flex;gap:12px;padding:8px 0;border-top:1px solid var(--line);font-size:var(--fs-14, .9rem)}
 .expLog li span:first-child{color:var(--muted);min-width:64px}
