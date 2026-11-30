@@ -87,7 +87,7 @@ const fake = (reply: { name: string } | { error: NameFail }) => { const calls: s
 
 // ---------- 마이페이지 메뉴: 로그인을 켠 빌드에서만 '계정' ----------
 assert.deepEqual(meMenu(false), ME_MENU, '꺼진 빌드는 지금 그대로');
-assert.deepEqual(meMenu(true).map(m => m.href), ['/me/', '/me/data/', '/me/account/']);
+assert.deepEqual(meMenu(true).map(m => m.href), ['/me/', '/me/data/', '/me/activity/', '/me/account/']);   // 활동(0007)은 로그인을 켠 빌드에서만
 assert.equal(ME_ACCOUNT.label, '계정');
 assert.ok(readFileSync('components/MeShell.tsx', 'utf8').includes("meMenu(AUTH_MODE !== 'off')"));
 const panel = readFileSync('components/AccountPanel.tsx', 'utf8');
