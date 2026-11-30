@@ -119,15 +119,17 @@ begin
   perform private.exp_grant(u, 'zz_test', pg_temp.kst(600, '09:00:00'));
   perform pg_temp.chk((select count(*) from public.exp_daily where user_id = u and day < date '2030-01-01' + 200) = 0, '6-3 400일 지난 하루 합산 행은 지워짐');
 
-  -- ── 7. 레벨 경계(40레벨 = 8직급 × 5단계, 필요 점수 8 + 3×(n−1)) ──
+  -- ── 7. 레벨 경계(40레벨 = 10티어 × 4단계, 필요 점수 8 + 3×(n−1)). 티어·단계 이름은 화면이 레벨 숫자로 붙이므로 서버는 레벨 숫자만 확인 ──
   perform pg_temp.chk(private.exp_level(0) = 1 and private.exp_level(7) = 1 and private.exp_level(8) = 2, '7-1 Lv1→2 는 8점');
-  perform pg_temp.chk(private.exp_level(69) = 5 and private.exp_level(70) = 6, '7-2 기자 1 시작 = 70');
-  perform pg_temp.chk(private.exp_level(214) = 10 and private.exp_level(215) = 11, '7-3 선임기자 1 시작 = 215');
-  perform pg_temp.chk(private.exp_level(434) = 15 and private.exp_level(435) = 16, '7-4 차장 1 시작 = 435');
-  perform pg_temp.chk(private.exp_level(729) = 20 and private.exp_level(730) = 21, '7-5 부장 1 시작 = 730');
-  perform pg_temp.chk(private.exp_level(1099) = 25 and private.exp_level(1100) = 26, '7-6 부국장 1 시작 = 1100');
-  perform pg_temp.chk(private.exp_level(1544) = 30 and private.exp_level(1545) = 31, '7-7 편집국장 1 시작 = 1545');
-  perform pg_temp.chk(private.exp_level(2064) = 35 and private.exp_level(2065) = 36, '7-8 주필 1 시작 = 2065');
+  perform pg_temp.chk(private.exp_level(49) = 4 and private.exp_level(50) = 5, '7-2 브론즈 시작(Lv5) = 50');
+  perform pg_temp.chk(private.exp_level(147) = 8 and private.exp_level(148) = 9, '7-3 실버 시작(Lv9) = 148');
+  perform pg_temp.chk(private.exp_level(293) = 12 and private.exp_level(294) = 13, '7-4 골드 시작(Lv13) = 294');
+  perform pg_temp.chk(private.exp_level(487) = 16 and private.exp_level(488) = 17, '7-5 플래티넘 시작(Lv17) = 488');
+  perform pg_temp.chk(private.exp_level(729) = 20 and private.exp_level(730) = 21, '7-6 에메랄드 시작(Lv21) = 730');
+  perform pg_temp.chk(private.exp_level(1019) = 24 and private.exp_level(1020) = 25, '7-7 다이아몬드 시작(Lv25) = 1020');
+  perform pg_temp.chk(private.exp_level(1357) = 28 and private.exp_level(1358) = 29, '7-8 마스터 시작(Lv29) = 1358');
+  perform pg_temp.chk(private.exp_level(1743) = 32 and private.exp_level(1744) = 33, '7-8b 그랜드마스터 시작(Lv33) = 1744');
+  perform pg_temp.chk(private.exp_level(2177) = 36 and private.exp_level(2178) = 37, '7-8c 챌린저 시작(Lv37) = 2178');
   perform pg_temp.chk(private.exp_level(2534) = 39 and private.exp_level(2535) = 40 and private.exp_level(1000000) = 40, '7-9 최고 Lv40 = 2535, 이후 점수는 쌓여도 레벨 그대로');
   perform pg_temp.chk((select next_exp is null and floor_exp = 2535 from private.exp_level_info(5000)), '7-10 최고 레벨은 다음 단계 없음');
 
