@@ -1,21 +1,22 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import {
-  EMPTY_CHECKIN, EXP_CONFIG, EXP_KINDS, RANKS, type CheckinState, checkedToday, checkinAt, expFailOf, floorOf, kstDay, levelInfo, maxLevel, needFor,
-  parseExpMe, parseLevels, rankOf, shownStreak,
+  EMPTY_CHECKIN, EXP_CONFIG, EXP_KINDS, TIERS, type CheckinState, checkedToday, checkinAt, expFailOf, floorOf, kstDay, levelInfo, maxLevel, needFor,
+  parseExpMe, parseLevels, shownStreak, tierOf,
 } from '../lib/exp.ts';
 import { ME_ACTIVITY, ME_MENU, meMenu } from '../lib/me.ts';
 import { LOGIN_NOTE } from '../lib/feedback.ts';
 
 // ---------- 레벨: 설정과 경계값 ----------
 assert.equal(maxLevel(), 40);
-assert.equal(RANKS.length, EXP_CONFIG.ranks);
-assert.deepEqual([...RANKS], ['수습기자', '기자', '선임기자', '차장', '부장', '부국장', '편집국장', '주필']);
+assert.equal(TIERS.length, EXP_CONFIG.tiers);
+assert.equal(EXP_CONFIG.tiers * EXP_CONFIG.steps, 40);
+assert.deepEqual([...TIERS], ['아이언', '브론즈', '실버', '골드', '플래티넘', '에메랄드', '다이아몬드', '마스터', '그랜드마스터', '챌린저']);
 assert.equal(needFor(1), 8);       // 1 → 2
 assert.equal(needFor(2), 11);
 assert.equal(needFor(39), 8 + 3 * 38);
-// 직급 시작 레벨의 누적 점수(사양)
-const STARTS: [number, number][] = [[1, 0], [6, 70], [11, 215], [16, 435], [21, 730], [26, 1100], [31, 1545], [36, 2065], [40, 2535]];
+// 티어 시작 레벨의 누적 점수(사양): 브론즈 50 · 실버 148 · 골드 294 · 플래티넘 488 · 에메랄드 730 · 다이아몬드 1,020 · 마스터 1,358 · 그랜드마스터 1,744 · 챌린저 2,178 · 최고 2,535
+const STARTS: [number, number][] = [[1, 0], [5, 50], [9, 148], [13, 294], [17, 488], [21, 730], [25, 1020], [29, 1358], [33, 1744], [37, 2178], [40, 2535]];
 for (const [lv, pts] of STARTS) {
   assert.equal(floorOf(lv), pts, `floorOf(${lv})`);
   assert.equal(levelInfo(pts).level, lv, `${pts}점 → Lv${lv}`);
@@ -26,28 +27,37 @@ let acc = 0; for (let n = 1; n < 40; n++) { assert.equal(floorOf(n), acc); acc +
 assert.equal(levelInfo(0).level, 1); assert.equal(levelInfo(7).level, 1); assert.equal(levelInfo(8).level, 2);
 // 최고 레벨 이후: 점수가 쌓여도 레벨 그대로, 다음 단계 없음, 진행 막대 가득
 const top = levelInfo(1_000_000);
-assert.equal(top.level, 40); assert.equal(top.next, null); assert.equal(top.progress, 1); assert.equal(top.max, true); assert.equal(top.label, '주필 5');
+assert.equal(top.level, 40); assert.equal(top.next, null); assert.equal(top.progress, 1); assert.equal(top.max, true); assert.equal(top.label, '챌린저 I');
 // 진행률
 assert.equal(levelInfo(0).progress, 0); assert.equal(levelInfo(4).progress, 0.5); assert.deepEqual([levelInfo(8).floor, levelInfo(8).next], [8, 19]);
 // 음수·소수·NaN 은 0점
 assert.equal(levelInfo(-5).level, 1); assert.equal(levelInfo(NaN).level, 1);
 
-// ---------- 직급·단계 표시 ----------
-assert.equal(rankOf(1).label, '수습기자 1'); assert.equal(rankOf(5).label, '수습기자 5'); assert.equal(rankOf(6).label, '기자 1');
-assert.equal(rankOf(8).label, '기자 3'); assert.equal(rankOf(40).label, '주필 5'); assert.equal(rankOf(41).label, '주필 5'); assert.equal(rankOf(0).label, '수습기자 1');
-assert.deepEqual([rankOf(10).rankIndex, rankOf(10).tier, rankOf(11).rankIndex, rankOf(11).tier], [1, 5, 2, 1]);   // 5 다음은 다음 직급의 1
+// ---------- 티어·단계 표시(로마 숫자 IV → I) ----------
+const L = (lv: number) => tierOf(lv).label;
+assert.equal(L(1), '아이언 IV'); assert.equal(L(2), '아이언 III'); assert.equal(L(3), '아이언 II'); assert.equal(L(4), '아이언 I');
+assert.equal(L(5), '브론즈 IV'); assert.equal(L(8), '브론즈 I'); assert.equal(L(9), '실버 IV');
+assert.equal(L(16), '골드 I'); assert.equal(L(36), '그랜드마스터 I'); assert.equal(L(37), '챌린저 IV'); assert.equal(L(40), '챌린저 I');
+assert.equal(L(41), '챌린저 I'); assert.equal(L(0), '아이언 IV');                        // 범위 밖은 끝으로
+assert.deepEqual([tierOf(8).tierIndex, tierOf(8).roman, tierOf(9).tierIndex, tierOf(9).roman], [1, 'I', 2, 'IV']);   // I 다음은 다음 티어의 IV
+// 레벨 1~40 전부: 티어는 4레벨마다 바뀌고 단계는 IV, III, II, I 순서
+const romans = ['IV', 'III', 'II', 'I'];
+for (let lv = 1; lv <= 40; lv++) { const t = tierOf(lv); assert.equal(t.tierIndex, Math.floor((lv - 1) / 4)); assert.equal(t.roman, romans[(lv - 1) % 4]); assert.equal(t.tier, TIERS[t.tierIndex]); }
 
 // ---------- 설정 한 곳으로 바꿀 수 있다 ----------
-const small = { base: 10, step: 0, ranks: 2, tiers: 2, streakEvery: 3 };
+const small = { base: 10, step: 0, tiers: 2, steps: 2, streakEvery: 3 };
 assert.equal(maxLevel(small), 4);
 assert.equal(levelInfo(29, small).level, 3); assert.equal(levelInfo(30, small).level, 4); assert.equal(levelInfo(999, small).level, 4);
-assert.equal(rankOf(3, small).label, '기자 1');
+assert.equal(tierOf(3, small).label, '브론즈 II');   // 단계 수 2: 첫 레벨 II, 마지막 I
 
 // ---------- 서버 설정(SQL 시드)과 이 파일의 설정이 같다 ----------
 const sql = readFileSync(new URL('../supabase/migrations/0007_exp.sql', import.meta.url), 'utf8');
 const seed = (key: string) => Number(new RegExp(`\\('${key}', (\\d+)\\)`).exec(sql)?.[1]);
 assert.equal(seed('level_base'), EXP_CONFIG.base); assert.equal(seed('level_step'), EXP_CONFIG.step);
-assert.equal(seed('ranks'), EXP_CONFIG.ranks); assert.equal(seed('tiers'), EXP_CONFIG.tiers); assert.equal(seed('streak_every'), EXP_CONFIG.streakEvery);
+// 서버는 ranks × tiers(= 최고 레벨)만 쓴다. 화면의 티어 수 × 단계 수와 곱이 같아야 한다(서버 시드 8×5 는 예전 직급 값, 곱 40)
+assert.equal(seed('ranks') * seed('tiers'), maxLevel()); assert.equal(seed('streak_every'), EXP_CONFIG.streakEvery);
+assert.ok(/maxlv int := private\.exp_setting\('ranks'\) \* private\.exp_setting\('tiers'\)/.test(sql), '서버에서 ranks·tiers 는 최고 레벨 계산에만 쓰임');
+assert.equal((sql.match(/exp_setting\('(ranks|tiers)'\)/g) ?? []).length, 2);
 for (const [kind, k] of Object.entries(EXP_KINDS)) {
   const m = new RegExp(`\\('${kind}', (\\d+), (\\d+)\\)`).exec(sql);
   assert.ok(m, `${kind} 시드`); assert.deepEqual([Number(m![1]), Number(m![2])], [k.points, k.dailyCap], kind);

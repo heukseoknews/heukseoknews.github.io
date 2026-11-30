@@ -13,7 +13,7 @@ type Phase = { s: 'loading' } | { s: 'ready'; me: ExpMe } | { s: 'fail'; why: Ex
 
 const dayText = (d: string) => `${Number(d.slice(5, 7))}월 ${Number(d.slice(8, 10))}일`;
 
-/** 마이페이지 → 활동: 직급·단계, 다음 단계까지 진행 막대, 오늘 출석 버튼, 연속 출석일, 최근 적립 내역. 정확한 점수는 본인에게만 보인다.
+/** 마이페이지 → 활동: 티어·단계, 다음 단계까지 진행 막대, 오늘 출석 버튼, 연속 출석일, 최근 적립 내역. 정확한 점수는 본인에게만 보인다.
  *  버튼 상태와 연속일은 서버 응답(exp_me·exp_checkin)이 정한다. 화면은 점수·날짜·시각을 보내지 않는다.
  *  서버 함수가 아직 없으면(SQL 적용 전) '준비 중' 한 줄만 보인다. 로그인을 켠 빌드에서만 메뉴가 보인다. */
 export default function ActivityPanel() {
@@ -78,10 +78,9 @@ export default function ActivityPanel() {
     <h2 id="exp-title">활동</h2>
     <div className="expRank">
       <RankBadge level={lv.level} size={44} showTier={false} />
-      <div><b className="expLabel">{lv.label}</b><span className="expTotal">누적 {me.total.toLocaleString()}점</span></div>
+      <div><b className="expLabel">{lv.label}</b><span className="expTotal">누적 {me.total.toLocaleString()}점{lv.max ? ' · 최고 티어' : ` · 다음 단계까지 ${(me.next! - me.total).toLocaleString()}점`}</span></div>
     </div>
     <div className="expBar" role="progressbar" aria-label="다음 단계까지" aria-valuemin={0} aria-valuemax={100} aria-valuenow={pct}><span style={{ width: `${pct}%` }} /></div>
-    <p className="expNext">{lv.max ? '최고 직급입니다.' : `다음 단계까지 ${(me.next! - me.total).toLocaleString()}점`}</p>
     <div className="expCheck">
       <button type="button" className="confirm" onClick={checkin} disabled={busy || me.checkedToday}><CalendarCheck size={16} aria-hidden="true" /> {me.checkedToday ? '오늘 출석 완료' : busy ? '출석 중…' : '오늘 출석'}</button>
       <span className="expStreak">연속 출석 {me.streak.toLocaleString()}일</span>

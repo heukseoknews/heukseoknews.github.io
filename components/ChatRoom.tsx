@@ -68,7 +68,7 @@ export function Room({ me, be }: { me: string; be: ChatBackend }) {
   const [reads, setReads] = useState<ReadsState>('unknown');
   const [counts, setCounts] = useState<Map<number, number>>(() => new Map());
   const [newTick, setNewTick] = useState(0);   // 새 글이 들어옴 → 잠시 뒤 읽음 수 다시 가져오기
-  // 글쓴이 직급 로고(0007): 공개 조회는 레벨만 돌려준다. 서버에 함수가 없거나 실패하면 로고만 빠지고 채팅은 그대로
+  // 글쓴이 티어 로고(0007): 공개 조회는 레벨만 돌려준다. 서버에 함수가 없거나 실패하면 로고만 빠지고 채팅은 그대로
   const [levels, setLevels] = useState<Map<string, number>>(() => new Map());
   const asked = useRef<Set<string>>(new Set());
   useEffect(() => {

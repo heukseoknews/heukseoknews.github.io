@@ -3,9 +3,11 @@
  *  EXP_CONFIG·EXP_KINDS 는 0007 의 시드값과 같아야 한다(tests/exp.test.ts 가 SQL 파일과 비교한다).
  *  EXP·레벨은 순위·★·섞은 점수·피드백·라벨과 무관하다. 어떤 점수 계산에도 쓰지 않는다(사양: docs/gamification.md). */
 
-/** 레벨 설정(한 곳). 서버 private.exp_settings 와 같은 값 */
-export const EXP_CONFIG = { base: 8, step: 3, ranks: 8, tiers: 5, streakEvery: 7 } as const;
-export type ExpConfig = { base: number; step: number; ranks: number; tiers: number; streakEvery: number };
+/** 레벨 설정(한 곳). base·step·streakEvery 는 서버 private.exp_settings 와 같은 값이어야 한다.
+ *  tiers(티어 수)·steps(티어당 단계 수)는 화면의 이름 붙이기에만 쓴다. 서버는 둘의 곱(최고 레벨 40)만 쓴다 — 서버 시드의 ranks 8 × tiers 5 는
+ *  1차 사양(직급 8×5)의 값이고 곱이 같아 그대로 둔다(docs/gamification.md 3장). */
+export const EXP_CONFIG = { base: 8, step: 3, tiers: 10, steps: 4, streakEvery: 7 } as const;
+export type ExpConfig = { base: number; step: number; tiers: number; steps: number; streakEvery: number };
 
 /** 적립 종류별 점수·하루 한도. 서버 private.exp_kinds 와 같은 값(2·3단계는 여기에 종류만 더한다) */
 export const EXP_KINDS: Record<string, { points: number; dailyCap: number; label: string }> = {
@@ -14,29 +16,32 @@ export const EXP_KINDS: Record<string, { points: number; dailyCap: number; label
 };
 export const kindLabel = (kind: string) => EXP_KINDS[kind]?.label ?? '활동';
 
-/** 직급(낮은 순). 표시는 '기자 3' 처럼 직급 + 단계 숫자 */
-export const RANKS = ['수습기자', '기자', '선임기자', '차장', '부장', '부국장', '편집국장', '주필'] as const;
+/** 티어(낮은 순). 표시는 '골드 III' 처럼 티어 이름 + 로마 숫자 단계 */
+export const TIERS = ['아이언', '브론즈', '실버', '골드', '플래티넘', '에메랄드', '다이아몬드', '마스터', '그랜드마스터', '챌린저'] as const;
+/** 티어 안에서 첫 레벨이 맨 앞(IV), 마지막이 I. 단계 수가 4보다 크면 앞쪽은 숫자로 보인다 */
+const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
 
-export const maxLevel = (c: ExpConfig = EXP_CONFIG) => c.ranks * c.tiers;
+export const maxLevel = (c: ExpConfig = EXP_CONFIG) => c.tiers * c.steps;
 /** 레벨 n → n+1 에 필요한 점수 */
 export const needFor = (n: number, c: ExpConfig = EXP_CONFIG) => c.base + c.step * (n - 1);
 /** 레벨 n 에 도달하는 누적 점수(Lv1 = 0) */
 export const floorOf = (n: number, c: ExpConfig = EXP_CONFIG) => c.base * (n - 1) + (c.step * (n - 1) * (n - 2)) / 2;
 
 export type LevelView = {
-  level: number; rankIndex: number; rank: string; tier: number; label: string;
+  level: number; tierIndex: number; tier: string; roman: string; label: string;
   floor: number; next: number | null;   // 이 레벨 시작 누적 점수 · 다음 레벨 시작 누적 점수(최고 레벨이면 null)
   progress: number;                      // 0~1(최고 레벨이면 1)
   max: boolean;
 };
 
-/** 레벨 → 직급·단계. 직급 이름은 RANKS 에 없는 직급 수(설정을 늘린 경우)면 '직급 N' */
-export function rankOf(level: number, c: ExpConfig = EXP_CONFIG): { rankIndex: number; rank: string; tier: number; label: string } {
+/** 레벨 → 티어·단계. 티어 이름이 TIERS 에 없는 티어 수(설정을 늘린 경우)면 '티어 N'. 단계는 티어 안에서 IV(첫 레벨)→I(마지막) */
+export function tierOf(level: number, c: ExpConfig = EXP_CONFIG): { tierIndex: number; tier: string; roman: string; label: string } {
   const lv = Math.min(Math.max(Math.floor(level) || 1, 1), maxLevel(c));
-  const rankIndex = Math.floor((lv - 1) / c.tiers);
-  const tier = ((lv - 1) % c.tiers) + 1;
-  const rank = RANKS[rankIndex] ?? `직급 ${rankIndex + 1}`;
-  return { rankIndex, rank, tier, label: `${rank} ${tier}` };
+  const tierIndex = Math.floor((lv - 1) / c.steps);
+  const pos = (lv - 1) % c.steps;                       // 0 = 첫 레벨
+  const roman = ROMAN[c.steps - 1 - pos] ?? String(c.steps - pos);
+  const tier = TIERS[tierIndex] ?? `티어 ${tierIndex + 1}`;
+  return { tierIndex, tier, roman, label: `${tier} ${roman}` };
 }
 
 /** 누적 점수 → 레벨 정보. 최고 레벨 이후에도 점수는 쌓이지만 레벨은 오르지 않는다 */
@@ -47,7 +52,7 @@ export function levelInfo(total: number, c: ExpConfig = EXP_CONFIG): LevelView {
   while (lv < top && t >= floor + need) { floor += need; lv++; need = needFor(lv, c); }
   const max = lv >= top;
   const next = max ? null : floor + need;
-  return { level: lv, ...rankOf(lv, c), floor, next, progress: max ? 1 : (t - floor) / (next! - floor), max };
+  return { level: lv, ...tierOf(lv, c), floor, next, progress: max ? 1 : (t - floor) / (next! - floor), max };
 }
 
 // ───────── 한국 날짜와 출석 규칙의 참조 구현 ─────────
