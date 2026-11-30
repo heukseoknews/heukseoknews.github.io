@@ -7,6 +7,8 @@ export const SIGNALS: FbSignal[] = ['irrelevant', 'useful'];
 export const SIGNAL_LABEL: Record<FbSignal, string> = { irrelevant: '관련 없음', useful: '도움 됨' };
 /** 버튼 툴팁·로그인 화면 카드 아래 한 줄 */
 export const FEEDBACK_NOTE = '북마크·읽음 기록·기사 피드백은 계정에 저장돼요';
+/** 로그인 카드 문구(활동 점수 0007) */
+export const LOGIN_NOTE = `${FEEDBACK_NOTE}. 활동 점수도 계정에 저장돼요`;
 export const FAIL_TEXT = '피드백을 저장하지 못했습니다. 잠시 뒤 다시 눌러 주세요.';
 export const isSignal = (v: unknown): v is FbSignal => v === 'irrelevant' || v === 'useful';
 

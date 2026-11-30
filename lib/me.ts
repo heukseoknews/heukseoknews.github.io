@@ -9,7 +9,9 @@ export const ME_MENU: MeMenuItem[] = [
 ];
 /** 로그인을 켠 빌드에서만 더하는 메뉴(표시 이름 바꾸기). 꺼진 빌드의 마이페이지는 지금 그대로 */
 export const ME_ACCOUNT: MeMenuItem = { href: '/me/account/', label: '계정' };
-export const meMenu = (authOn: boolean): MeMenuItem[] => authOn ? [...ME_MENU, ME_ACCOUNT] : ME_MENU;
+/** 로그인을 켠 빌드에서만 더하는 메뉴(활동 점수·등급, 0007) */
+export const ME_ACTIVITY: MeMenuItem = { href: '/me/activity/', label: '활동' };
+export const meMenu = (authOn: boolean): MeMenuItem[] => authOn ? [...ME_MENU, ME_ACTIVITY, ME_ACCOUNT] : ME_MENU;
 export const ME_HOME = '/me/';
 /** 마지막으로 본 마이페이지 채널(이 브라우저) */
 export const ME_CHANNEL_KEY = 'heukseok-me-channel';

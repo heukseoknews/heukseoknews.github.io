@@ -261,6 +261,8 @@ export interface ChatBackend {
   markRead(lastId: number): Promise<number>;
   /** 글별 읽음 수(0004). 삭제된 글은 빠진다 */
   readCounts(ids: number[]): Promise<{ id: number; read_count: number }[]>;
+  /** 글쓴이의 레벨(0007, 공개 조회 — 레벨만). 없거나 서버에 함수가 없으면 로고를 숨긴다 */
+  levels?(userIds: string[]): Promise<Map<string, number>>;
   /** 실시간 연결. 끊기면 스스로 다시 붙고 onState('live') 를 다시 부른다. 돌려준 함수로 닫는다 */
   subscribe(onEvent: (e: ChatEvent) => void, onState: (s: LinkState) => void): () => void;
 }

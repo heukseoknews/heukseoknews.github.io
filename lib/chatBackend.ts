@@ -4,6 +4,7 @@
  *  콘솔에는 상태·코드만 남긴다(본문·토큰은 넣지 않는다). 서버가 무응답이면 15초 뒤 'network' 로 실패시킨다. */
 import type { RealtimeChannel } from '@supabase/supabase-js';
 import { client } from './authBackend';
+import { parseLevels } from './exp';
 import { type ChatBackend, ChatError, type ChatMessage, chatFailOf, isAdminValue, toMessage } from './chat';
 
 const TIMEOUT_MS = 15_000;
@@ -56,6 +57,13 @@ export const supabaseChat: ChatBackend = {
       const { data, error, status } = await (await client()).rpc('chat_read_counts', { p_ids: ids }).abortSignal(signal);
       if (error) fail('readCounts', status, error);
       return ((data ?? []) as { id: unknown; read_count: unknown }[]).map(r => ({ id: Number(r.id), read_count: Number(r.read_count) }));
+    });
+  },
+  levels(userIds) {
+    return withTimeout(async signal => {
+      const { data, error, status } = await (await client()).rpc('member_levels', { p_ids: userIds.slice(0, 200) }).abortSignal(signal);
+      if (error) fail('levels', status, error);
+      return parseLevels(data);
     });
   },
   async isAdmin(userId) {

@@ -15,6 +15,7 @@ import {
 import { supabaseChat } from '../lib/chatBackend';
 import { channelColors } from './channelLook';
 import ChatAttach from './ChatAttach';
+import RankBadge from './RankBadge';
 import { notifyChatRead } from '../lib/chatUnread';
 
 /** /chat/ 화면의 상태 분기: 로그인 꺼진 빌드·로그아웃·확인 전 → 방(Room). 실제 방은 로그인 + 비밀번호 변경 끝난 사용자만. */
@@ -67,6 +68,24 @@ export function Room({ me, be }: { me: string; be: ChatBackend }) {
   const [reads, setReads] = useState<ReadsState>('unknown');
   const [counts, setCounts] = useState<Map<number, number>>(() => new Map());
   const [newTick, setNewTick] = useState(0);   // 새 글이 들어옴 → 잠시 뒤 읽음 수 다시 가져오기
+  // 글쓴이 직급 로고(0007): 공개 조회는 레벨만 돌려준다. 서버에 함수가 없거나 실패하면 로고만 빠지고 채팅은 그대로
+  const [levels, setLevels] = useState<Map<string, number>>(() => new Map());
+  const asked = useRef<Set<string>>(new Set());
+  useEffect(() => {
+    if (phase !== 'ready' || !be.levels) return;
+    const need = [...new Set(msgs.map(m => m.user_id))].filter(id => !asked.current.has(id));
+    if (!need.length) return;
+    need.forEach(id => asked.current.add(id));
+    (async () => {
+      for (let i = 0; i < need.length; i += 200) {
+        const part = need.slice(i, i + 200);
+        try {
+          const r = await be.levels!(part);
+          setLevels(cur => { const n = new Map(cur); r.forEach((v, k) => n.set(k, v)); return n; });
+        } catch { part.forEach(id => asked.current.delete(id)); }   // 다음에 새 글이 들어올 때 다시 시도
+      }
+    })();
+  }, [msgs, phase, be]);
   const readsRef = useRef(reads); readsRef.current = reads;
   const phaseRef = useRef(phase); phaseRef.current = phase;
   const mark = useRef<{ sent: number; at: number; timer: ReturnType<typeof setTimeout> | null }>({ sent: 0, at: 0, timer: null });
@@ -292,7 +311,7 @@ export function Room({ me, be }: { me: string; be: ChatBackend }) {
           return <Fragment key={m.id}>
             {sep && <li className="chatDay" aria-hidden="false"><span>{dayLabel(m.created_at)}</span></li>}
             <li className={'msg' + (mine ? ' mine' : '') + (gone ? ' gone' : '')} data-id={m.id}>
-              <div className="msgHead"><b className="msgWho">{m.author_name}</b><time dateTime={m.created_at}>{timeLabel(m.created_at)}</time>
+              <div className="msgHead"><b className="msgWho">{m.author_name}</b>{levels.has(m.user_id) && <RankBadge level={levels.get(m.user_id)!} size={16} />}<time dateTime={m.created_at}>{timeLabel(m.created_at)}</time>
                 {mine && !gone && readLabel(counts.get(m.id), reads) && <span className="msgRead">{readLabel(counts.get(m.id), reads)}</span>}
                 {canDelete(m, admin) && (removing === m.id ? <span className="msgState">지우는 중</span> : confirm === m.id
                   ? <span className="msgConfirm">지울까요? <button type="button" className="msgAct danger" onClick={() => remove(m.id)}>삭제</button><button type="button" className="msgAct" onClick={() => setConfirm(null)}>취소</button></span>
