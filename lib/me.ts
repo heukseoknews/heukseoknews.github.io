@@ -13,6 +13,9 @@ export const ME_ACCOUNT: MeMenuItem = { href: '/me/account/', label: '계정' };
 export const ME_ACTIVITY: MeMenuItem = { href: '/me/activity/', label: '활동' };
 export const meMenu = (authOn: boolean): MeMenuItem[] => authOn ? [...ME_MENU, ME_ACTIVITY, ME_ACCOUNT] : ME_MENU;
 export const ME_HOME = '/me/';
+/** 채널별 정보를 보여 주는 탭(내 북마크·내 데이터)만 채널 칩을 보인다. 활동·계정은 채널과 무관하므로 칩을 숨긴다(선택한 채널은 그대로 유지). */
+export const CHANNEL_TABS: string[] = [ME_MENU[0].href, ME_MENU[1].href];
+export const meNeedsChannel = (pathname: string): boolean => CHANNEL_TABS.includes(pathname.endsWith('/') ? pathname : pathname + '/');
 /** 마지막으로 본 마이페이지 채널(이 브라우저) */
 export const ME_CHANNEL_KEY = 'heukseok-me-channel';
 

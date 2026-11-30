@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
-import { ME_MENU, dataHref, meChannels, meHref, pickChannel } from '../lib/me.ts';
+import { ME_ACCOUNT, ME_ACTIVITY, ME_MENU, dataHref, meChannels, meHref, meMenu, meNeedsChannel, pickChannel } from '../lib/me.ts';
+import { readFileSync } from 'node:fs';
 import { EMPTY_FILTERS, activeCount, groupByCategory, matches, sortBookmarks } from '../lib/myBookmarks.ts';
 import { type Bookmark, addBookmark, createGroup, deleteGroup, liveBookmarks, updateBookmark } from '../lib/bookmarks.ts';
 import { EMPTY_STATE, type UserState } from '../lib/userState.ts';
@@ -15,6 +16,25 @@ assert.equal(pickChannel('finance', 'ai', ['insurance', 'ai']), 'ai');       // 
 assert.equal(pickChannel(null, 'nope', ['insurance', 'ai']), 'insurance');
 assert.equal(meHref('/me/', 'ai'), '/me/?ch=ai');
 assert.equal(dataHref('insurance'), '/me/data/?ch=insurance');
+
+// ---------- 채널 칩: 채널별 정보(내 북마크·내 데이터)에서만 보인다 ----------
+assert.equal(meNeedsChannel('/me/'), true);
+assert.equal(meNeedsChannel('/me'), true);
+assert.equal(meNeedsChannel('/me/data/'), true);
+assert.equal(meNeedsChannel('/me/data'), true);
+assert.equal(meNeedsChannel(ME_ACTIVITY.href), false);     // 활동 점수는 채널과 무관
+assert.equal(meNeedsChannel('/me/activity'), false);
+assert.equal(meNeedsChannel(ME_ACCOUNT.href), false);      // 계정(표시 이름·비밀번호)도 채널과 무관
+// 메뉴의 모든 탭이 칩 여부를 정해 둔다: 새 탭을 더하면 이 목록도 고쳐야 한다
+assert.deepEqual(meMenu(true).map(m => [m.label, meNeedsChannel(m.href)]), [['내 북마크', true], ['내 데이터', true], ['활동', false], ['계정', false]]);
+// 칩을 숨겨도 선택한 채널은 유지된다: 메뉴 링크는 항상 ?ch= 를 달고(meHref), 선택은 MeShell 상태·마지막 채널(localStorage)에 남아 칩이 없는 탭에서도 바뀌지 않는다
+for (const m of meMenu(true)) assert.equal(meHref(m.href, 'ai'), `${m.href}?ch=ai`);
+assert.equal(pickChannel(new URLSearchParams('ch=ai').get('ch'), 'finance', ['insurance', 'ai', 'finance']), 'ai');   // 활동 탭 → 내 북마크 탭: ?ch=ai 그대로
+assert.equal(pickChannel(null, 'ai', ['insurance', 'ai', 'finance']), 'ai');                                      // ?ch= 없이 돌아와도 마지막 채널
+const shell = readFileSync(new URL('../components/MeShell.tsx', import.meta.url), 'utf8');
+assert.ok(shell.includes('LIST.length > 1 && meNeedsChannel(pathname) && <div className="meChannels"'), '칩 줄은 채널별 탭에서만 그린다');
+assert.ok(shell.includes('<Fragment key={slug}>{children}</Fragment>') && shell.includes('meHref(m.href, cur)'), '채널 상태는 칩과 무관하게 유지하고 메뉴 링크에 싣는다');
+assert.ok(shell.includes("localStorage.setItem(ME_CHANNEL_KEY, s)"), '고른 채널은 칩을 누를 때 기억된다');
 
 // ---------- 걸러내기 ----------
 const art = (id: string, x: Partial<Article> = {}): Article => ({ id, title: `제목 ${id}`, url: `https://x/${id}`, source: '한국경제', source_type: 'media', published_at: '2026-11-10T00:00:00+00:00', collected_at: '2026-11-10T00:00:00+00:00', category: '손해보험', tags: [], score: 3, feed_name: '', companies: [], orgs: [], ...x });

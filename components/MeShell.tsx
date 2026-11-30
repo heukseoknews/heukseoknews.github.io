@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { ChannelProvider } from '../lib/channelContext';
 import { CHANNELS, getChannel } from '../lib/channels';
-import { ME_CHANNEL_KEY, meChannels, meHref, meMenu, pickChannel } from '../lib/me';
+import { ME_CHANNEL_KEY, meChannels, meHref, meMenu, meNeedsChannel, pickChannel } from '../lib/me';
 import { AUTH_MODE } from '../lib/authConfig';
 import { activeUserId, storeFor } from '../lib/storage';
 import { summarize } from '../lib/userState';
@@ -65,7 +65,7 @@ export default function MeShell({ children }: { children: React.ReactNode }) {
         const on = norm(pathname) === m.href;
         return <li key={m.href}><Link href={meHref(m.href, cur)} aria-current={on ? 'page' : undefined} className={on ? 'on' : ''}>{m.label}</Link></li>;
       })}</ul></nav>
-      {LIST.length > 1 && <div className="meChannels" role="group" aria-label="채널">{LIST.map(s => {
+      {LIST.length > 1 && meNeedsChannel(pathname) && <div className="meChannels" role="group" aria-label="채널">{LIST.map(s => {
         const c = getChannel(s)!;
         return <button key={s} type="button" className={'meCh' + (s === cur ? ' on' : '')} aria-pressed={s === cur} onClick={() => choose(s)}>
           <ChannelIcon slug={s} size={16} />{c.name}{counts[s] !== undefined && <span className="count">{counts[s].toLocaleString()}</span>}
