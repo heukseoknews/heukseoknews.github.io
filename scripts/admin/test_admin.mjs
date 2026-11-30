@@ -8,6 +8,7 @@ import { ApiError, REPO_ROOT, fmtKst, insideRepo, loadSecretKey, makeApi, makeOu
 import { cmdCheck, cmdCreate, cmdList, cmdResetPassword, cmdSetDisabled } from './commands.mjs';
 import { main as usersMain } from './users.mjs';
 import { main as verifyMain, runVerify, STEPS, TEST_IDS } from './verify.mjs';
+import { exportFile as expFile, pseudonymize as expPseudo, run as runExp, stats as expStats } from './exp.mjs';
 import { DEFAULT_OUT, exportFile, fetchAll, pseudonymize, run as runFeedback, stats as fbStats } from './feedback.mjs';
 
 const FAKE_KEY = ['sb', 'secret', 'x'.repeat(10) + 'TESTONLY' + 'y'.repeat(10)].join('_');   // 가짜(실제 키 아님)
@@ -253,19 +254,20 @@ await t('main', async () => {
 
 // ── verify --apply 흐름(가짜 서버). 실제 Auth 서버처럼 트리거가 볼 때 app_metadata 가 아직 비어 있다(표시 이름 null) ──
 function fakeVerifyServer(opt = {}) {
-  const users = [], profiles = [], sec = [], states = [], chats = [], reads = [], fbs = [], rpcLog = [], secrets = [];
+  const users = [], profiles = [], sec = [], states = [], chats = [], reads = [], fbs = [], exps = [], rpcLog = [], secrets = [];
   let n = 0;
   const E = (s, c, m = '') => new ApiError(s, c, m);
   const own = (arr, id) => arr.find(r => r.user_id === id);
   const qv = (q, k) => (new RegExp(`${k}=eq\\.([^&]+)`).exec(q || '') || [])[1];
   const tableOf = t => {
     if (t === 'article_feedback' && opt.noFeedbackTable) throw E(404, 'PGRST205', 'Could not find the table');
-    return { profiles, account_security: sec, user_state: states, chat_messages: chats, chat_reads: reads, article_feedback: fbs }[t];
+    if (t === 'exp_totals' && opt.noExpTable) throw E(404, 'PGRST205', 'Could not find the table');
+    return { profiles, account_security: sec, user_state: states, chat_messages: chats, chat_reads: reads, article_feedback: fbs, exp_totals: exps }[t];
   };
   const onPassword = id => { const s = own(sec, id); s.must_change_password = s.reset_pending; s.reset_pending = false; };   // 0001 on_auth_password_changed
   const admin = {
     listUsers: async () => ({ users: users.map(u => ({ id: u.id, email: u.email })) }),
-    deleteUser: async id => { for (const arr of [users, profiles, sec, states, ...(opt.noChatCascade ? [] : [chats]), ...(opt.noReadsCascade ? [] : [reads]), ...(opt.noFeedbackCascade ? [] : [fbs])]) for (let i = arr.length - 1; i >= 0; i--) if ((arr[i].user_id ?? arr[i].id) === id) arr.splice(i, 1); return {}; },
+    deleteUser: async id => { for (const arr of [users, profiles, sec, states, ...(opt.noChatCascade ? [] : [chats]), ...(opt.noReadsCascade ? [] : [reads]), ...(opt.noFeedbackCascade ? [] : [fbs]), ...(opt.noExpCascade ? [] : [exps])]) for (let i = arr.length - 1; i >= 0; i--) if ((arr[i].user_id ?? arr[i].id) === id) arr.splice(i, 1); return {}; },
     createUser: async b => {
       const id = `v${++n}`, lid = b.email.split('@')[0];
       secrets.push(b.password);
@@ -360,6 +362,28 @@ function fakeVerifyServer(opt = {}) {
       markRead(id, m.id);
       return { id: m.id, created_at: m.created_at, author_name: m.author_name };
     };
+    // 0007 활동 점수(같은 규칙의 간이판): anon 실행 권한 없음, 비밀번호 변경 전 not_allowed, 날짜는 서버 시계(한국), 시각 인자 거절, 공개 조회는 (user_id, level) 만
+    const kst = () => new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 10);
+    const levelOf = t => { let lv = 1, floor = 0, need = 8; while (lv < 40 && t >= floor + need) { floor += need; lv++; need = 8 + 3 * (lv - 1); } return lv; };
+    const expState = r => ({ total: r.total, level: levelOf(r.total), floor: 0, next: null, streak: r.streak, checked_today: r.last_checkin === kst(), today: kst(), recent: [] });
+    const expRpc = (fn, args) => {
+      if (opt.noExpFns) throw E(404, 'PGRST202', 'Could not find the function');
+      if (!id) throw E(401, '42501', 'permission denied for function ' + fn);
+      if (!ready()) throw E(403, 'PT403', 'not_allowed');
+      if (fn !== 'member_levels' && Object.keys(args).length) throw E(404, 'PGRST202', 'Could not find the function');
+      if (fn === 'member_levels') {
+        const ids = args.p_ids || [];
+        if (ids.length > 200) throw E(422, 'PT422', 'too_many');
+        return profiles.filter(p => ids.includes(p.user_id)).map(p => ({ user_id: p.user_id, level: levelOf(exps.find(e => e.user_id === p.user_id)?.total ?? 0), ...(opt.levelsLeakTotal ? { total: exps.find(e => e.user_id === p.user_id)?.total ?? 0 } : {}) }));
+      }
+      let r = exps.find(e => e.user_id === id);
+      if (!r) { r = { user_id: id, total: 0, streak: 0, last_checkin: null }; exps.push(r); }
+      if (fn === 'exp_me') return expState(r);
+      const d = kst();
+      if (r.last_checkin === d && !opt.expDoubleCount) return { ...expState(r), already: true, granted: 0, bonus: 0 };
+      r.streak = r.last_checkin && Date.parse(r.last_checkin) === Date.parse(d) - 86_400_000 ? r.streak + 1 : 1; r.last_checkin = d; r.total += 10;
+      return { ...expState(r), already: false, granted: 10, bonus: 0 };
+    };
     return {
       signIn: async (email, password) => {
         const u = users.find(x => x.email === email);
@@ -369,6 +393,7 @@ function fakeVerifyServer(opt = {}) {
       changeOwnPassword: async (np, cur) => { const u = users.find(x => x.id === me()); if (u.password !== cur) throw E(400, 'reauth'); u.password = np; secrets.push(np); onPassword(u.id); return {}; },
       select: async (t, q) => {
         if (t === 'article_feedback') return feedback.select(q);
+        if (t === 'exp_totals') { if (opt.noExpTable) throw E(404, 'PGRST205', 'Could not find the table'); if (!id) throw E(401, '42501', 'permission denied for table exp_totals'); if (!ready()) return []; return exps.filter(r => opt.expOpen || r.user_id === id).filter(r => !qv(q, 'user_id') || r.user_id === qv(q, 'user_id')).map(r => ({ ...r })); }
         if (t === 'chat_reads') throw E(id ? 403 : 401, '42501', 'permission denied for table chat_reads');
         if (t === 'chat_messages') { if (!id) throw E(401, '42501', 'permission denied'); if (!ready()) return []; return chats.filter(r => !qv(q, 'id') || String(r.id) === qv(q, 'id')).map(r => ({ ...r })); }
         me();
@@ -378,6 +403,7 @@ function fakeVerifyServer(opt = {}) {
       },
       insert: async (t, row) => {
         if (t === 'article_feedback') return feedback.insert(row);
+        if (t === 'exp_totals') { if (opt.expWritable && ready()) { const r = { streak: 0, last_checkin: null, ...row }; exps.push(r); return [{ ...r }]; } throw E(id ? 403 : 401, '42501', 'permission denied for table exp_totals'); }
         me();
         if (t !== 'user_state' || !ready() || (row.user_id && row.user_id !== id)) throw E(403, '42501', 'row-level security');
         if (states.filter(s => s.user_id === id).length >= 10) throw E(400, 'P0001', 'channel limit');
@@ -385,15 +411,17 @@ function fakeVerifyServer(opt = {}) {
       },
       patch: async (t, q, row) => {
         if (t === 'article_feedback') return feedback.patch(q, row);
+        if (t === 'exp_totals') { if (opt.expWritable && ready()) { const rs = exps.filter(r => r.user_id === id); rs.forEach(r => Object.assign(r, row)); return rs.map(r => ({ ...r })); } throw E(id ? 403 : 401, '42501', 'permission denied for table exp_totals'); }
         me();
         if (t !== 'user_state' || 'user_id' in row) throw E(403, '42501', 'permission denied');
         if (!ready()) return [];
         if (tooBig(row)) throw E(400, '23514', 'limit');
         const rs = mine(q); rs.forEach(r => Object.assign(r, row)); return rs.map(r => ({ ...r }));
       },
-      remove: async (t, q) => { if (t === 'article_feedback') return feedback.remove(q); me(); if (t === 'chat_messages' || t === 'chat_reads') throw E(403, '42501', 'permission denied for table chat_messages'); return []; },
+      remove: async (t, q) => { if (t === 'article_feedback') return feedback.remove(q); if (t === 'exp_totals') throw E(id ? 403 : 401, '42501', 'permission denied for table exp_totals'); me(); if (t === 'chat_messages' || t === 'chat_reads') throw E(403, '42501', 'permission denied for table chat_messages'); return []; },
       rpc: async (fn, args = {}) => {
         if (fn.startsWith('chat_')) return chatRpc(fn, args);
+        if (fn === 'exp_checkin' || fn === 'exp_me' || fn === 'member_levels') return expRpc(fn, args);
         if (fn !== 'set_display_name') throw E(404, 'PGRST202', 'not found');
         if (!id) throw E(401, '42501', 'permission denied for function set_display_name');
         const nm0 = args.new_name ?? '';
@@ -529,6 +557,31 @@ await t('verify-feedback', async () => {
   assert.ok(missing.includes('2-4. anon article_feedback 읽기 막힘') && missing.includes('6. B 가 A 의 user_id 로 피드백 만들기 막힘'));
 });
 
+// 12-1) 활동 점수(0007): 정상 서버는 모두 통과, 규칙을 어기면 해당 항목만 실패, 함수·표가 없으면(적용 전) 점수 항목만 실패
+await t('verify-exp', async () => {
+  const { R, line } = await runFakeVerify();
+  for (const n of ['2-5. anon exp_checkin 막힘', '2-5. anon exp_me 막힘', '2-5. anon member_levels 막힘', '2-5. anon exp_totals 읽기 막힘', '2-5. anon exp_totals 쓰기 막힘',
+    '4-5. A(변경 전) exp_checkin 막힘', '4-5. A(변경 전) member_levels 막힘', '4-5. A(변경 전) exp_totals 읽기 0행',
+    '5-9. A exp_me 처음: 0점·Lv1·오늘 출석 전·연속 0', '5-9. A exp_checkin: +10·연속 1·오늘 출석', '5-9. A 두 번째 exp_checkin: 점수 없음(already)·누적 그대로',
+    '5-9. 시각 인자를 붙인 exp_checkin 거절(클라이언트 시각은 받지 않음)', '5-9. A 표 직접 만들기 막힘(exp_totals)', '5-9. A 표 직접 고치기 막힘(exp_totals total)', '5-9. A 표 직접 지우기 막힘(exp_totals)',
+    '5-9. A 본인 exp_totals 읽기 1행(누적 10)', '5-9. 관리 키로 본 서버 값도 누적 10(99999 로 못 바꿈)', '5-9. member_levels 201명 거절',
+    '6. B 가 A 의 exp_totals 읽기 0행', '6. B 가 A 의 exp_totals 고치기 막힘']) assert.ok(R(n), n);
+  assert.match(line('10. 시험 계정의 활동 점수 함께 삭제'), /1행 → 0행/);
+  const fails = async o => (await runFakeVerify(o)).results.filter(r => !r.ok).map(r => r.name);
+  assert.deepEqual(await fails({ expOpen: true }), ['6. B 가 A 의 exp_totals 읽기 0행'], '다른 사람 점수가 보이는 서버');
+  const dbl = await fails({ expDoubleCount: true });
+  assert.ok(dbl.includes('5-9. A 두 번째 exp_checkin: 점수 없음(already)·누적 그대로'), dbl.join(' / '));
+  const leak = await fails({ levelsLeakTotal: true });
+  assert.deepEqual(leak, ['5-9. B member_levels: (user_id, level) 두 필드뿐(A 10점 = Lv2, B = Lv1)·점수 없음·없는 id 는 행 없음'], '공개 조회에 점수가 섞이는 서버');
+  const wr = await fails({ expWritable: true });
+  assert.ok(wr.includes('5-9. A 표 직접 만들기 막힘(exp_totals)') && wr.includes('5-9. A 표 직접 고치기 막힘(exp_totals total)'), wr.join(' / '));
+  assert.deepEqual(await fails({ noExpCascade: true }), ['10. 시험 계정의 활동 점수 함께 삭제(on delete cascade)']);
+  // 0007 적용 전(함수·표 없음, 404): '막힘' 항목이 404 를 통과로 착각하지 않고 점수 항목만 실패한다
+  const missing = await fails({ noExpFns: true, noExpTable: true });
+  assert.ok(missing.length > 0 && missing.every(n => /exp|member_levels|활동|5-9|4-5|2-5/.test(n)), missing.join(' / '));
+  assert.ok(missing.includes('2-5. anon exp_checkin 막힘') && missing.includes('2-5. anon exp_totals 읽기 막힘'));
+});
+
 // 13) 피드백 통계·가명 내보내기(scripts/admin/feedback.mjs): 사용자 정보 없음, 저장소 안 폴더 거절, 페이지 넘김
 await t('feedback-export', async () => {
   const U1 = '11111111-1111-4111-8111-111111111111', U2 = '22222222-2222-4222-8222-222222222222';
@@ -568,6 +621,28 @@ await t('feedback-export', async () => {
   assert.ok(sl[0].includes('전체 3건 · 사용자 2명') && !sl.join('\n').includes(U1));
   // .gitignore 가 내보낸 파일 이름을 막는다
   assert.match(readFileSync('.gitignore', 'utf8'), /^feedback-export\/$/m);
+});
+
+// 14) 활동 점수 통계·가명 내보내기(scripts/admin/exp.mjs): 사용자 정보 없음, 저장소 안 폴더 거절
+await t('exp-export', async () => {
+  const U1 = '11111111-1111-4111-8111-111111111111', U2 = '22222222-2222-4222-8222-222222222222';
+  const totals = [{ user_id: U1, total: 30, streak: 3, last_checkin: '2030-01-03' }, { user_id: U2, total: 120, streak: 7, last_checkin: '2030-01-07' }];
+  const daily = [{ user_id: U1, day: '2030-01-03', kind: 'checkin', points: 10, n: 1 }, { user_id: U2, day: '2030-01-02', kind: 'checkin', points: 10, n: 1 }];
+  const p = expPseudo(totals, daily);
+  assert.deepEqual(p.users.map(u => u.user), ['u1', 'u2']);          // 점수 높은 순서대로 번호
+  assert.equal(p.users[0].total, 120); assert.equal(p.daily.find(d => d.day === '2030-01-03').user, 'u2');
+  const text = JSON.stringify(p);
+  assert.ok(!text.includes(U1) && !text.includes(U2) && !/user_id|login|name/.test(text), '가명 파일에 계정 정보 없음');
+  assert.deepEqual(expStats(totals), { users: 2, sum: 150, bands: { '0점': 0, '1~99점': 1, '100~499점': 1, '500점 이상': 0 } });
+  assert.throws(() => expFile(join(REPO_ROOT, 'tmp-exp'), new Date(), insideRepo), /저장소 안/);
+  assert.ok(expFile(join(tmpdir(), 'exp-out'), new Date('2030-01-02T03:04:05Z'), () => false).endsWith('exp-20300102-0304.json'));
+  const api = { select: async (tb, q) => { assert.ok(!/offset=[1-9]/.test(q)); return tb === 'exp_totals' ? totals : daily; } };
+  const lines = []; let wrote = null;
+  const r = await runExp({ cmd: 'export', out: join(tmpdir(), 'exp-out') }, { api, out: l => lines.push(l), repoCheck: () => false, write: (path, d) => { wrote = d; } });
+  assert.ok(wrote && wrote.users.length === 2 && /가명/.test(lines.join('')) && r.path.includes('exp-'));
+  let asked = 0;
+  await assert.rejects(runExp({ cmd: 'export', out: join(REPO_ROOT, 'x') }, { api: { select: async () => { asked++; return []; } }, out: () => {} }), /저장소 안/);
+  assert.equal(asked, 0, '저장소 안 폴더면 서버에 묻지 않고 멈춤');
 });
 
 console.log(`admin script tests passed (${passed})`);
