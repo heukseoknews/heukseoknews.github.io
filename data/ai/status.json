@@ -1,9 +1,9 @@
 {
  "last_run": {
-  "started_at": "2026-11-30T12:23:47.188258+00:00",
-  "finished_at": "2026-11-30T12:23:49.709099+00:00",
-  "candidates": 296,
-  "added": 49,
+  "started_at": "2026-11-30T23:42:43.317213+00:00",
+  "finished_at": "2026-11-30T23:42:46.254535+00:00",
+  "candidates": 300,
+  "added": 35,
   "failed": [],
   "noted": [],
   "blocked": {}
@@ -11,23 +11,23 @@
  "sources": {
   "OpenAI News": {
    "ok": true,
-   "last_run_at": "2026-11-30T12:23:47.188258+00:00",
-   "last_success_at": "2026-11-30T12:23:47.188258+00:00",
+   "last_run_at": "2026-11-30T23:42:43.317213+00:00",
+   "last_success_at": "2026-11-30T23:42:43.317213+00:00",
    "consecutive_failures": 0,
-   "entries": 1430,
-   "kept": 86,
+   "entries": 1433,
+   "kept": 89,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
     "junk_title": 1,
-    "too_old": 13
+    "too_old": 10
    },
    "filtered": [
     "[노이즈 제목] LifeVal"
    ],
-   "oldest": "2026-10-27T07:00:00+00:00",
-   "newest": "2026-11-24T13:00:00+00:00",
+   "oldest": "2026-10-28T10:00:00+00:00",
+   "newest": "2026-11-30T08:00:00+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -36,8 +36,8 @@
   },
   "Google DeepMind": {
    "ok": true,
-   "last_run_at": "2026-11-30T12:23:47.188258+00:00",
-   "last_success_at": "2026-11-30T12:23:47.188258+00:00",
+   "last_run_at": "2026-11-30T23:42:43.317213+00:00",
+   "last_success_at": "2026-11-30T23:42:43.317213+00:00",
    "consecutive_failures": 0,
    "entries": 100,
    "kept": 12,
@@ -58,20 +58,20 @@
   },
   "Hugging Face Blog": {
    "ok": true,
-   "last_run_at": "2026-11-30T12:23:47.188258+00:00",
-   "last_success_at": "2026-11-30T12:23:47.188258+00:00",
+   "last_run_at": "2026-11-30T23:42:43.317213+00:00",
+   "last_success_at": "2026-11-30T23:42:43.317213+00:00",
    "consecutive_failures": 0,
-   "entries": 920,
-   "kept": 29,
+   "entries": 922,
+   "kept": 31,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "too_old": 71
+    "too_old": 69
    },
    "filtered": [],
-   "oldest": "2026-07-08T00:00:00+00:00",
-   "newest": "2026-11-30T11:16:32+00:00",
+   "oldest": "2026-07-15T00:00:00+00:00",
+   "newest": "2026-11-30T22:15:02+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -80,8 +80,8 @@
   },
   "NVIDIA Blog": {
    "ok": true,
-   "last_run_at": "2026-11-30T12:23:47.188258+00:00",
-   "last_success_at": "2026-11-30T12:23:47.188258+00:00",
+   "last_run_at": "2026-11-30T23:42:43.317213+00:00",
+   "last_success_at": "2026-11-30T23:42:43.317213+00:00",
    "consecutive_failures": 0,
    "entries": 18,
    "kept": 18,
@@ -112,40 +112,8 @@
   },
   "TechCrunch AI": {
    "ok": true,
-   "last_run_at": "2026-11-30T12:23:47.188258+00:00",
-   "last_success_at": "2026-11-30T12:23:47.188258+00:00",
-   "consecutive_failures": 0,
-   "entries": 20,
-   "kept": 20,
-   "skipped": {
-    "no_link": 0,
-    "no_date": 0,
-    "low_relevance": 10
-   },
-   "filtered": [
-    "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-    "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-    "Nvidia hits pause on chip shipments to Southeast Asia",
-    "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-    "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-    "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-    "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-    "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion",
-    "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
-    "In all-hands meeting, Jensen Huang thanks White House and says he’s in therapy"
-   ],
-   "oldest": "2026-11-24T21:48:27+00:00",
-   "newest": "2026-11-29T21:54:57+00:00",
-   "at_limit": false,
-   "needs_split": false,
-   "gap_risk": false,
-   "error": null,
-   "kind": "rss"
-  },
-  "Ars Technica AI": {
-   "ok": true,
-   "last_run_at": "2026-11-30T12:23:47.188258+00:00",
-   "last_success_at": "2026-11-30T12:23:47.188258+00:00",
+   "last_run_at": "2026-11-30T23:42:43.317213+00:00",
+   "last_success_at": "2026-11-30T23:42:43.317213+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
@@ -155,17 +123,45 @@
     "low_relevance": 8
    },
    "filtered": [
+    "Nvidia tightens chip controls with new hires and tracking requirements",
+    "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+    "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+    "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+    "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+    "Nvidia hits pause on chip shipments to Southeast Asia",
+    "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+    "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks"
+   ],
+   "oldest": "2026-11-25T22:44:32+00:00",
+   "newest": "2026-11-30T21:17:40+00:00",
+   "at_limit": false,
+   "needs_split": false,
+   "gap_risk": false,
+   "error": null,
+   "kind": "rss"
+  },
+  "Ars Technica AI": {
+   "ok": true,
+   "last_run_at": "2026-11-30T23:42:43.317213+00:00",
+   "last_success_at": "2026-11-30T23:42:43.317213+00:00",
+   "consecutive_failures": 0,
+   "entries": 20,
+   "kept": 20,
+   "skipped": {
+    "no_link": 0,
+    "no_date": 0,
+    "low_relevance": 6
+   },
+   "filtered": [
     "Ars Live recap: Don’t expect military attacks on data centers to stop",
     "What's going on with the Riemann hypothesis?",
     "Amazon drone crashes on garage after delivering shampoo, draws FAA probe",
     "How Trump and Silicon Valley forced Nvidia to take Jensen Huang back",
     "Jensen Huang reinstated as Nvidia CEO, board chair",
-    "Muse privacy invasions are freaking out Meta staffers, internal chats show",
-    "“Trump was in bed with Jensen”: Critics balk at Huang’s wish to return to Nvidia",
-    "Ars Live: What do drone strikes on data centers mean for the future? Talk at 1 pm EST today"
+    "Muse privacy invasions are freaking out Meta staffers, internal chats show"
    ],
-   "oldest": "2026-11-17T15:28:59+00:00",
-   "newest": "2026-11-25T16:47:14+00:00",
+   "oldest": "2026-11-18T19:19:33+00:00",
+   "newest": "2026-11-30T22:19:21+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -174,15 +170,15 @@
   },
   "AI타임스": {
    "ok": true,
-   "last_run_at": "2026-11-30T12:23:47.188258+00:00",
-   "last_success_at": "2026-11-30T12:23:47.188258+00:00",
+   "last_run_at": "2026-11-30T23:42:43.317213+00:00",
+   "last_success_at": "2026-11-30T23:42:43.317213+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 13
+    "low_relevance": 11
    },
    "filtered": [
     "국가 R&D 연구데이터 등록, 내년부터 의무화…GIST는 관리계획서 제출 절차 운영",
@@ -196,8 +192,8 @@
     "차이나텔레콤, 화웨이 칩 8192개로 2850억 매개변수 모델 학습",
     "머스크 \"구글, 스페이스X 컴퓨팅 자원 추가 임대에 관심\""
    ],
-   "oldest": "2026-11-29T00:15:00+00:00",
-   "newest": "2026-11-30T09:07:57+00:00",
+   "oldest": "2026-11-29T05:43:30+00:00",
+   "newest": "2026-11-30T22:44:50+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -206,25 +202,24 @@
   },
   "인공지능신문": {
    "ok": true,
-   "last_run_at": "2026-11-30T12:23:47.188258+00:00",
-   "last_success_at": "2026-11-30T12:23:47.188258+00:00",
+   "last_run_at": "2026-11-30T23:42:43.317213+00:00",
+   "last_success_at": "2026-11-30T23:42:43.317213+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 5
+    "low_relevance": 4
    },
    "filtered": [
     "이미타사이언스, 인체 장기 간 상호작용 재현하는 다중장기칩 개발…신약 효능·독성 평가 활용",
     "트럼프, 초지능으로 美 국가 핵심 인프라 지킨다…범정부 사이버보안 역량 총동원",
     "연합 디지털 트윈 프레임워크 ‘페딧’ 오픈소스 공개…ETRI, 개별 디지털 트윈 연결해 통합 분석·예측",
-    "서울대·日 홋카이도대, 30년 학술교류 기반으로 공동연구 협력 강화",
-    "키옥시아, GPU 메모리 확장 한계 넘는다…초당 1800만회 랜덤 읽기 구현한 차세대 SSD 공개"
+    "서울대·日 홋카이도대, 30년 학술교류 기반으로 공동연구 협력 강화"
    ],
-   "oldest": "2026-11-26T07:53:33+00:00",
-   "newest": "2026-11-30T10:42:50+00:00",
+   "oldest": "2026-11-27T00:17:11+00:00",
+   "newest": "2026-11-30T23:33:33+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -233,25 +228,26 @@
   },
   "Anthropic 공식(검색)": {
    "ok": true,
-   "last_run_at": "2026-11-30T12:23:47.188258+00:00",
-   "last_success_at": "2026-11-30T12:23:47.188258+00:00",
+   "last_run_at": "2026-11-30T23:42:43.317213+00:00",
+   "last_success_at": "2026-11-30T23:42:43.317213+00:00",
    "consecutive_failures": 0,
    "entries": 11,
-   "kept": 7,
+   "kept": 6,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "junk_title": 4
+    "junk_title": 5
    },
    "filtered": [
     "[노이즈 제목] - Anthropic",
     "[노이즈 제목] - Anthropic",
     "[노이즈 제목] - Anthropic",
+    "[노이즈 제목] - Anthropic",
     "[노이즈 제목] - Anthropic"
    ],
-   "oldest": "2026-11-23T18:14:08+00:00",
-   "newest": "2026-11-30T10:13:40+00:00",
+   "oldest": "2026-11-24T07:48:30+00:00",
+   "newest": "2026-11-30T21:18:27+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -260,8 +256,8 @@
   },
   "Meta AI(검색)": {
    "ok": true,
-   "last_run_at": "2026-11-30T12:23:47.188258+00:00",
-   "last_success_at": "2026-11-30T12:23:47.188258+00:00",
+   "last_run_at": "2026-11-30T23:42:43.317213+00:00",
+   "last_success_at": "2026-11-30T23:42:43.317213+00:00",
    "consecutive_failures": 0,
    "entries": 4,
    "kept": 4,

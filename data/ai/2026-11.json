@@ -1,5 +1,705 @@
 [
  {
+  "id": "56c6dd1f9330996d",
+  "title": "NIA, 재난·안전 문제 해결할 미래 AI 인재 발굴…데이터·AI 혁신 챌린지 본선 성료",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=42965",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-11-30T23:33:33+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "안전"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "80a7d0d2e46ea8db",
+  "title": "지스트, 직원 주도 AI 행정 혁신…원규 검색부터 정보보안 업무까지 자동화",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=42964",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-11-30T23:13:56+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "329eb4c4c7b8690a",
+  "title": "오픈AI 샘 올트먼, “초지능이 인간보다 얼마나 똑똑해질지 제한해야”…미래 통제권은 인간에게",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=42963",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-11-30T22:57:08+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "cluster_id": "192ceca8c2cfa6c7",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 2
+ },
+ {
+  "id": "4a42ace49d169b4a",
+  "title": "앤트로픽, 양자내성암호 취약점 발견...전문가 \"당장 위협은 없어\"",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=217961",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-11-30T22:44:50+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [],
+  "cluster_id": "0eed05e3d0709f2a",
+  "cluster_size": 2,
+  "cluster_sources": 1,
+  "score_v2": 2
+ },
+ {
+  "id": "7aadc3b33890a245",
+  "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+  "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-11-30T22:19:21+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Ars Technica AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "10d2162787d225eb",
+  "title": "State of Open Source on Hugging Face: Fall 2026",
+  "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-11-30T22:15:02+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "open source"
+  ],
+  "score": 5,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [
+   "Hugging Face"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "896831ab91ab147d",
+  "title": "China’s new export rules may block US access to robotics hardware",
+  "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-11-30T22:07:30+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Ars Technica AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "59218b5accb53347",
+  "title": "[11월30일] \"인류는 초지능 탄생의 디딤돌\"...실리콘밸리의 'AI 계승론'이란",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=217922",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-11-30T22:00:00+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "192ceca8c2cfa6c7",
+  "title": "오픈AI \"AI가 인간보다 얼마나 똑똑해질지 제한해야\"...공동 기준 제안",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=217959",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-11-30T21:42:22+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "cluster_id": "192ceca8c2cfa6c7",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 2,
+  "cluster_lead": true
+ },
+ {
+  "id": "06fe4a7f7faa0298",
+  "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+  "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-11-30T21:17:40+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "OpenAI",
+   "Anthropic"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "9c8ec58c350a12ed",
+  "title": "앤트로픽, AI 개발 '14일 대기' 도입...차세대 모델 학습 6주 연기",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=217958",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-11-30T21:04:34+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [
+   "모델·제품 출시"
+  ],
+  "tags": [
+   "도입",
+   "모델"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [],
+  "cluster_id": "5ebc0b1d2252a2dd",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 3
+ },
+ {
+  "id": "0eed05e3d0709f2a",
+  "title": "앤트로픽, 양자내성암호 취약점 발견했나...연구 발표 임박",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=217957",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-11-30T20:26:16+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [],
+  "cluster_id": "0eed05e3d0709f2a",
+  "cluster_size": 2,
+  "cluster_sources": 1,
+  "score_v2": 2,
+  "cluster_lead": true
+ },
+ {
+  "id": "5390c0ef27917529",
+  "title": "Amazon takes another shot at productivity software, this time with AI agents",
+  "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-11-30T20:13:36+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "agent"
+  ],
+  "score": 2,
+  "feed_name": "Ars Technica AI",
+  "relevant": true,
+  "companies": [
+   "Amazon"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "31b76658de041f9b",
+  "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+  "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-11-30T20:09:28+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "model"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "a840ad23aff8f4c5",
+  "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SR29fMi11UzZFdUpsMW9VNFBlNnQ0MUpEMUNYZzhWSlFjN0ViTVAyeEVjbHFhV005QjM0VzNvTTNNMGkwYzNwc0M0c2d1UmNCdG5zRFVFUWVUZDE1U1piNUpyWWllUjlPWTd1UVp1VXp3QQ?oc=5",
+  "source": "Anthropic",
+  "source_type": "press",
+  "published_at": "2026-11-30T17:22:46+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "97656cdd38fc84c5",
+  "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+  "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-11-30T17:22:08+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [
+   "모델·제품 출시"
+  ],
+  "tags": [
+   "safety",
+   "model"
+  ],
+  "score": 2,
+  "feed_name": "Ars Technica AI",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "10fac881cc4375c8",
+  "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+  "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-11-30T17:00:00+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "f30145d2ccadc44f",
+  "title": "Google backtracks on controversial AI training policy",
+  "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-11-30T16:44:41+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "policy"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "b0781d4fb6cfd139",
+  "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+  "url": "https://huggingface.co/blog/allenai/olmicro",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-11-30T16:17:39+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "introducing",
+   "model"
+  ],
+  "score": 4,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
+  "id": "ab534a9f94d36bb9",
+  "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+  "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-11-30T16:15:45+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "chip",
+   "hire"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "44262681ed304eff",
+  "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+  "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-11-30T15:59:45+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [
+   "모델·제품 출시"
+  ],
+  "tags": [
+   "law",
+   "model"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "680377d631f793a3",
+  "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+  "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-11-30T15:45:19+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "d8ce1ccdf4ac4fcb",
+  "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+  "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-11-30T15:10:01+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "model"
+  ],
+  "score": 3,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "비전·멀티모달",
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "941f2fd8333f000e",
+  "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+  "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-11-30T15:05:53+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "deal"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "Apple"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "5ebc0b1d2252a2dd",
+  "title": "아모데이 앤트로픽 CEO, “AI 안전성이 발전 속도 따라잡아야”…차세대 모델 학습 최소 6주 연기",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=42962",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-11-30T14:44:43+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [
+   "모델·제품 출시",
+   "업계·투자 동향"
+  ],
+  "tags": [
+   "안전",
+   "ceo",
+   "모델"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [],
+  "cluster_id": "5ebc0b1d2252a2dd",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 3,
+  "cluster_lead": true
+ },
+ {
+  "id": "90afa130b1a563a0",
+  "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+  "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-11-30T14:40:03+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Ars Technica AI",
+  "relevant": true,
+  "companies": [
+   "OpenAI",
+   "Apple"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "65dc89df7966b153",
+  "title": "This startup uses AI to predict building and bridge collapses from space",
+  "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-11-30T14:23:06+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "startup"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "3a6bbf2492cfd8dc",
+  "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+  "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-11-30T14:11:43+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "valuation",
+   "startup"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "08fba4038b5b168c",
+  "title": "AutoFA: Towards Targeted AI Improvement",
+  "url": "https://huggingface.co/blog/nvidia/autofa",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-11-30T13:56:10+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "85e8ca34c90fa036",
+  "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+  "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-11-30T13:47:50+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "launch"
+  ],
+  "score": 3,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "Amazon",
+   "Microsoft",
+   "Google·DeepMind"
+  ],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
+  "id": "032cb937eeac7991",
+  "title": "Anthropic at AWS re:Invent 2026",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45V0tTVjhsRG5XeGdBZFBqMlNpS2R2S2lTcVl1cFJTVlljRlRKSkg0QUJfM3lHeXVZbWtLNGJreWtzTEpCSTlnQVBCb3ZRWGhxM2NoeHAzcnZQendrUU5iaUtfVHNWUmg1ZnRYMU1ZeVoxZw?oc=5",
+  "source": "Anthropic",
+  "source_type": "press",
+  "published_at": "2026-11-30T13:30:47+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [
+   "Anthropic",
+   "Amazon"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "ce7835f26514730a",
+  "title": "랩큐, 피지컬 AI까지 토큰 최적화…AI 성능 유지하며 추론 비용 72% 절감",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=42961",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-11-30T12:31:05+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "최적화"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 2
+ },
+ {
   "id": "6852b0c2f6764cdd",
   "title": "Edge AI in wonderland",
   "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
@@ -363,6 +1063,26 @@
    "월드모델·로보틱스"
   ],
   "score_v2": 3
+ },
+ {
+  "id": "c342853d324ffd16",
+  "title": "Netomi unlocks the agentic web for the enterprise",
+  "url": "https://openai.com/business/customer-stories/netomi-2026",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-11-30T08:00:00+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 2
  },
  {
   "id": "672d4b3a5cb23b9f",
@@ -1102,6 +1822,42 @@
   "tags": [],
   "score": 2,
   "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "ed36a6f663ddfbb0",
+  "title": "People must remain in control of the future",
+  "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-11-30T00:00:00+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "a435f3dde9cf1dba",
+  "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+  "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-11-30T00:00:00+00:00",
+  "collected_at": "2026-11-30T23:42:43.317213+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "OpenAI News",
   "relevant": true,
   "companies": [],
   "orgs": [],
