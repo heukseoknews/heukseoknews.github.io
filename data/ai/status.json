@@ -1,9 +1,9 @@
 {
  "last_run": {
-  "started_at": "2026-12-01T08:45:28.797632+00:00",
-  "finished_at": "2026-12-01T08:45:32.367525+00:00",
-  "candidates": 300,
-  "added": 53,
+  "started_at": "2026-12-01T19:57:32.813857+00:00",
+  "finished_at": "2026-12-01T19:57:35.154575+00:00",
+  "candidates": 302,
+  "added": 29,
   "failed": [],
   "noted": [],
   "blocked": {}
@@ -11,23 +11,23 @@
  "sources": {
   "OpenAI News": {
    "ok": true,
-   "last_run_at": "2026-12-01T08:45:28.797632+00:00",
-   "last_success_at": "2026-12-01T08:45:28.797632+00:00",
+   "last_run_at": "2026-12-01T19:57:32.813857+00:00",
+   "last_success_at": "2026-12-01T19:57:32.813857+00:00",
    "consecutive_failures": 0,
-   "entries": 1433,
-   "kept": 89,
+   "entries": 1434,
+   "kept": 90,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
     "junk_title": 1,
-    "too_old": 10
+    "too_old": 9
    },
    "filtered": [
     "[노이즈 제목] LifeVal"
    ],
-   "oldest": "2026-10-28T10:00:00+00:00",
-   "newest": "2026-11-30T08:00:00+00:00",
+   "oldest": "2026-10-28T13:15:00+00:00",
+   "newest": "2026-12-01T16:30:00+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -36,20 +36,20 @@
   },
   "Google DeepMind": {
    "ok": true,
-   "last_run_at": "2026-12-01T08:45:28.797632+00:00",
-   "last_success_at": "2026-12-01T08:45:28.797632+00:00",
+   "last_run_at": "2026-12-01T19:57:32.813857+00:00",
+   "last_success_at": "2026-12-01T19:57:32.813857+00:00",
    "consecutive_failures": 0,
    "entries": 100,
-   "kept": 12,
+   "kept": 14,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "too_old": 88
+    "too_old": 86
    },
    "filtered": [],
-   "oldest": "2025-12-23T17:01:02+00:00",
-   "newest": "2026-11-24T13:07:53+00:00",
+   "oldest": "2026-01-16T10:39:00+00:00",
+   "newest": "2026-12-01T17:01:46+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -58,8 +58,8 @@
   },
   "Hugging Face Blog": {
    "ok": true,
-   "last_run_at": "2026-12-01T08:45:28.797632+00:00",
-   "last_success_at": "2026-12-01T08:45:28.797632+00:00",
+   "last_run_at": "2026-12-01T19:57:32.813857+00:00",
+   "last_success_at": "2026-12-01T19:57:32.813857+00:00",
    "consecutive_failures": 0,
    "entries": 922,
    "kept": 31,
@@ -71,7 +71,7 @@
    },
    "filtered": [],
    "oldest": "2026-07-15T00:00:00+00:00",
-   "newest": "2026-11-30T22:15:02+00:00",
+   "newest": "2026-12-01T15:56:55+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -80,30 +80,30 @@
   },
   "NVIDIA Blog": {
    "ok": true,
-   "last_run_at": "2026-12-01T08:45:28.797632+00:00",
-   "last_success_at": "2026-12-01T08:45:28.797632+00:00",
+   "last_run_at": "2026-12-01T19:57:32.813857+00:00",
+   "last_success_at": "2026-12-01T19:57:32.813857+00:00",
    "consecutive_failures": 0,
    "entries": 18,
    "kept": 18,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 10
+    "low_relevance": 11
    },
    "filtered": [
+    "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+    "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+    "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+    "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+    "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
     "Come for the Games, Stay for the Community With GeForce NOW",
     "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
     "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
     "Season’s Streamings and Savings: Black Friday Deals Come to GeForce NOW",
-    "NVIDIA RTX Spark Compact Desktops Out Now",
-    "NVIDIA DGX Spark Developer Kit Turns a Desk Into a Supercomputing Lab",
-    "NVIDIA Expands Slurm to Bring Quantum Computing Into Supercomputing",
-    "NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance",
-    "CUDA at 20: How the Platform Transformed Scientific Computing",
-    "A New Dawn in the Cloud: ‘Warhammer 40,000: Dawn of War IV’ Is Coming to GeForce NOW"
+    "NVIDIA RTX Spark Compact Desktops Out Now"
    ],
-   "oldest": "2026-11-12T14:00:59+00:00",
-   "newest": "2026-11-26T14:00:22+00:00",
+   "oldest": "2026-11-16T23:00:05+00:00",
+   "newest": "2026-12-01T18:00:22+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -112,8 +112,8 @@
   },
   "TechCrunch AI": {
    "ok": true,
-   "last_run_at": "2026-12-01T08:45:28.797632+00:00",
-   "last_success_at": "2026-12-01T08:45:28.797632+00:00",
+   "last_run_at": "2026-12-01T19:57:32.813857+00:00",
+   "last_success_at": "2026-12-01T19:57:32.813857+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
@@ -123,16 +123,16 @@
     "low_relevance": 7
    },
    "filtered": [
+    "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+    "Google expands its tools for publishers as search traffic dries up",
+    "Huang defends China chip strategy, denies national security violations",
     "Nvidia tightens chip controls with new hires and tracking requirements",
     "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
     "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-    "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-    "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-    "Nvidia hits pause on chip shipments to Southeast Asia",
-    "Grand Theft Auto VI proves why efficiency isn’t a virtue"
+    "From smart contact lenses to smart bandages, tech is getting closer to the human body"
    ],
-   "oldest": "2026-11-26T16:00:00+00:00",
-   "newest": "2026-12-01T08:00:00+00:00",
+   "oldest": "2026-11-29T21:54:57+00:00",
+   "newest": "2026-12-01T18:59:25+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -141,26 +141,25 @@
   },
   "Ars Technica AI": {
    "ok": true,
-   "last_run_at": "2026-12-01T08:45:28.797632+00:00",
-   "last_success_at": "2026-12-01T08:45:28.797632+00:00",
+   "last_run_at": "2026-12-01T19:57:32.813857+00:00",
+   "last_success_at": "2026-12-01T19:57:32.813857+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 6
+    "low_relevance": 5
    },
    "filtered": [
     "Ars Live recap: Don’t expect military attacks on data centers to stop",
     "What's going on with the Riemann hypothesis?",
     "Amazon drone crashes on garage after delivering shampoo, draws FAA probe",
     "How Trump and Silicon Valley forced Nvidia to take Jensen Huang back",
-    "Jensen Huang reinstated as Nvidia CEO, board chair",
-    "Muse privacy invasions are freaking out Meta staffers, internal chats show"
+    "Jensen Huang reinstated as Nvidia CEO, board chair"
    ],
-   "oldest": "2026-11-18T19:19:33+00:00",
-   "newest": "2026-11-30T22:19:21+00:00",
+   "oldest": "2026-11-19T20:19:28+00:00",
+   "newest": "2026-12-01T19:17:08+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -169,17 +168,18 @@
   },
   "AI타임스": {
    "ok": true,
-   "last_run_at": "2026-12-01T08:45:28.797632+00:00",
-   "last_success_at": "2026-12-01T08:45:28.797632+00:00",
+   "last_run_at": "2026-12-01T19:57:32.813857+00:00",
+   "last_success_at": "2026-12-01T19:57:32.813857+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 11
+    "low_relevance": 10
    },
    "filtered": [
+    "샤오미, 픽셀 단위 공간 인식하는 4B 모델 '렌즈 제로' 공개",
     "EU, 아마존·MS 클라우드에 빅테크 규제 적용 추진",
     "엔비디아, 황 CEO 복귀 후폭풍...이사진 교체·증원 검토",
     "엔비디아 GPU 공급 과잉 조짐...서버 재고 늘고 임대료 최대 40% 하락",
@@ -188,11 +188,10 @@
     "가온전선 미국 생산법인, 530억 규모 AIDC 배전케이블 계약 수주",
     "삼성중공업, 세계 첫 대형 부유식 데이터센터 수주 가시권",
     "중국산 태양광 의존 낮추려는 EU…모듈 조달비용 최대 77% 늘 수도",
-    "수력발전 의존도 90% 키르기스스탄…저수지에 15MW 수상태양광 건설 추진",
-    "국가 R&D 연구데이터 등록, 내년부터 의무화…GIST는 관리계획서 제출 절차 운영"
+    "수력발전 의존도 90% 키르기스스탄…저수지에 15MW 수상태양광 건설 추진"
    ],
-   "oldest": "2026-11-30T08:05:00+00:00",
-   "newest": "2026-12-01T08:30:00+00:00",
+   "oldest": "2026-11-30T08:10:00+00:00",
+   "newest": "2026-12-01T09:06:27+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -201,24 +200,25 @@
   },
   "인공지능신문": {
    "ok": true,
-   "last_run_at": "2026-12-01T08:45:28.797632+00:00",
-   "last_success_at": "2026-12-01T08:45:28.797632+00:00",
+   "last_run_at": "2026-12-01T19:57:32.813857+00:00",
+   "last_success_at": "2026-12-01T19:57:32.813857+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 4
+    "low_relevance": 5
    },
    "filtered": [
+    "대한민국 벤처기업 4만2000개 시대…매출 1000억원 이상 벤처 1031개사, 총매출 280조원",
     "KT, AX 기반 디지털 통신 브랜드 ‘냅냅’ 출범…5G 무제한에 데이터 적게 쓰면 혜택 더 준다",
     "이미타사이언스, 인체 장기 간 상호작용 재현하는 다중장기칩 개발…신약 효능·독성 평가 활용",
     "트럼프, 초지능으로 美 국가 핵심 인프라 지킨다…범정부 사이버보안 역량 총동원",
     "연합 디지털 트윈 프레임워크 ‘페딧’ 오픈소스 공개…ETRI, 개별 디지털 트윈 연결해 통합 분석·예측"
    ],
-   "oldest": "2026-11-27T08:07:14+00:00",
-   "newest": "2026-12-01T07:14:11+00:00",
+   "oldest": "2026-11-27T09:10:33+00:00",
+   "newest": "2026-12-01T11:09:02+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -227,11 +227,11 @@
   },
   "Anthropic 공식(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-01T08:45:28.797632+00:00",
-   "last_success_at": "2026-12-01T08:45:28.797632+00:00",
+   "last_run_at": "2026-12-01T19:57:32.813857+00:00",
+   "last_success_at": "2026-12-01T19:57:32.813857+00:00",
    "consecutive_failures": 0,
-   "entries": 10,
-   "kept": 5,
+   "entries": 9,
+   "kept": 4,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
@@ -245,8 +245,8 @@
     "[노이즈 제목] - Anthropic",
     "[노이즈 제목] - Anthropic"
    ],
-   "oldest": "2026-11-24T18:04:55+00:00",
-   "newest": "2026-12-01T06:10:23+00:00",
+   "oldest": "2026-11-25T17:15:45+00:00",
+   "newest": "2026-12-01T19:31:19+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -255,8 +255,8 @@
   },
   "Meta AI(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-01T08:45:28.797632+00:00",
-   "last_success_at": "2026-12-01T08:45:28.797632+00:00",
+   "last_run_at": "2026-12-01T19:57:32.813857+00:00",
+   "last_success_at": "2026-12-01T19:57:32.813857+00:00",
    "consecutive_failures": 0,
    "entries": 5,
    "kept": 5,
@@ -266,7 +266,7 @@
     "low_relevance": 0
    },
    "filtered": [],
-   "oldest": "2026-11-28T17:04:03+00:00",
+   "oldest": "2026-11-29T05:30:00+00:00",
    "newest": "2026-12-01T06:36:00+00:00",
    "at_limit": false,
    "needs_split": false,

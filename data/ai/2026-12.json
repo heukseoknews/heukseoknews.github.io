@@ -1,5 +1,612 @@
 [
  {
+  "id": "6ee8995c8d951989",
+  "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+  "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-12-01T19:17:08+00:00",
+  "collected_at": "2026-12-01T19:57:32.813857+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Ars Technica AI",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "12da4fca64b00dc6",
+  "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+  "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-01T18:59:25+00:00",
+  "collected_at": "2026-12-01T19:57:32.813857+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "agent"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "OpenAI",
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "ebd0cfe65adb5a4c",
+  "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+  "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+  "source": "NVIDIA",
+  "source_type": "press",
+  "published_at": "2026-12-01T18:00:22+00:00",
+  "collected_at": "2026-12-01T19:57:32.813857+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "NVIDIA Blog",
+  "relevant": true,
+  "companies": [
+   "NVIDIA",
+   "Amazon"
+  ],
+  "orgs": [
+   "LLM·NLP",
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "26b6a1d268d925a2",
+  "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+  "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-01T17:45:00+00:00",
+  "collected_at": "2026-12-01T19:57:32.813857+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "release",
+   "open-weight",
+   "model"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [
+   "Amazon"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "3943613949082ac1",
+  "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+  "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-01T17:15:52+00:00",
+  "collected_at": "2026-12-01T19:57:32.813857+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "court"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "a65a484546ff728e",
+  "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+  "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+  "source": "Google DeepMind",
+  "source_type": "press",
+  "published_at": "2026-12-01T17:01:46+00:00",
+  "collected_at": "2026-12-01T19:57:32.813857+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Google DeepMind",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "8a3a6b050a30c2cc",
+  "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+  "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+  "source": "Google DeepMind",
+  "source_type": "press",
+  "published_at": "2026-12-01T16:58:29+00:00",
+  "collected_at": "2026-12-01T19:57:32.813857+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Google DeepMind",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "0578a492dd719d53",
+  "title": "OpenAI and AWS expand partnership at re:Invent",
+  "url": "https://openai.com/index/openai-aws-reinvent-2026",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-01T16:30:00+00:00",
+  "collected_at": "2026-12-01T19:57:32.813857+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "partnership"
+  ],
+  "score": 3,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [
+   "OpenAI",
+   "Amazon"
+  ],
+  "orgs": [],
+  "cluster_id": "032cb937eeac7991",
+  "cluster_size": 3,
+  "cluster_sources": 2,
+  "score_v2": 3,
+  "cluster_lead": true
+ },
+ {
+  "id": "fe25c703d223b6b8",
+  "title": "Google expands its tools for publishers as search traffic dries up",
+  "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-01T16:01:24+00:00",
+  "collected_at": "2026-12-01T19:57:32.813857+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "tool"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "4429878c784dc5cc",
+  "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+  "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-01T15:56:55+00:00",
+  "collected_at": "2026-12-01T19:57:32.813857+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "introducing",
+   "agent"
+  ],
+  "score": 4,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
+  "id": "167cc122864d48b1",
+  "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+  "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-01T15:50:26+00:00",
+  "collected_at": "2026-12-01T19:57:32.813857+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "4bb78e151bf7b02c",
+  "title": "Huang defends China chip strategy, denies national security violations",
+  "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-01T15:10:22+00:00",
+  "collected_at": "2026-12-01T19:57:32.813857+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "national security",
+   "chip"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "96d1bd943170e056",
+  "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+  "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-01T14:00:00+00:00",
+  "collected_at": "2026-12-01T19:57:32.813857+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "raises"
+  ],
+  "score": 3,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "acd97fae2ea678d5",
+  "title": "대한민국 벤처기업 4만2000개 시대…매출 1000억원 이상 벤처 1031개사, 총매출 280조원",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=42981",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-01T11:09:02+00:00",
+  "collected_at": "2026-12-01T19:57:32.813857+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "매출"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "9bd6275047b0c43a",
+  "title": "K-뷰티 수출, AI가 돕는다…복지부, 화장품 수출 통합정보 플랫폼 ‘코스뷰에이아이’ 가동",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=42979",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-01T10:36:19+00:00",
+  "collected_at": "2026-12-01T19:57:32.813857+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "8a7311d1a47a0b3c",
+  "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+  "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+  "source": "NVIDIA",
+  "source_type": "press",
+  "published_at": "2026-12-01T10:00:52+00:00",
+  "collected_at": "2026-12-01T19:57:32.813857+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "NVIDIA Blog",
+  "relevant": true,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "8edc021ed3b536e5",
+  "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+  "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+  "source": "NVIDIA",
+  "source_type": "press",
+  "published_at": "2026-12-01T10:00:47+00:00",
+  "collected_at": "2026-12-01T19:57:32.813857+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "developer",
+   "agent"
+  ],
+  "score": 4,
+  "feed_name": "NVIDIA Blog",
+  "relevant": true,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "868629a362e99bcf",
+  "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+  "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+  "source": "NVIDIA",
+  "source_type": "press",
+  "published_at": "2026-12-01T10:00:31+00:00",
+  "collected_at": "2026-12-01T19:57:32.813857+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "NVIDIA Blog",
+  "relevant": false,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "c7ef57665e5e9d64",
+  "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+  "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+  "source": "NVIDIA",
+  "source_type": "press",
+  "published_at": "2026-12-01T10:00:26+00:00",
+  "collected_at": "2026-12-01T19:57:32.813857+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "NVIDIA Blog",
+  "relevant": false,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "149ffec52895f1ca",
+  "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+  "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+  "source": "NVIDIA",
+  "source_type": "press",
+  "published_at": "2026-12-01T10:00:08+00:00",
+  "collected_at": "2026-12-01T19:57:32.813857+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "NVIDIA Blog",
+  "relevant": true,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "151a0506ebc8a5b9",
+  "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+  "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+  "source": "NVIDIA",
+  "source_type": "press",
+  "published_at": "2026-12-01T10:00:05+00:00",
+  "collected_at": "2026-12-01T19:57:32.813857+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "partner",
+   "chip"
+  ],
+  "score": 2,
+  "feed_name": "NVIDIA Blog",
+  "relevant": false,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "a659648f06ee7134",
+  "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+  "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+  "source": "NVIDIA",
+  "source_type": "press",
+  "published_at": "2026-12-01T10:00:04+00:00",
+  "collected_at": "2026-12-01T19:57:32.813857+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "safety",
+   "model",
+   "risk"
+  ],
+  "score": 2,
+  "feed_name": "NVIDIA Blog",
+  "relevant": false,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "bbca157462792c02",
+  "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
+  "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+  "source": "NVIDIA",
+  "source_type": "press",
+  "published_at": "2026-12-01T10:00:02+00:00",
+  "collected_at": "2026-12-01T19:57:32.813857+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "NVIDIA Blog",
+  "relevant": false,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "d626a3e2ee5d3dea",
+  "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+  "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+  "source": "NVIDIA",
+  "source_type": "press",
+  "published_at": "2026-12-01T10:00:02+00:00",
+  "collected_at": "2026-12-01T19:57:32.813857+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [
+   "모델·제품 출시"
+  ],
+  "tags": [
+   "open source",
+   "model",
+   "agent"
+  ],
+  "score": 4,
+  "feed_name": "NVIDIA Blog",
+  "relevant": true,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "b746fc993a4641d9",
+  "title": "오픈AI, 기업가치 낮춰도 투자 유치 난항...앤트로픽 상장 여파",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218001",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-01T09:06:27+00:00",
+  "collected_at": "2026-12-01T19:57:32.813857+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "기업가치",
+   "투자 유치",
+   "상장"
+  ],
+  "score": 4,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI",
+   "Anthropic"
+  ],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
+  "id": "6946657c585998f1",
+  "title": "노타, SBVA·SK네트웍스 등서 334억 투자 유치…\"AI 추론 최적화 글로벌 확대\"",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218003",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-01T08:57:31+00:00",
+  "collected_at": "2026-12-01T19:57:32.813857+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "투자 유치",
+   "최적화"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "7b24a684ff7a5ea9",
+  "title": "구글, 검색 넘어 맞춤형 정보 제공...없는 콘텐츠도 AI로 생성",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=217977",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-01T08:56:54+00:00",
+  "collected_at": "2026-12-01T19:57:32.813857+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "abe4b207962dbfc3",
+  "title": "샤오미, 픽셀 단위 공간 인식하는 4B 모델 '렌즈 제로' 공개",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=217991",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-01T08:42:17+00:00",
+  "collected_at": "2026-12-01T19:57:32.813857+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "공개",
+   "모델"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
   "id": "139d1e150dbe743f",
   "title": "사카나 AI CEO \"파운데이션 모델, 역사상 가장 빠르게 가치 하락하는 자산\"",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=217994",
@@ -17,6 +624,26 @@
   ],
   "score": 2,
   "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "7ed52d05c039e2e4",
+  "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+  "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-01T08:30:00+00:00",
+  "collected_at": "2026-12-01T19:57:32.813857+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "model"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
   "relevant": true,
   "companies": [],
   "orgs": [],
@@ -1003,8 +1630,8 @@
   ],
   "orgs": [],
   "cluster_id": "032cb937eeac7991",
-  "cluster_size": 2,
-  "cluster_sources": 1,
+  "cluster_size": 3,
+  "cluster_sources": 2,
   "score_v2": 3
  },
  {
