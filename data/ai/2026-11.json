@@ -432,6 +432,28 @@
   "score_v2": 2
  },
  {
+  "id": "c65e8a3d6f9405fa",
+  "title": "Visual Foundation Models and Force: 13 Models Benchmarked on Contact and Magnitude",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aMmVhaThySElXai11ZmFqX1BmbEpqZzhzSG5oNlRhX2V6dFAtLV9BY2hmSFpicEo1dDFuaWhJZTRKb3hDNkVqbHdHNU5mY3ZHTjhBdHdUVEdkN0FQS2ZkWUEybmV2QVJQVC1RX2VfeGFkVmRHM1ljZjRVYw?oc=5",
+  "source": "GitHub",
+  "source_type": "media",
+  "published_at": "2026-11-30T16:00:00+00:00",
+  "collected_at": "2026-12-01T08:45:28.797632+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "model"
+  ],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
   "id": "44262681ed304eff",
   "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
   "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
@@ -675,7 +697,11 @@
    "Amazon"
   ],
   "orgs": [],
-  "score_v2": 3
+  "score_v2": 3,
+  "cluster_id": "032cb937eeac7991",
+  "cluster_size": 2,
+  "cluster_sources": 1,
+  "cluster_lead": true
  },
  {
   "id": "ce7835f26514730a",

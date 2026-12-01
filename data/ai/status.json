@@ -1,9 +1,9 @@
 {
  "last_run": {
-  "started_at": "2026-11-30T23:42:43.317213+00:00",
-  "finished_at": "2026-11-30T23:42:46.254535+00:00",
+  "started_at": "2026-12-01T08:45:28.797632+00:00",
+  "finished_at": "2026-12-01T08:45:32.367525+00:00",
   "candidates": 300,
-  "added": 35,
+  "added": 53,
   "failed": [],
   "noted": [],
   "blocked": {}
@@ -11,8 +11,8 @@
  "sources": {
   "OpenAI News": {
    "ok": true,
-   "last_run_at": "2026-11-30T23:42:43.317213+00:00",
-   "last_success_at": "2026-11-30T23:42:43.317213+00:00",
+   "last_run_at": "2026-12-01T08:45:28.797632+00:00",
+   "last_success_at": "2026-12-01T08:45:28.797632+00:00",
    "consecutive_failures": 0,
    "entries": 1433,
    "kept": 89,
@@ -36,8 +36,8 @@
   },
   "Google DeepMind": {
    "ok": true,
-   "last_run_at": "2026-11-30T23:42:43.317213+00:00",
-   "last_success_at": "2026-11-30T23:42:43.317213+00:00",
+   "last_run_at": "2026-12-01T08:45:28.797632+00:00",
+   "last_success_at": "2026-12-01T08:45:28.797632+00:00",
    "consecutive_failures": 0,
    "entries": 100,
    "kept": 12,
@@ -58,8 +58,8 @@
   },
   "Hugging Face Blog": {
    "ok": true,
-   "last_run_at": "2026-11-30T23:42:43.317213+00:00",
-   "last_success_at": "2026-11-30T23:42:43.317213+00:00",
+   "last_run_at": "2026-12-01T08:45:28.797632+00:00",
+   "last_success_at": "2026-12-01T08:45:28.797632+00:00",
    "consecutive_failures": 0,
    "entries": 922,
    "kept": 31,
@@ -80,8 +80,8 @@
   },
   "NVIDIA Blog": {
    "ok": true,
-   "last_run_at": "2026-11-30T23:42:43.317213+00:00",
-   "last_success_at": "2026-11-30T23:42:43.317213+00:00",
+   "last_run_at": "2026-12-01T08:45:28.797632+00:00",
+   "last_success_at": "2026-12-01T08:45:28.797632+00:00",
    "consecutive_failures": 0,
    "entries": 18,
    "kept": 18,
@@ -112,15 +112,15 @@
   },
   "TechCrunch AI": {
    "ok": true,
-   "last_run_at": "2026-11-30T23:42:43.317213+00:00",
-   "last_success_at": "2026-11-30T23:42:43.317213+00:00",
+   "last_run_at": "2026-12-01T08:45:28.797632+00:00",
+   "last_success_at": "2026-12-01T08:45:28.797632+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 8
+    "low_relevance": 7
    },
    "filtered": [
     "Nvidia tightens chip controls with new hires and tracking requirements",
@@ -129,11 +129,10 @@
     "From smart contact lenses to smart bandages, tech is getting closer to the human body",
     "Rocket, an Indian rival to Lovable and Replit, is shutting down",
     "Nvidia hits pause on chip shipments to Southeast Asia",
-    "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-    "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks"
+    "Grand Theft Auto VI proves why efficiency isn’t a virtue"
    ],
-   "oldest": "2026-11-25T22:44:32+00:00",
-   "newest": "2026-11-30T21:17:40+00:00",
+   "oldest": "2026-11-26T16:00:00+00:00",
+   "newest": "2026-12-01T08:00:00+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -142,8 +141,8 @@
   },
   "Ars Technica AI": {
    "ok": true,
-   "last_run_at": "2026-11-30T23:42:43.317213+00:00",
-   "last_success_at": "2026-11-30T23:42:43.317213+00:00",
+   "last_run_at": "2026-12-01T08:45:28.797632+00:00",
+   "last_success_at": "2026-12-01T08:45:28.797632+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
@@ -170,8 +169,8 @@
   },
   "AI타임스": {
    "ok": true,
-   "last_run_at": "2026-11-30T23:42:43.317213+00:00",
-   "last_success_at": "2026-11-30T23:42:43.317213+00:00",
+   "last_run_at": "2026-12-01T08:45:28.797632+00:00",
+   "last_success_at": "2026-12-01T08:45:28.797632+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
@@ -181,19 +180,19 @@
     "low_relevance": 11
    },
    "filtered": [
-    "국가 R&D 연구데이터 등록, 내년부터 의무화…GIST는 관리계획서 제출 절차 운영",
-    "라마인덱스, CPU서 구동하는 810만 매개변수 OCR 모델 공개",
-    "스마트 안경 직장 내 사용 제한 잇따라...기밀 유출·몰래 촬영 문제",
-    "엔비디아 GPU 배분 기준은...고객 구성·자금력·데이터센터 구축 능력",
-    "이통업계, '5G 단독모드' 서비스 잇따라 상용화",
-    "전쟁 인프라 된 스타링크...우크라이나 이어 이란서도 군사적 이용 논란",
-    "금융권 해킹, 거래소까지 번져…상장공시시스템 뚫려 138명 정보유출",
-    "네이버, 해군 AX 토대 다진다..해군·한남대 AX 추진 제휴",
-    "차이나텔레콤, 화웨이 칩 8192개로 2850억 매개변수 모델 학습",
-    "머스크 \"구글, 스페이스X 컴퓨팅 자원 추가 임대에 관심\""
+    "EU, 아마존·MS 클라우드에 빅테크 규제 적용 추진",
+    "엔비디아, 황 CEO 복귀 후폭풍...이사진 교체·증원 검토",
+    "엔비디아 GPU 공급 과잉 조짐...서버 재고 늘고 임대료 최대 40% 하락",
+    "“마을의 역사와 자연을 한눈에”… 보성군 기남마을, 석재 안내판 조성",
+    "스페이스X, '커서' 브랜드 폐기...코딩 서비스 '그록 빌드'로 통합",
+    "가온전선 미국 생산법인, 530억 규모 AIDC 배전케이블 계약 수주",
+    "삼성중공업, 세계 첫 대형 부유식 데이터센터 수주 가시권",
+    "중국산 태양광 의존 낮추려는 EU…모듈 조달비용 최대 77% 늘 수도",
+    "수력발전 의존도 90% 키르기스스탄…저수지에 15MW 수상태양광 건설 추진",
+    "국가 R&D 연구데이터 등록, 내년부터 의무화…GIST는 관리계획서 제출 절차 운영"
    ],
-   "oldest": "2026-11-29T05:43:30+00:00",
-   "newest": "2026-11-30T22:44:50+00:00",
+   "oldest": "2026-11-30T08:05:00+00:00",
+   "newest": "2026-12-01T08:30:00+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -202,8 +201,8 @@
   },
   "인공지능신문": {
    "ok": true,
-   "last_run_at": "2026-11-30T23:42:43.317213+00:00",
-   "last_success_at": "2026-11-30T23:42:43.317213+00:00",
+   "last_run_at": "2026-12-01T08:45:28.797632+00:00",
+   "last_success_at": "2026-12-01T08:45:28.797632+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
@@ -213,13 +212,13 @@
     "low_relevance": 4
    },
    "filtered": [
+    "KT, AX 기반 디지털 통신 브랜드 ‘냅냅’ 출범…5G 무제한에 데이터 적게 쓰면 혜택 더 준다",
     "이미타사이언스, 인체 장기 간 상호작용 재현하는 다중장기칩 개발…신약 효능·독성 평가 활용",
     "트럼프, 초지능으로 美 국가 핵심 인프라 지킨다…범정부 사이버보안 역량 총동원",
-    "연합 디지털 트윈 프레임워크 ‘페딧’ 오픈소스 공개…ETRI, 개별 디지털 트윈 연결해 통합 분석·예측",
-    "서울대·日 홋카이도대, 30년 학술교류 기반으로 공동연구 협력 강화"
+    "연합 디지털 트윈 프레임워크 ‘페딧’ 오픈소스 공개…ETRI, 개별 디지털 트윈 연결해 통합 분석·예측"
    ],
-   "oldest": "2026-11-27T00:17:11+00:00",
-   "newest": "2026-11-30T23:33:33+00:00",
+   "oldest": "2026-11-27T08:07:14+00:00",
+   "newest": "2026-12-01T07:14:11+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -228,11 +227,11 @@
   },
   "Anthropic 공식(검색)": {
    "ok": true,
-   "last_run_at": "2026-11-30T23:42:43.317213+00:00",
-   "last_success_at": "2026-11-30T23:42:43.317213+00:00",
+   "last_run_at": "2026-12-01T08:45:28.797632+00:00",
+   "last_success_at": "2026-12-01T08:45:28.797632+00:00",
    "consecutive_failures": 0,
-   "entries": 11,
-   "kept": 6,
+   "entries": 10,
+   "kept": 5,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
@@ -246,8 +245,8 @@
     "[노이즈 제목] - Anthropic",
     "[노이즈 제목] - Anthropic"
    ],
-   "oldest": "2026-11-24T07:48:30+00:00",
-   "newest": "2026-11-30T21:18:27+00:00",
+   "oldest": "2026-11-24T18:04:55+00:00",
+   "newest": "2026-12-01T06:10:23+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -256,19 +255,19 @@
   },
   "Meta AI(검색)": {
    "ok": true,
-   "last_run_at": "2026-11-30T23:42:43.317213+00:00",
-   "last_success_at": "2026-11-30T23:42:43.317213+00:00",
+   "last_run_at": "2026-12-01T08:45:28.797632+00:00",
+   "last_success_at": "2026-12-01T08:45:28.797632+00:00",
    "consecutive_failures": 0,
-   "entries": 4,
-   "kept": 4,
+   "entries": 5,
+   "kept": 5,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0
    },
    "filtered": [],
-   "oldest": "2026-11-28T10:48:18+00:00",
-   "newest": "2026-11-30T03:42:04+00:00",
+   "oldest": "2026-11-28T17:04:03+00:00",
+   "newest": "2026-12-01T06:36:00+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
