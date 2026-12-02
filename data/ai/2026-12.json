@@ -1,5 +1,379 @@
 [
  {
+  "id": "8d911eb36001a8ea",
+  "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+  "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-02T15:06:47+00:00",
+  "collected_at": "2026-12-02T15:20:20.279510+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "d0f803352d4b5c46",
+  "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+  "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-02T14:35:00+00:00",
+  "collected_at": "2026-12-02T15:20:20.279510+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "rolls out",
+   "agent"
+  ],
+  "score": 3,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "cluster_id": "02aec8b53abe4b23",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 3
+ },
+ {
+  "id": "9c24255ea816555a",
+  "title": "AWS is making Anthropic Claude available on-premises for the first time",
+  "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-02T14:00:00+00:00",
+  "collected_at": "2026-12-02T15:20:20.279510+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "Amazon",
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "8d3ef52e32eb442e",
+  "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+  "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-02T13:01:50+00:00",
+  "collected_at": "2026-12-02T15:20:20.279510+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "market"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "8b77985ddf4ea08e",
+  "title": "Motional goes driverless in Las Vegas",
+  "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-02T13:00:00+00:00",
+  "collected_at": "2026-12-02T15:20:20.279510+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "37d9db18320a2c0f",
+  "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+  "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-02T13:00:00+00:00",
+  "collected_at": "2026-12-02T15:20:20.279510+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "agent"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "f63f72233343a30d",
+  "title": "구루이엔티, 美 아이노스 AI와 피지컬 AI 공동 개발…산업안전부터 산림복원까지 글로벌 사업 확대",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43001",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-02T12:50:51+00:00",
+  "collected_at": "2026-12-02T15:20:20.279510+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "안전"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "820f574313c8fc9e",
+  "title": "예진, 공공 AI 데이터로 오픈 모델 고도화…K-AI 리더보드 중소형 모델 1·2위 석권",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43000",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-02T12:04:35+00:00",
+  "collected_at": "2026-12-02T15:20:20.279510+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [
+   "모델·제품 출시"
+  ],
+  "tags": [
+   "고도화",
+   "모델"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "a844a969dbfe4988",
+  "title": "HPE, 인텔 제온 6 기반 ‘논스톱 서버’ 3종 공개…실시간 데이터 분석·에이전틱 AI 운영 지원",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=42999",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-02T10:43:24+00:00",
+  "collected_at": "2026-12-02T15:20:20.279510+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "공개"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "e280952536f8fa12",
+  "title": "국가 AI데이터센터, 고성능 GPU 지원으로 산업 혁신 가속…AI 모델 학습 5개월 단축부터 서비스 상용화까지",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=42998",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-02T10:12:06+00:00",
+  "collected_at": "2026-12-02T15:20:20.279510+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [
+   "모델·제품 출시"
+  ],
+  "tags": [
+   "데이터센터",
+   "gpu",
+   "모델"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "0a6807844e4fb075",
+  "title": "롯데이노베이트, 얼굴인식 성능 시험서 정확도 100%…비전 AI에서 피지컬 AI로 사업 확대",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=42997",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-02T10:01:59+00:00",
+  "collected_at": "2026-12-02T15:20:20.279510+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "비전·멀티모달",
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "f09563ca71a6d683",
+  "title": "씨큐비스타, AI 에이전트 악용 데이터 유출까지 실시간 탐지…‘패킷사이버 v3.0 스케일업’ 출시",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=42996",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-02T09:23:19+00:00",
+  "collected_at": "2026-12-02T15:20:20.279510+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "출시"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "2d74790464713024",
+  "title": "구글, '셀젬마' 공개…100만회 가상 실험으로 암 치료 후보 발굴",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218025",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-02T09:15:55+00:00",
+  "collected_at": "2026-12-02T15:20:20.279510+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "공개"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "5067df98f3e9b975",
+  "title": "GPT-6.2 아스트라, 전문가가 5개월간 설계한 해킹 시험 5시간 만에 돌파",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218039",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-02T09:06:32+00:00",
+  "collected_at": "2026-12-02T15:20:20.279510+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "2b0358748e6e3c27",
+  "title": "AI 모델 '보상 해킹' 발생률 최대 80배 격차…안전성 차이 뚜렷",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218042",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-02T08:50:14+00:00",
+  "collected_at": "2026-12-02T15:20:20.279510+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [
+   "모델·제품 출시"
+  ],
+  "tags": [
+   "안전",
+   "모델"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "cdc6ef2f6b1e0c8f",
+  "title": "AI 개발사도 대화 내용 못 본다…완전동형암호 적용 LLM 등장",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218033",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-02T08:31:41+00:00",
+  "collected_at": "2026-12-02T15:20:20.279510+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "적용"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "5228329a8d0fee06",
+  "title": "구글, AI 검색 '블랙박스' 개방…콘텐츠 클릭 수·클릭률 공개",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218029",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-02T08:21:01+00:00",
+  "collected_at": "2026-12-02T15:20:20.279510+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "공개"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
   "id": "df6eb4eeba79d204",
   "title": "오픈AI, '코덱스' 클라우드 환경에 브라우저·컴퓨터 조작 기능 추가",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=218036",
@@ -873,6 +1247,32 @@
   "companies": [],
   "orgs": [],
   "score_v2": 2
+ },
+ {
+  "id": "02aec8b53abe4b23",
+  "title": "Bringing dots to more people in ChatGPT",
+  "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-02T00:00:00+00:00",
+  "collected_at": "2026-12-02T15:20:20.279510+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "cluster_id": "02aec8b53abe4b23",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 3,
+  "cluster_lead": true
  },
  {
   "id": "0ca7459b6eeb5ca9",
