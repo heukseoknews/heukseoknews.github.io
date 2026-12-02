@@ -5,7 +5,8 @@
 //   anon 차단, 비밀번호 변경 전 user_state 차단·변경 후 허용, 다른 사용자 행 접근 불가, 프로필·변경 필요 값 위조 불가,
 //   서버 상한(악용 방지: 북마크 3,000·폴더 100·태그 200·메모 1,000자)과 화면 한도를 넘는 합친 결과 허용, private 함수 비노출, 관리자 초기화 후 다시 차단,
 //   표시 이름 변경 함수(set_display_name, 0002)의 권한·검사, 채팅(chat_messages·chat_send·chat_list·chat_delete, 0003)의 권한·검사,
-//   기사 피드백(article_feedback, 0006)의 본인 행 권한·검사, 활동 점수(exp_checkin·exp_me·member_levels·exp_totals, 0007)의 권한·하루 1회·공개 조회 필드를 확인한 뒤
+//   기사 피드백(article_feedback, 0006)의 본인 행 권한·검사, 활동 점수(exp_checkin·exp_me·member_levels·exp_totals, 0007)의 권한·하루 1회·공개 조회 필드,
+//   기사 클릭·채팅 공유 적립(exp_click·chat_send·exp_refs, 0008)의 하루 1회·한도·동시 요청을 확인한 뒤
 //   시험 계정을 지운다(채팅 시험 글은 on delete cascade 로 함께 지워지는지 확인)(중간에 실패해도 지운다). 한 항목이 실패해도 남은 항목은 계속 돌린다(계정 만들기 실패만 중단). 필요: SUPABASE_URL, 비밀 키 파일, NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY.
 import { randomBytes } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
@@ -22,6 +23,7 @@ export const STEPS = [
   '2-3. 로그인 안 한 요청: chat_mark_read·chat_read_counts 호출, chat_reads 읽기 막힘(0004)',
   '2-4. 로그인 안 한 요청: article_feedback 읽기·쓰기 막힘(권한 거절 401·403 — 표가 없어서 나는 404 는 실패, 0006)',
   '2-5. 로그인 안 한 요청: exp_checkin·exp_me·member_levels 호출, exp_totals 읽기·쓰기 막힘(권한 거절 401·403 — 함수·표가 없어 나는 404 는 실패, 0007)',
+  '2-6. 로그인 안 한 요청: exp_click 호출, exp_refs 읽기·쓰기 막힘(권한 거절 401·403, 0008)',
   '3. A(비밀번호 변경 전): 자기 변경 필요 = true, user_state 읽기 0행·쓰기 막힘',
   '4. A: profiles(표시 이름·is_admin)·account_security(변경 필요) 고치기 막힘, profiles 만들기 막힘',
   '4-1. A(비밀번호 변경 전): set_display_name 호출 막힘',
@@ -29,6 +31,7 @@ export const STEPS = [
   '4-3. A(비밀번호 변경 전): chat_mark_read·chat_read_counts 막힘(0004)',
   '4-4. A(비밀번호 변경 전): article_feedback 읽기 0행·만들기 막힘(0006)',
   '4-5. A(비밀번호 변경 전): exp_checkin·exp_me·member_levels 막힘, exp_totals 읽기 0행(0007)',
+  '4-6. A(비밀번호 변경 전): exp_click 막힘, exp_refs 읽기 0행(0008)',
   '5. A·B 비밀번호 변경(현재 비밀번호 필요) → 변경 필요 = false(트리거) → A user_state 쓰기·읽기 성공',
   '5-1. A 표시 이름(set_display_name): 거절 검사 먼저(21자·빈 값·공백만·제어 문자·B 의 이름 그대로·공백만 다름·대소문자만 다름) → 정상 변경·profiles 반영 → 바로 두 번째 변경 10분 제한 거절 → profiles 직접 고치기 여전히 막힘',
   '5-2. 채팅: A chat_send(응답 = id·created_at·표시 이름, login_id 없음) → B 가 chat_list·직접 읽기로 봄, 500자 허용·기사 첨부 저장',
@@ -38,8 +41,9 @@ export const STEPS = [
   '5-6. 기사만 있는 글(0004): 본문 없이 기사만 전송됨(body = 빈 문자열) · 본문도 기사도 없으면 거절 · 비관리자 본인 삭제 거절, 관리자가 지우면 본문·기사 비움',
   '5-7. 읽음(0004): B 가 읽음 처리하면 A 의 글 읽음 +1, 글쓴이 본인은 세지 않음, 응답은 id·숫자만 · last_read_id 줄지 않음·최대 id 로 맞춤 · 삭제 글 제외 · chat_reads 직접 읽기·쓰기 막힘',
   '5-8. 피드백(0006): A 가 도움 됨 기록 → created_at 은 서버 시각(보낸 값 무시) → 관련 없음으로 바꾸기 → 잘못된 signal·channel·article_id·같은 기사 두 번째 행 거절 → 취소(지우기) 뒤 0행',
-  '5-9. 활동 점수(0007): A exp_me 처음 0점·Lv1 → exp_checkin +10·연속 1·오늘 출석 → 두 번째 호출은 점수 없음(already) → 시각 인자를 붙인 호출 거절 → 표 직접 쓰기(만들기·고치기·지우기) 막힘 → 본인 행만 읽기 → B 의 member_levels 는 (user_id, level) 만(점수 필드 없음·없는 id 는 행 없음·201명 거절)',
-  '6. B: A 의 행 읽기 0행, 고치기·지우기 0행, A 의 user_id 로 만들기 막힘, 자기 행 user_id 를 A 로 바꾸기 막힘(user_state·article_feedback·exp_totals)',
+  '5-9. 활동 점수(0007, 점수는 직전 값 + 기대 증가량으로 비교): A exp_me 처음 오늘 출석 전·연속 0 → exp_checkin 직전 값 +10·연속 1·오늘 출석 → 두 번째 호출은 점수 없음(already) → 시각 인자를 붙인 호출 거절 → 표 직접 쓰기(만들기·고치기·지우기) 막힘 → 본인 행만 읽기 → B 의 member_levels 는 (user_id, level) 만(점수 필드 없음·없는 id 는 행 없음·201명 거절)',
+  '5-10. 기사 클릭·채팅 공유(0008): A exp_click +1 → 같은 기사 두 번째 0점 → 잘못된 id·점수 인자 거절 → 같은 기사 동시 5번 = 한 번만 적립 → 서로 다른 12개 동시 = 하루 10점 → 한도 뒤 0점 → 최근 적립 클릭은 한 줄 → exp_refs 본인 읽기 10행(한도에 막힌 클릭은 기록 없음)·직접 쓰기·service_role 읽기 막힘 → 기사 첨부 채팅 글 공유 +3 → 같은 기사 또는 첨부 오류 시 점수 그대로(오류는 글도 저장 안 됨) → 하루 9점(네 번째 기사는 글만 저장)',
+  '6. B: A 의 행 읽기 0행, 고치기·지우기 0행, A 의 user_id 로 만들기 막힘, 자기 행 user_id 를 A 로 바꾸기 막힘(user_state·article_feedback·exp_totals·exp_refs)',
   '7. A: 서버 상한 초과(북마크 3,001·폴더 101·태그 201·메모 1,001자·북마크당 태그 51) 거절, 화면 한도를 넘는 합친 결과(북마크 2,000·폴더 40·태그 100)와 상한 경계(3,000·100·200) 저장 성공',
   '7-1. A: 사용자당 채널 행 10개 상한(11번째 거절)',
   '8. A: private 함수(password_ready) 직접 호출 불가',
@@ -134,6 +138,9 @@ export async function runVerify({ admin, anonFor, out, redactor }) {
     await deniedPerm('2-5. anon member_levels 막힘', () => anon.rpc('member_levels', { p_ids: [ids[A]] }));
     await deniedPerm('2-5. anon exp_totals 읽기 막힘', () => anon.select('exp_totals', 'select=*&limit=1'));
     await deniedPerm('2-5. anon exp_totals 쓰기 막힘', () => anon.insert('exp_totals', { user_id: ids[A], total: 999 }));
+    await deniedPerm('2-6. anon exp_click 막힘', () => anon.rpc('exp_click', { p_article_id: 'zzv-anon' }));
+    await deniedPerm('2-6. anon exp_refs 읽기 막힘', () => anon.select('exp_refs', 'select=*&limit=1'));
+    await deniedPerm('2-6. anon exp_refs 쓰기 막힘', () => anon.insert('exp_refs', { user_id: ids[A], kind: 'click', article_id: 'zzv-anon', day: '2000-01-01' }));
 
     // 3·4. A 변경 전
     const tokens = {};
@@ -159,6 +166,8 @@ export async function runVerify({ admin, anonFor, out, redactor }) {
     await deniedWith('4-5. A(변경 전) exp_me 막힘', () => asA.rpc('exp_me', {}), 'not_allowed');
     await deniedWith('4-5. A(변경 전) member_levels 막힘', () => asA.rpc('member_levels', { p_ids: [ids[A]] }), 'not_allowed');
     await rows0('4-5. A(변경 전) exp_totals 읽기 0행', () => asA.select('exp_totals', 'select=*'));
+    await deniedWith('4-6. A(변경 전) exp_click 막힘', () => asA.rpc('exp_click', { p_article_id: 'zzv-before' }), 'not_allowed');
+    await rows0('4-6. A(변경 전) exp_refs 읽기 0행', () => asA.select('exp_refs', 'select=*'));
 
     // 5. 비밀번호 변경
     for (const lid of [A, B]) {
@@ -347,22 +356,63 @@ export async function runVerify({ admin, anonFor, out, redactor }) {
 
     // 5-9. 활동 점수(0007). 날짜는 서버 시계로만 정해지므로 오늘 처음 출석하는 새 계정 기준으로 본다
     const noScore = o => { const t = JSON.stringify(o ?? ''); return !/"(total|streak|points|exp)"/.test(t); };
-    await check('5-9. A exp_me 처음: 0점·Lv1·오늘 출석 전·연속 0', async () => { const r = await asA.rpc('exp_me', {}); return [r?.total === 0 && r?.level === 1 && r?.checked_today === false && r?.streak === 0, `점수 ${r?.total} Lv${r?.level}`]; });
-    await check('5-9. A exp_checkin: +10·연속 1·오늘 출석', async () => { const r = await asA.rpc('exp_checkin', {}); return [r?.already === false && r?.granted === 10 && r?.streak === 1 && r?.total === 10 && r?.checked_today === true, `+${r?.granted} 연속 ${r?.streak}`]; });
-    await check('5-9. A 두 번째 exp_checkin: 점수 없음(already)·누적 그대로', async () => { const r = await asA.rpc('exp_checkin', {}); return [r?.already === true && r?.granted === 0 && r?.total === 10, `+${r?.granted} 누적 ${r?.total}`]; });
+    // 앞 단계(5-2·5-6)에서 A 가 기사를 붙인 채팅 글을 보냈으면 공유 점수(+3)가 이미 있을 수 있어, 고정값 대신 '직전 값 + 기대 증가량'으로 본다
+    const lvOf = t => { let lv = 1, floor = 0, need = 8; while (lv < 40 && t >= floor + need) { floor += need; lv++; need = 8 + 3 * (lv - 1); } return lv; };
+    let base0;
+    await check('5-9. A exp_me 처음: 오늘 출석 전·연속 0·레벨은 누적과 맞음(누적은 앞 단계의 공유 점수만 있을 수 있음)', async () => { const r = await asA.rpc('exp_me', {}); base0 = r?.total; return [Number.isInteger(base0) && base0 >= 0 && base0 <= 9 && r?.level === lvOf(base0) && r?.checked_today === false && r?.streak === 0, `누적 ${base0} Lv${r?.level}`]; });
+    await check('5-9. A exp_checkin: 직전 값 +10·연속 1·오늘 출석', async () => { const r = await asA.rpc('exp_checkin', {}); return [r?.already === false && r?.granted === 10 && r?.streak === 1 && r?.total === base0 + 10 && r?.checked_today === true, `+${r?.granted} 연속 ${r?.streak}`]; });
+    await check('5-9. A 두 번째 exp_checkin: 점수 없음(already)·누적 그대로', async () => { const r = await asA.rpc('exp_checkin', {}); return [r?.already === true && r?.granted === 0 && r?.total === base0 + 10, `+${r?.granted} 누적 ${r?.total}`]; });
     await denied('5-9. 시각 인자를 붙인 exp_checkin 거절(클라이언트 시각은 받지 않음)', () => asA.rpc('exp_checkin', { p_at: '2000-01-01T00:00:00Z' }));
-    await check('5-9. 그 뒤에도 A 누적 10', async () => (await asA.rpc('exp_me', {}))?.total === 10);
+    await check('5-9. 그 뒤에도 A 누적은 직전 값 +10', async () => (await asA.rpc('exp_me', {}))?.total === base0 + 10);
     await deniedPerm('5-9. A 표 직접 만들기 막힘(exp_totals)', () => asA.insert('exp_totals', { user_id: ids[A], total: 99999 }));
     await deniedPerm('5-9. A 표 직접 고치기 막힘(exp_totals total)', () => asA.patch('exp_totals', `user_id=eq.${ids[A]}`, { total: 99999 }));
     await deniedPerm('5-9. A 표 직접 지우기 막힘(exp_totals)', () => asA.remove('exp_totals', `user_id=eq.${ids[A]}`));
-    await check('5-9. A 본인 exp_totals 읽기 1행(누적 10)', async () => { const d = (await asA.select('exp_totals', 'select=total,streak')) || []; return [d.length === 1 && d[0].total === 10, `${d.length}행`]; });
-    await check('5-9. 관리 키로 본 서버 값도 누적 10(99999 로 못 바꿈)', async () => { const d = (await admin.select('exp_totals', `select=total&user_id=eq.${ids[A]}`)) || []; return [d.length === 1 && d[0].total === 10, `${d[0]?.total ?? '없음'}`]; });
+    await check('5-9. A 본인 exp_totals 읽기 1행(직전 값 +10)', async () => { const d = (await asA.select('exp_totals', 'select=total,streak')) || []; return [d.length === 1 && d[0].total === base0 + 10, `${d.length}행`]; });
+    await check('5-9. 관리 키로 본 서버 값도 직전 값 +10(99999 로 못 바꿈)', async () => { const d = (await admin.select('exp_totals', `select=total&user_id=eq.${ids[A]}`)) || []; return [d.length === 1 && d[0].total === base0 + 10, `${d[0]?.total ?? '없음'}`]; });
     const NOBODY = '00000000-0000-4000-8000-000000000000';
-    await check('5-9. B member_levels: (user_id, level) 두 필드뿐(A 10점 = Lv2, B = Lv1)·점수 없음·없는 id 는 행 없음', async () => {
+    await check('5-9. B member_levels: (user_id, level) 두 필드뿐(레벨은 각자의 exp_me 와 같음)·점수 없음·없는 id 는 행 없음', async () => {
+      const [mA, mB] = [await asA.rpc('exp_me', {}), await asB.rpc('exp_me', {})];
       const r = await asB.rpc('member_levels', { p_ids: [ids[A], ids[B], NOBODY] });
-      return [Array.isArray(r) && r.length === 2 && r.every(x => Object.keys(x).sort().join(',') === 'level,user_id' && x.level === (x.user_id === ids[A] ? 2 : 1)) && noScore(r) && !r.some(x => x.user_id === NOBODY), `${Array.isArray(r) ? r.length : '?'}행`];
+      return [Array.isArray(r) && r.length === 2 && r.every(x => Object.keys(x).sort().join(',') === 'level,user_id' && x.level === (x.user_id === ids[A] ? mA?.level : mB?.level)) && noScore(r) && !r.some(x => x.user_id === NOBODY), `${Array.isArray(r) ? r.length : '?'}행`];
     });
     await deniedWith('5-9. member_levels 201명 거절', () => asB.rpc('member_levels', { p_ids: Array.from({ length: 201 }, (_, i) => `00000000-0000-4000-8000-${String(i).padStart(12, '0')}`) }), 'too_many');
+
+    // 5-10. 기사 클릭(+1, 하루 10)·채팅 기사 공유(+3, 하루 9)(0008). 같은 기사 하루 1회, 날짜·점수는 서버가 정한다
+    const quotaOf = async api => (await api.rpc('exp_me', {}))?.quota;
+    const totalOf = async api => (await api.rpc('exp_me', {}))?.total;
+    let t0;
+    await check('5-10. A 기사 클릭 +1(처음 보는 기사)', async () => { t0 = await totalOf(asA); const r = await asA.rpc('exp_click', { p_article_id: 'zzv-click-1' }); return [r?.granted === 1 && (await totalOf(asA)) === t0 + 1, `+${r?.granted}`]; });
+    await check('5-10. 같은 기사 두 번째 클릭은 0점(하루 1회)·누적 그대로', async () => { const r = await asA.rpc('exp_click', { p_article_id: 'zzv-click-1' }); return [r?.granted === 0 && (await totalOf(asA)) === t0 + 1, `+${r?.granted}`]; });
+    await denied('5-10. 잘못된 기사 id 거절(형식)', () => asA.rpc('exp_click', { p_article_id: '../x' }));
+    await denied('5-10. 잘못된 기사 id 거절(65자)', () => asA.rpc('exp_click', { p_article_id: 'a'.repeat(65) }));
+    await denied('5-10. 점수·시각 인자를 붙인 exp_click 거절(기사 id 외에는 받지 않음)', () => asA.rpc('exp_click', { p_article_id: 'zzv-click-2', p_points: 999 }));
+    await check('5-10. 같은 기사를 동시에 5번 눌러도 한 번만 적립(락)', async () => { const rs = await Promise.all(Array.from({ length: 5 }, () => asA.rpc('exp_click', { p_article_id: 'zzv-par-1' }))); const g = rs.reduce((n, r) => n + (r?.granted || 0), 0); return [g === 1, `합계 ${g}`]; });
+    await check('5-10. 서로 다른 기사 12개를 동시에 눌러도 클릭은 하루 10점까지', async () => {
+      const u0 = (await quotaOf(asA))?.click?.used;
+      const rs = await Promise.all(Array.from({ length: 12 }, (_, i) => asA.rpc('exp_click', { p_article_id: `zzv-cap-${i}` })));
+      const g = rs.reduce((n, r) => n + (r?.granted || 0), 0); const q = (await quotaOf(asA))?.click;
+      return [Number.isInteger(u0) && g === 10 - u0 && q?.used === 10 && q?.cap === 10, `이번 ${g}점, 오늘 ${q?.used}/${q?.cap}`];
+    });
+    await check('5-10. 한도 뒤 새 기사도 0점', async () => (await asA.rpc('exp_click', { p_article_id: 'zzv-after-cap' }))?.granted === 0);
+    await check('5-10. 최근 적립: 클릭은 하루 한 줄(+10)로 합쳐짐', async () => { const rec = ((await asA.rpc('exp_me', {}))?.recent || []).filter(x => x.kind === 'click'); return [rec.length === 1 && rec[0].points === 10, `${rec.length}줄`]; });
+    await check('5-10. A 본인 exp_refs 읽기: 클릭 기록 10행(한도에 막힌 클릭은 기록 없음)', async () => { const d = (await asA.select('exp_refs', 'select=kind,article_id')) || []; const c = d.filter(x => x.kind === 'click'); return [c.length === 10, `클릭 ${c.length}행`]; });
+    await deniedPerm('5-10. A exp_refs 직접 만들기 막힘', () => asA.insert('exp_refs', { user_id: ids[A], kind: 'click', article_id: 'zzv-forge', day: '2000-01-01' }));
+    await deniedPerm('5-10. A exp_refs 직접 지우기 막힘', () => asA.remove('exp_refs', `user_id=eq.${ids[A]}`));
+    await deniedPerm('5-10. 관리 키(service_role)로도 exp_refs 직접 읽기 막힘(권한 없음)', () => admin.select('exp_refs', 'select=*&limit=1'));
+    // 공유: 앞 단계의 첨부 글로 이미 +3 이 있을 수 있어 직전 값 기준
+    const shareUsed = async () => (await quotaOf(asA))?.share?.used;
+    const artN = n => ({ id: `zzv-share-${n}`, channel: 'insurance', title: `검증 공유 ${n}`, url: 'https://example.invalid/s' + n });
+    let s0;
+    await step('5-10. 준비: 공유 한도 확인', async () => { s0 = await shareUsed(); return true; });
+    await check('5-10. 기사를 붙인 채팅 글: 공유 +3(저장과 같은 트랜잭션)', async () => { const m = await send(asA, '공유 검증 1', artN(1)); const u = await shareUsed(); return [!!m?.id && Number.isInteger(s0) && s0 <= 6 && u === s0 + 3, `${s0} → ${u}`]; });
+    await check('5-10. 같은 기사를 또 공유해도 글은 저장되고 점수는 그대로(하루 1회)', async () => { const m = await send(asA, '공유 검증 1 다시', artN(1)); return [!!m?.id && (await shareUsed()) === s0 + 3, `${await shareUsed()}`]; });
+    await deniedWith('5-10. 첨부 오류(javascript: 주소)는 거절되고 점수 없음', () => send(asA, '나쁜 첨부', { id: 'zzv-share-bad', channel: 'insurance', title: 'x', url: 'javascript:alert(1)' }), 'article_format');
+    await check('5-10. 첨부 오류 뒤에도 공유 점수 그대로·기록 없음', async () => [(await shareUsed()) === s0 + 3 && !((await asA.select('exp_refs', 'select=article_id&article_id=eq.zzv-share-bad')) || []).length, `${await shareUsed()}`]);
+    await check('5-10. 공유 하루 9점: 세 기사까지 +3씩, 네 번째 기사는 글만 저장', async () => {
+      const m2 = await send(asA, '공유 검증 2', artN(2)), m3 = await send(asA, '공유 검증 3', artN(3)), m4 = await send(asA, '공유 검증 4', artN(4));
+      const q = (await quotaOf(asA))?.share;
+      return [!!m2?.id && !!m3?.id && !!m4?.id && q?.used === 9 && q?.cap === 9, `오늘 ${q?.used}/${q?.cap}`];
+    });
 
     // 6. 다른 사용자
     await rows0('6. B 가 A 의 행 읽기 0행', () => asB.select('user_state', `select=*&user_id=eq.${ids[A]}`));
@@ -371,6 +421,7 @@ export async function runVerify({ admin, anonFor, out, redactor }) {
     await denied('6. B 가 A 의 user_id 로 만들기 막힘', () => asB.insert('user_state', { user_id: ids[A], channel: 'zz-verify-b' }));
     await step('6. 준비: B 자기 user_state 만들기', () => asB.insert('user_state', { channel: CHANNEL }));
     await denied('6. B 가 자기 행 user_id 를 A 로 바꾸기 막힘', () => asB.patch('user_state', `user_id=eq.${ids[B]}&channel=eq.${CHANNEL}`, { user_id: ids[A] }));
+    await rows0('6. B 가 A 의 exp_refs 읽기 0행', () => asB.select('exp_refs', `select=*&user_id=eq.${ids[A]}`));
     await rows0('6. B 가 A 의 exp_totals 읽기 0행', () => asB.select('exp_totals', `select=*&user_id=eq.${ids[A]}`));
     await deniedPerm('6. B 가 A 의 exp_totals 고치기 막힘', () => asB.patch('exp_totals', `user_id=eq.${ids[A]}`, { total: 99999 }));
     await rows0('6. B profiles 에서 A 행 읽기 0행', () => asB.select('profiles', `select=*&user_id=eq.${ids[A]}`));
