@@ -66,7 +66,7 @@ const count = (d: Dismissed) => [A, B, OLD].filter(x => isPendingNew(x, baseline
   const card = readFileSync('components/ArticleCard.tsx', 'utf8');
   assert.match(card, /className=\{'article' \+ \(read \? ' isRead' : ''\)/, '읽음 표시는 모든 탭에서 같게(dim 조건 없음)');
   assert.match(card, /aria-label="치우기\(새 뉴스에서 빼기\)"[^>]*className="readBtn dismissBtn"/, '버튼 칸은 예전 읽음 버튼과 같은 크기·자리');
-  assert.match(card, /onClick=\{\(\) => onRead\(a\.id\)\}/);
+  assert.match(card, /onClick=\{\(\) => \{ onRead\(a\.id\); reportClick\(a\.id\); \}\}/, '링크를 누르면 읽음 표시(그리고 클릭 적립 보고, 0008)');
   assert.ok(card.indexOf('dismiss.onDismiss(a.id)') > card.indexOf('className="cardActions"'), '치우기는 버튼 칸에만(링크에는 없음)');
 }
 
