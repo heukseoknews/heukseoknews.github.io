@@ -104,7 +104,7 @@ const provider = readFileSync('components/FeedbackProvider.tsx', 'utf8');
 assert.ok(provider.includes('useSyncUser(AUTH_MODE)') && provider.includes("import('../lib/feedbackBackend')"), '로그인했을 때만 연결 코드를 불러옴');
 assert.ok(readFileSync('app/[channel]/layout.tsx', 'utf8').includes('<FeedbackProvider>{children}</FeedbackProvider>'));
 assert.ok(readFileSync('components/LoginForm.tsx', 'utf8').includes('<p className="authNote">{LOGIN_NOTE}</p>'));
-assert.equal(LOGIN_NOTE, `${FEEDBACK_NOTE}. 활동 점수도 계정에 저장돼요`);   // 로그인 카드는 피드백 안내에 활동 점수 안내를 덧붙임(0007)
+assert.equal(LOGIN_NOTE, `${FEEDBACK_NOTE}. 활동 점수도 계정에 저장돼요. 읽은 기사 기록은 중복 적립 방지를 위해 며칠만 보관돼요`);   // 로그인 카드는 피드백 안내에 활동 점수 안내를 덧붙임(0007)
 assert.equal(FEEDBACK_NOTE, '북마크·읽음 기록·기사 피드백은 계정에 저장돼요');
 // 기록만: 목록 화면의 거르기·정렬 코드는 피드백을 읽지 않는다
 const page = readFileSync('app/[channel]/page.tsx', 'utf8');

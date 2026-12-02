@@ -16,6 +16,7 @@ import { supabaseChat } from '../lib/chatBackend';
 import { channelColors } from './channelLook';
 import ChatAttach from './ChatAttach';
 import RankBadge from './RankBadge';
+import { reportClick } from '../lib/expClick';
 import { notifyChatRead } from '../lib/chatUnread';
 
 /** /chat/ 화면의 상태 분기: 로그인 꺼진 빌드·로그아웃·확인 전 → 방(Room). 실제 방은 로그인 + 비밀번호 변경 끝난 사용자만. */
@@ -37,7 +38,7 @@ function ArticleChip({ a }: { a: ChatArticle }) {
   const meta = [a.source, articleDate(a.published_at)].filter(Boolean).join(' · ');
   const inner = <><span className="chatArtTop"><span className="chatArtCh">{ch?.name ?? a.channel}</span>{meta && <span className="chatArtMeta">{meta}</span>}</span><span className="chatArtTitle">{a.title}</span></>;
   return isHttpUrl(a.url)
-    ? <a className="chatArt" style={channelColors(a.channel)} href={a.url} target="_blank" rel="noopener noreferrer">{inner}<ExternalLink size={14} aria-hidden="true" className="chatArtGo" /></a>
+    ? <a className="chatArt" style={channelColors(a.channel)} href={a.url} target="_blank" rel="noopener noreferrer" onClick={() => reportClick(a.id)} onAuxClick={e => { if (e.button === 1) reportClick(a.id); }}>{inner}<ExternalLink size={14} aria-hidden="true" className="chatArtGo" /></a>
     : <span className="chatArt" style={channelColors(a.channel)}>{inner}</span>;
 }
 

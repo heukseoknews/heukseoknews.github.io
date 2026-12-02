@@ -12,6 +12,7 @@ import { facetOptions } from '../../lib/facets';
 import { isSafeUrl, loadIndex, loadMonth } from '../../lib/news';
 import { EMPTY_FILTERS, type MyFilters, PERIODS, type Period, type ReadFilter, type SortKey, activeCount, groupByCategory, matches, sortBookmarks } from '../../lib/myBookmarks';
 import { useSaved } from '../../lib/useSaved';
+import { reportClick } from '../../lib/expClick';
 
 const PAGE = 60;
 
@@ -76,7 +77,7 @@ export default function MyBookmarksPage() {
         <h3 className="cardTitle">{b.missing
           ? <span className="headline">기사 정보를 찾을 수 없음 <small>{b.id}</small></span>
           : isSafeUrl(b.url)
-            ? <a className="headline" href={b.url} target="_blank" rel="noopener noreferrer" onClick={() => markRead(b.id)} onAuxClick={e => { if (e.button === 1) markRead(b.id); }}>{b.title}<ExternalLink size={15} aria-hidden="true" /></a>
+            ? <a className="headline" href={b.url} target="_blank" rel="noopener noreferrer" onClick={() => { markRead(b.id); reportClick(b.id); }} onAuxClick={e => { if (e.button === 1) { markRead(b.id); reportClick(b.id); } }}>{b.title}<ExternalLink size={15} aria-hidden="true" /></a>
             : <span className="headline">{b.title} <small>(링크 없음)</small></span>}</h3>
         <div className="meta">
           {b.source && <><span>{b.source}</span><span className="dot" aria-hidden="true">·</span></>}

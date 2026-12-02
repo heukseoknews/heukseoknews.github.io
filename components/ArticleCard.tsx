@@ -5,6 +5,7 @@ import { Article, isSafeUrl } from '../lib/news';
 import { useChannel } from '../lib/channelContext';
 import { BLEND_NOTE, isBlended, stars } from '../lib/stars';
 import { useChatShare } from '../lib/chatShare';
+import { reportClick } from '../lib/expClick';
 import { FEEDBACK_NOTE, SIGNALS, SIGNAL_LABEL } from '../lib/feedback';
 import { useFeedback } from './FeedbackProvider';
 
@@ -46,7 +47,7 @@ export default function ArticleCard({ a, bookmarked, read, rank, fading, group, 
       <span className={a.source_type === 'press' ? 'pill official' : 'pill'}>{a.category}</span>
     </div>
     <h3 className="cardTitle">{isSafeUrl(a.url)
-      ? <a className="headline" href={a.url} target="_blank" rel="noopener noreferrer" onClick={() => onRead(a.id)} onAuxClick={e => { if (e.button === 1) onRead(a.id); }}>{a.title}<ExternalLink size={15} aria-hidden="true" /></a>
+      ? <a className="headline" href={a.url} target="_blank" rel="noopener noreferrer" onClick={() => { onRead(a.id); reportClick(a.id); }} onAuxClick={e => { if (e.button === 1) { onRead(a.id); reportClick(a.id); } }}>{a.title}<ExternalLink size={15} aria-hidden="true" /></a>
       : <span className="headline">{a.title} <small>(링크 없음)</small></span>}</h3>
     {/* 버튼 줄(가로): 왼쪽부터 [관련 없음][도움 됨](로그인 중) [치우기(새 뉴스만)] [채팅에 올리기(로그인 중)] [북마크]. 오른쪽 정렬이라 북마크는 모든 탭에서 맨 오른쪽, 채팅은 그 왼쪽 고정.
         넓은 화면은 칩·제목 줄 오른쪽, 좁은 화면(≤560px)은 매체·별점 줄 오른쪽(app/globals.css .cardGrid). 키보드 순서: 제목 → 버튼 → 같은 사건 */}
@@ -80,7 +81,7 @@ export default function ArticleCard({ a, bookmarked, read, rank, fading, group, 
           <div className="groupItem">
             <div className="groupMeta">{hit && <span className="hitTag">일치</span>}<span>{o.source}</span><span className="dot" aria-hidden="true">·</span><time dateTime={o.published_at}>{fmt(o.published_at)}</time>{group.isRead(o.id) && <span className="read">읽음</span>}</div>
             {isSafeUrl(o.url)
-              ? <a className="groupTitle" href={o.url} target="_blank" rel="noopener noreferrer" onClick={() => onRead(o.id)} onAuxClick={e => { if (e.button === 1) onRead(o.id); }}>{o.title}</a>
+              ? <a className="groupTitle" href={o.url} target="_blank" rel="noopener noreferrer" onClick={() => { onRead(o.id); reportClick(o.id); }} onAuxClick={e => { if (e.button === 1) { onRead(o.id); reportClick(o.id); } }}>{o.title}</a>
               : <span className="groupTitle">{o.title}</span>}
           </div>
           <button type="button" className="bookmark small" aria-label={bm ? '북마크 해제' : '북마크 추가'} aria-pressed={bm} onClick={e => { pop(e); onBookmark(o); }} onAnimationEnd={unpop}><Bookmark size={18} className={bm ? 'saved' : undefined} aria-hidden="true" /></button>
