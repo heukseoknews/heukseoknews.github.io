@@ -7007,6 +7007,18 @@
    "scored_at": "2026-12-01T04:32:40Z"
   }
  ],
+ "c65e8a3d6f9405fa": [
+  {
+   "model": "exaone3.5:7.8b",
+   "model_digest": "c7c4e3d1ca22fe9225f18b35eb719f67e2ca96a42e7fd17294a45b83ba8fbf03",
+   "ollama_version": "0.40.16",
+   "prompt_version": "v1-e2ev",
+   "provisional": false,
+   "score_ev": 4.012,
+   "score_int": 4,
+   "scored_at": "2026-12-02T07:52:13Z"
+  }
+ ],
  "c6cf2a3f9894822e": [
   {
    "model": "exaone3.5:7.8b",
