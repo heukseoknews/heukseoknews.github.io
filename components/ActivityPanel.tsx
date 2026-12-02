@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { CalendarCheck } from 'lucide-react';
 import { AUTH_MODE } from '../lib/authConfig';
 import { loginHref } from '../lib/auth';
-import { EXP_NOT_READY, type ExpFail, type ExpMe, levelInfo, kindLabel } from '../lib/exp';
+import { EXP_NOT_READY, type ExpFail, type ExpMe, QUOTA_LABEL, QUOTA_ORDER, levelInfo, kindLabel } from '../lib/exp';
 import { ME_ACTIVITY, ME_HOME } from '../lib/me';
 import { useAccount, useSyncUser } from '../lib/useAccount';
 import RankBadge from './RankBadge';
@@ -86,6 +86,7 @@ export default function ActivityPanel() {
       <span className="expStreak">연속 출석 {me.streak.toLocaleString()}일</span>
     </div>
     <p id="expNote" className="nameMsg ok" role="status">{note}</p>
+    {me.quota && <ul className="expQuota" aria-label="오늘 적립 한도">{QUOTA_ORDER.filter(k => me.quota![k]).map(k => { const q = me.quota![k]; return <li key={k} className={q.used >= q.cap ? 'full' : ''}>{QUOTA_LABEL[k]} {q.used}/{q.cap}</li>; })}</ul>}
     <h3 className="expSub">최근 적립</h3>
     {me.recent.length === 0 ? <p className="dataNote">아직 적립 내역이 없습니다.</p>
       : <ul className="expLog">{me.recent.map((r, i) => <li key={i}><span>{dayText(r.day)}</span><span>{kindLabel(r.kind)}</span><b>+{r.points}</b></li>)}</ul>}

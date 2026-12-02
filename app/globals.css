@@ -458,3 +458,5 @@ button:disabled{cursor:default}
 .expLog li{display:flex;gap:12px;padding:8px 0;border-top:1px solid var(--line);font-size:var(--fs-14, .9rem)}
 .expLog li span:first-child{color:var(--muted);min-width:64px}
 .expLog li span:nth-child(2){flex:1}
+.expQuota{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:4px 16px;font-size:var(--fs-13);color:var(--muted)}
+.expQuota .full{color:var(--accent-strong);font-weight:700}

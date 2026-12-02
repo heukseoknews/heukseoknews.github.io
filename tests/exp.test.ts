@@ -58,10 +58,18 @@ assert.equal(seed('level_base'), EXP_CONFIG.base); assert.equal(seed('level_step
 assert.equal(seed('ranks') * seed('tiers'), maxLevel()); assert.equal(seed('streak_every'), EXP_CONFIG.streakEvery);
 assert.ok(/maxlv int := private\.exp_setting\('ranks'\) \* private\.exp_setting\('tiers'\)/.test(sql), '서버에서 ranks·tiers 는 최고 레벨 계산에만 쓰임');
 assert.equal((sql.match(/exp_setting\('(ranks|tiers)'\)/g) ?? []).length, 2);
-for (const [kind, k] of Object.entries(EXP_KINDS)) {
+for (const kind of ['checkin', 'streak_bonus']) {   // 0007 의 종류
+  const k = EXP_KINDS[kind];
   const m = new RegExp(`\\('${kind}', (\\d+), (\\d+)\\)`).exec(sql);
   assert.ok(m, `${kind} 시드`); assert.deepEqual([Number(m![1]), Number(m![2])], [k.points, k.dailyCap], kind);
 }
+const sql8 = readFileSync(new URL('../supabase/migrations/0008_exp_click_share.sql', import.meta.url), 'utf8');
+for (const kind of ['click', 'share']) {   // 0008 의 종류
+  const k = EXP_KINDS[kind];
+  const m = new RegExp(`\\('${kind}', (\\d+), (\\d+), (true|false)\\)`).exec(sql8);
+  assert.ok(m, `${kind} 시드(0008)`); assert.deepEqual([Number(m![1]), Number(m![2])], [k.points, k.dailyCap], kind);
+}
+assert.deepEqual(Object.keys(EXP_KINDS).sort(), ['checkin', 'click', 'share', 'streak_bonus']);
 
 // ---------- SQL 구조(정적 검사) ----------
 assert.ok(sql.includes("at time zone 'Asia/Seoul'"), '한국 날짜로 판단');
@@ -145,6 +153,6 @@ assert.deepEqual(ME_MENU.map(m => m.href), ['/me/', '/me/data/']);              
 assert.deepEqual(meMenu(false).map(m => m.href), ['/me/', '/me/data/']);
 assert.deepEqual(meMenu(true).map(m => m.href), ['/me/', '/me/data/', '/me/activity/', '/me/account/']);
 assert.equal(ME_ACTIVITY.label, '활동');
-assert.ok(LOGIN_NOTE.endsWith('활동 점수도 계정에 저장돼요'));
+assert.ok(LOGIN_NOTE.includes('활동 점수도 계정에 저장돼요') && LOGIN_NOTE.endsWith('읽은 기사 기록은 중복 적립 방지를 위해 며칠만 보관돼요'));
 
 console.log('exp.test.ts 통과');

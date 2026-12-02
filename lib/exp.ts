@@ -13,7 +13,12 @@ export type ExpConfig = { base: number; step: number; tiers: number; steps: numb
 export const EXP_KINDS: Record<string, { points: number; dailyCap: number; label: string }> = {
   checkin: { points: 10, dailyCap: 10, label: '출석' },
   streak_bonus: { points: 20, dailyCap: 20, label: '연속 출석 보너스' },
+  click: { points: 1, dailyCap: 10, label: '기사 읽기' },      // 0008: 같은 기사 하루 1회, 내역은 하루 한 줄로 합쳐짐
+  share: { points: 3, dailyCap: 9, label: '채팅 공유' },        // 0008: 기사를 붙인 채팅 글, 같은 기사 하루 1회
 };
+/** 활동 화면의 하루 한도 줄(서버 quota 키 순서) */
+export const QUOTA_LABEL: Record<string, string> = { click: '오늘 클릭 점수', share: '오늘 공유 점수' };
+export const QUOTA_ORDER = ['click', 'share'] as const;
 export const kindLabel = (kind: string) => EXP_KINDS[kind]?.label ?? '활동';
 
 /** 티어(낮은 순). 표시는 '골드 III' 처럼 티어 이름 + 로마 숫자 단계 */
@@ -85,6 +90,7 @@ export type ExpEntry = { day: string; kind: string; points: number; at: string }
 export type ExpMe = {
   total: number; level: number; floor: number; next: number | null; streak: number;
   checkedToday: boolean; today: string; recent: ExpEntry[];
+  quota?: Record<string, { used: number; cap: number }>;   // 0008 이후 서버만 보냄: 없어도 화면은 그대로
   already?: boolean; granted?: number; bonus?: number;
 };
 const isInt = (v: unknown): v is number => typeof v === 'number' && Number.isInteger(v);
@@ -101,6 +107,14 @@ export function parseExpMe(data: unknown): ExpMe | null {
     if (isDay(e?.day) && typeof e.kind === 'string' && isInt(e.points) && typeof e.at === 'string') recent.push({ day: e.day, kind: e.kind, points: e.points, at: e.at });
   }
   const out: ExpMe = { total: o.total, level: o.level, floor: o.floor, next: o.next as number | null, streak: o.streak, checkedToday: o.checked_today === true, today: o.today, recent };
+  if (o.quota && typeof o.quota === 'object' && !Array.isArray(o.quota)) {
+    const q: Record<string, { used: number; cap: number }> = {};
+    for (const [k, v] of Object.entries(o.quota as Record<string, unknown>)) {
+      const e = v as Record<string, unknown>;
+      if (isInt(e?.used) && isInt(e?.cap) && e.cap > 0) q[k] = { used: e.used, cap: e.cap };
+    }
+    if (Object.keys(q).length) out.quota = q;
+  }
   if (typeof o.already === 'boolean') out.already = o.already;
   if (isInt(o.granted)) out.granted = o.granted;
   if (isInt(o.bonus)) out.bonus = o.bonus;
