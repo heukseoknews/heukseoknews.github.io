@@ -18,8 +18,8 @@
   ],
   "orgs": [],
   "cluster_id": "ef7ed51489e9ed39",
-  "cluster_size": 46,
-  "cluster_sources": 46,
+  "cluster_size": 50,
+  "cluster_sources": 50,
   "score_v2": 4
  },
  {
@@ -64,8 +64,8 @@
   ],
   "orgs": [],
   "cluster_id": "ef7ed51489e9ed39",
-  "cluster_size": 46,
-  "cluster_sources": 46,
+  "cluster_size": 50,
+  "cluster_sources": 50,
   "score_v2": 4
  },
  {
@@ -87,8 +87,8 @@
   ],
   "orgs": [],
   "cluster_id": "3d2fbf853022e008",
-  "cluster_size": 37,
-  "cluster_sources": 36,
+  "cluster_size": 38,
+  "cluster_sources": 37,
   "score_v2": 3
  },
  {
@@ -113,8 +113,8 @@
   ],
   "orgs": [],
   "cluster_id": "b9360623c0f74c86",
-  "cluster_size": 21,
-  "cluster_sources": 21,
+  "cluster_size": 22,
+  "cluster_sources": 22,
   "score_v2": 4,
   "cluster_lead": true
  },
@@ -137,8 +137,8 @@
   ],
   "orgs": [],
   "cluster_id": "3d2fbf853022e008",
-  "cluster_size": 37,
-  "cluster_sources": 36,
+  "cluster_size": 38,
+  "cluster_sources": 37,
   "score_v2": 3,
   "cluster_lead": true
  },
@@ -161,8 +161,8 @@
   ],
   "orgs": [],
   "cluster_id": "ef7ed51489e9ed39",
-  "cluster_size": 46,
-  "cluster_sources": 46,
+  "cluster_size": 50,
+  "cluster_sources": 50,
   "score_v2": 4,
   "cluster_lead": true
  },
@@ -185,8 +185,8 @@
   ],
   "orgs": [],
   "cluster_id": "3d2fbf853022e008",
-  "cluster_size": 37,
-  "cluster_sources": 36,
+  "cluster_size": 38,
+  "cluster_sources": 37,
   "score_v2": 3
  },
  {
@@ -228,8 +228,8 @@
   ],
   "orgs": [],
   "cluster_id": "3d2fbf853022e008",
-  "cluster_size": 37,
-  "cluster_sources": 36,
+  "cluster_size": 38,
+  "cluster_sources": 37,
   "score_v2": 3
  },
  {
@@ -254,8 +254,8 @@
   ],
   "orgs": [],
   "cluster_id": "b9360623c0f74c86",
-  "cluster_size": 21,
-  "cluster_sources": 21,
+  "cluster_size": 22,
+  "cluster_sources": 22,
   "score_v2": 4
  },
  {
@@ -328,8 +328,8 @@
   ],
   "orgs": [],
   "cluster_id": "b9360623c0f74c86",
-  "cluster_size": 21,
-  "cluster_sources": 21,
+  "cluster_size": 22,
+  "cluster_sources": 22,
   "score_v2": 4
  },
  {
@@ -390,7 +390,11 @@
    "현대해상"
   ],
   "orgs": [],
-  "score_v2": 2
+  "score_v2": 2,
+  "cluster_id": "cbafeea21afd0280",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "cluster_lead": true
  },
  {
   "id": "39145c56b3c5f222",
@@ -498,8 +502,8 @@
   ],
   "orgs": [],
   "cluster_id": "3d2fbf853022e008",
-  "cluster_size": 37,
-  "cluster_sources": 36,
+  "cluster_size": 38,
+  "cluster_sources": 37,
   "score_v2": 3
  },
  {
@@ -561,7 +565,11 @@
    "KDB생명"
   ],
   "orgs": [],
-  "score_v2": 3
+  "score_v2": 3,
+  "cluster_id": "3b7a2c4dd7cbaa85",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "cluster_lead": true
  },
  {
   "id": "25c1af0e81bac7dd",
@@ -647,7 +655,10 @@
   "relevant": false,
   "companies": [],
   "orgs": [],
-  "score_v2": 1
+  "score_v2": 1,
+  "cluster_id": "05ae53e8775a9e8b",
+  "cluster_size": 4,
+  "cluster_sources": 4
  },
  {
   "id": "b15bf0f47a3f0460",
@@ -893,6 +904,27 @@
   "score_v2": 2
  },
  {
+  "id": "1b4f73e130f66521",
+  "title": "삼성자산운용, ETF부터 연금까지 시장 선도…혁신으로 쌓은 경쟁력",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0bExMeWNPNW00LTdpdWRNYWRQTkYxREhFeTZwdnlMN0pQQkJrWmFrZllRS2JEN2NXd08zNWxXdUo4SXlhZWZVTW4yZnpnQ3d1eTYwX29MbWZSTnZiZ2QyRFhIeEZyTjI0R2NIaGNR0gFuQVVfeXFMUDRsTEx5Y081bTQtN2l1ZE1hZFBORjFESEV5NnB2eUw3SlBCQmtaYWtmWVFLYkQ3Y1d3TzM1bFd1SjhJeWFlZlVNbjJmemdDd3V5NjBfb0xtZlJOdmJnZDJEWEh4RnJOMjRHY0hoY1E?oc=5",
+  "source": "머니투데이",
+  "source_type": "media",
+  "published_at": "2026-11-30T21:00:00+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "금융시장·자산운용",
+  "sub_categories": [],
+  "tags": [
+   "자산운용",
+   "ETF"
+  ],
+  "score": 3,
+  "feed_name": "주요 경제지·금융시장",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
   "id": "8d74adba374bf3f5",
   "title": "전세계약 조기 종료하면 보증보험료 돌려받는다…금감원, 미환급 보험료 찾아주기 나서",
   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BOGt4MFF1SU5USzQ3ZkY2VjRFczUzdmtlRDZ6MDZCTG9TWDJYUDRqWXRveVFXSnItb0VmZ1ZlZlUxZExuTFdET1hTa3pIbFVVRFljeUdFTnA1enRjci1CcXN2T2owcEZzcWp3NEE3SW0?oc=5",
@@ -1016,6 +1048,31 @@
   "score_v2": 2
  },
  {
+  "id": "6d193c90b3f62e48",
+  "title": "현대해상 이석현 대표, ‘사람 살리는 금융’ 릴레이 캠페인 동참 By EBN",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vdktQX2pwQktoY2otNmg5Sm1xRWRzTDJoVHhXeloxaXZPLVJuQ1dNYXJuaTU2WkdtNHkyQkY1bU1TTEtxOWFReWhwUHhGcllHLWVQRzNacFNRUDlkVGZmb1YwZjVRS09hdTA4WG1kUXA?oc=5",
+  "source": "Investing.com 한국어",
+  "source_type": "media",
+  "published_at": "2026-11-30T12:55:00+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "손보사·현대해상",
+  "relevant": false,
+  "companies": [
+   "현대해상"
+  ],
+  "orgs": [],
+  "cluster_id": "0b47a8be0d913aff",
+  "cluster_size": 56,
+  "cluster_sources": 56,
+  "score_v2": 1
+ },
+ {
   "id": "55823b439df876e8",
   "title": "KB손보, 드론 커뮤니티 의견 담아 드론보험 개정 출시",
   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wbFJwTGdPTVlSM1BZLTlzN0xEZFkxNUUyQXNJRXhhRW9aUTZaUDlkb3l5VmFtcG1lbl9Vd1R0ZEpnTk90a1FUUDlvNG5tVnlZY2l1dVRORkVORVhFc0FOdUJGMlVVYkFI?oc=5",
@@ -1038,8 +1095,8 @@
   ],
   "orgs": [],
   "cluster_id": "0bea91a1facf120d",
-  "cluster_size": 26,
-  "cluster_sources": 26,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 4
  },
  {
@@ -1081,8 +1138,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -1172,9 +1229,34 @@
   ],
   "orgs": [],
   "cluster_id": "0bea91a1facf120d",
-  "cluster_size": 26,
-  "cluster_sources": 26,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 4
+ },
+ {
+  "id": "e8198d127a76374c",
+  "title": "이석현 현대해상 대표, '사람 살리는 금융' 캠페인 동참",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42aHVWUm1SUGF0ZUpJUEs1RVlYMHNzVmlxN1B3MHlPeENhaF9TODhFY2hLOU5ObUpReUFRc25sMC1ISV9ZWUlocDNxeTNpMmlMZXU4Ymt6QnVDWThkeG9jQ3N1UUstd3lHTDJpMVM5Qmw?oc=5",
+  "source": "코리아리포트",
+  "source_type": "media",
+  "published_at": "2026-11-30T11:11:01+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "기관·보험연구원",
+  "relevant": false,
+  "companies": [
+   "현대해상"
+  ],
+  "orgs": [],
+  "cluster_id": "0b47a8be0d913aff",
+  "cluster_size": 56,
+  "cluster_sources": 56,
+  "score_v2": 1
  },
  {
   "id": "02847c76596a9c17",
@@ -1239,10 +1321,9 @@
   ],
   "orgs": [],
   "cluster_id": "a959bcb88de76b94",
-  "cluster_size": 2,
-  "cluster_sources": 2,
-  "score_v2": 3,
-  "cluster_lead": true
+  "cluster_size": 5,
+  "cluster_sources": 5,
+  "score_v2": 2
  },
  {
   "id": "d44a3c15dcf4747d",
@@ -1261,8 +1342,44 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 24,
-  "cluster_sources": 24,
+  "cluster_size": 29,
+  "cluster_sources": 29,
+  "score_v2": 1
+ },
+ {
+  "id": "f983ee4c8f65ce31",
+  "title": "전기공사공제조합, 공제 직접 운영 확대...근로자재해공제료 최대 7.4% 인하",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uSDFyemhRcldnSWx0Z2I4dGgwRTVnNlJWSF8zYTFXel90clBES1N1azlpdEJqc25sVGpLRzNjcVlXUWpHb3lvNnZHUXNJUWhyaG4yNG14UlgwUUwtRlFQYmh3VDBwWTA?oc=5",
+  "source": "산경e뉴스",
+  "source_type": "media",
+  "published_at": "2026-11-30T10:50:16+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보업권",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "89b4f919a9f1cd91",
+  "title": "현장 목소리 담은 대안…경기도 여성정책 제안 발표",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3MkFHUjhhVXdiaGVxdUhiaXlRY0VYcGhrdkhFMjcxV3BRY3FCRDNfSU5UMWtsZmZfU21BYktCeXlCZWxtOVZFV1p6LThZUllXT19XVlZveC1RaE1fWjhvblE4NGNCaXRGSUpiSkV6QQ?oc=5",
+  "source": "인천일보",
+  "source_type": "media",
+  "published_at": "2026-11-30T10:50:00+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "자동차보험",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
   "score_v2": 1
  },
  {
@@ -1311,8 +1428,8 @@
    "금융위원회"
   ],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -1400,8 +1517,8 @@
    "금융위원회"
   ],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 24,
-  "cluster_sources": 24,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 2
  },
  {
@@ -1560,8 +1677,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -1588,8 +1705,8 @@
    "금융위원회"
   ],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -1608,7 +1725,11 @@
   "relevant": false,
   "companies": [],
   "orgs": [],
-  "score_v2": 1
+  "score_v2": 1,
+  "cluster_id": "d8c83f4c2dbec6a9",
+  "cluster_size": 5,
+  "cluster_sources": 3,
+  "cluster_lead": true
  },
  {
   "id": "1a3cd7684ce2d54c",
@@ -1631,8 +1752,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -1673,7 +1794,10 @@
   "relevant": false,
   "companies": [],
   "orgs": [],
-  "score_v2": 1
+  "score_v2": 1,
+  "cluster_id": "4b5f7449aea7d631",
+  "cluster_size": 2,
+  "cluster_sources": 2
  },
  {
   "id": "b65e13d86b363cce",
@@ -1692,8 +1816,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 24,
-  "cluster_sources": 24,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 1
  },
  {
@@ -2031,6 +2155,56 @@
   "score_v2": 3
  },
  {
+  "id": "28d4328a0a4afb28",
+  "title": "\"하얀 마음을 가지게 해주세요\"...교보생명 광화문글판 겨울편 공개",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HaWV4R3BLUno0UFFibldzZkxFRVItbnpUQzc2TTFpaU5DV003OEpCa0p1NEhzNGZIYVc2bWRjMnRHZ05PRU9ja2pVNWdJREdvZ2U2a2RPc0ljZVU2?oc=5",
+  "source": "뉴스핌",
+  "source_type": "media",
+  "published_at": "2026-11-30T08:06:00+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·교보·신한·농협",
+  "relevant": true,
+  "companies": [
+   "교보생명"
+  ],
+  "orgs": [],
+  "cluster_id": "e3b4f2f31dd5d3da",
+  "cluster_size": 9,
+  "cluster_sources": 9,
+  "score_v2": 2
+ },
+ {
+  "id": "90f01dc7c423e14f",
+  "title": "KB손해보험, 가족 조종·드론 경기 사고 보장…개인용 드론보험 개정 출시",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NZ2UwdjhFZlBtS3pyd3c1SEhpWjVUV19lcDJYc0lWU3VBeG56SXBBdHBOTnBoX0VnQUpfMWNuNTdQWkgyS2R4VFd2RkdIb2tBV21RQXVVMTRja1Vi?oc=5",
+  "source": "뉴스핌",
+  "source_type": "media",
+  "published_at": "2026-11-30T08:05:00+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "출시"
+  ],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": true,
+  "companies": [
+   "KB손해보험"
+  ],
+  "orgs": [],
+  "cluster_id": "0bea91a1facf120d",
+  "cluster_size": 34,
+  "cluster_sources": 34,
+  "score_v2": 4
+ },
+ {
   "id": "b7753e2037e625d5",
   "title": "이창수 전 DB손보 부사장, '사이먼글로벌보험중개' 대표이사 사장 취임",
   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34188",
@@ -2127,6 +2301,53 @@
   "score_v2": 2
  },
  {
+  "id": "80dbe8807c0a94ac",
+  "title": "삼성화재 고객 휴대전화번호 18건 유출…상담 위탁업체 해킹 여파",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xYWpvX1MxYUJ0dnpwX0o3YlVFMDFoVlFWdDRiMkZrZzQ3UW1hbGd1UGlkTEFrUUhJOWt0S0ZjYXBxM1lOeEMtN19HUkR2TTJkWlBRVVZ6UXo2ak4wa0lqNFFxbnFjZw?oc=5",
+  "source": "싱글리스트",
+  "source_type": "media",
+  "published_at": "2026-11-30T08:00:00+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "위험관리·재보험",
+  "sub_categories": [
+   "손해보험"
+  ],
+  "tags": [
+   "해킹"
+  ],
+  "score": 3,
+  "feed_name": "손보사·삼성화재(그 외)",
+  "relevant": true,
+  "companies": [
+   "삼성화재"
+  ],
+  "orgs": [],
+  "cluster_id": "80dbe8807c0a94ac",
+  "cluster_size": 76,
+  "cluster_sources": 76,
+  "score_v2": 4
+ },
+ {
+  "id": "60a38093b2b0f64b",
+  "title": "성북우리아이들병원, 한화손보와 ‘다숨교실’ 개교",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqejlRZFJscDU0NGFwLTBDRlNQMkJENnRBc2Y0cldnelpZV2x5Z1oyVXhBR2xibU9EeTlJUVhscTJTaDAzTFRQaWFxZHBCN0syaEhDcVU0WlhmYm9zbjlLMzVIUEkxNU9IZ1E?oc=5",
+  "source": "병원신문",
+  "source_type": "media",
+  "published_at": "2026-11-30T08:00:00+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·메리츠·한화",
+  "relevant": true,
+  "companies": [
+   "한화손해보험"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
   "id": "e00aa4fc5cda89da",
   "title": "증안펀드 자금 납입 30일 개시…금융권 규모 확대 추진",
   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02dzBUbDZMZUJvUzQ4SDVmVWdrdjBQZjloc05sd2hxVEs0dFFfME5qZzdrZmt5cGROdUE0ZGx6RmFnbkNLT0tOOTdicXBTQWxyamNsUDZvQWE2SnNvTDRXQ0hoZFlaZEF3dVZlSHBB?oc=5",
@@ -2143,8 +2364,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 24,
-  "cluster_sources": 24,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 1
  },
  {
@@ -2176,6 +2397,33 @@
   "score_v2": 3
  },
  {
+  "id": "9a71d286be530a00",
+  "title": "KB손해보험, 가족 운전·경기 중 사고까지 보장…드론보험 개정 출시",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hS2x6REVDWjMxbmRDdXdwNWItNzgyN2JzUEtVWVh6OUd5YUtiZ0ZDVEVTOW95LWNPNEVnVGs0UWphc3hzZGFFOFJneUxkTUhCRWFaN1V0OElDRHB2ZWVCWVpqZUZ5T2FEcWdmUjRCYi0?oc=5",
+  "source": "신아일보",
+  "source_type": "media",
+  "published_at": "2026-11-30T07:49:15+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "출시"
+  ],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": true,
+  "companies": [
+   "KB손해보험"
+  ],
+  "orgs": [],
+  "cluster_id": "0bea91a1facf120d",
+  "cluster_size": 34,
+  "cluster_sources": 34,
+  "score_v2": 4
+ },
+ {
   "id": "154acd2c348e7905",
   "title": "증안펀드 '20조+α' 윤곽…18년 만 투입 초읽기",
   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OamdtUEZwZi12cHo4SXY3bEQ5b1FTTFdOR3hFVGhEUDRQYWsxTm1UNVBiZ0VTSzlUckUzVHFTTlA1NkdsSldkZktyNXlCWm9pWkNzRWpBWjc5Q0dhRF9QZzhNc0NiM0JzYmFJLUJoUmNEUEU?oc=5",
@@ -2192,8 +2440,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 24,
-  "cluster_sources": 24,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 1
  },
  {
@@ -2216,8 +2464,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -2333,8 +2581,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -2427,8 +2675,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -2454,9 +2702,30 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
+ },
+ {
+  "id": "70591090c411cf06",
+  "title": "증안펀드 10조 납입 돌입…삼전·하이닉스 웃나",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwTFMzY3p0ZVYyZ2RnSjV0dF9iUGJqXzZfU0xGek5Ddkw3eFlJV0RSb19oaTItY2N3QV8zLVhSZXdFbkhwMEY0aGNlOEx0Q0pDNmVQUFdpZVc5UEtkMnBYaDlaTzM0TFRTbXdVOdIBcEFVX3lxTE4zRm9BYUlZZ2NYeGQyVURvdUxOOTJBRVI2T1FCaEVBV2UwMTNsb0h2SFJqRkduQVNRTzhlTmxNOEtPQ1F3azJReV85V0t0Szd1eUxqckhLZ00zSDRIenUyLVkzamdYM0VKUG94U3hHaVk?oc=5",
+  "source": "엠에스투데이",
+  "source_type": "media",
+  "published_at": "2026-11-30T07:19:53+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "기관·생명보험협회",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "b032de3bf2107118",
+  "cluster_size": 29,
+  "cluster_sources": 29,
+  "score_v2": 1
  },
  {
   "id": "c4bb4d38ee461230",
@@ -2477,8 +2746,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -2527,8 +2796,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 2
  },
  {
@@ -2594,8 +2863,8 @@
   ],
   "orgs": [],
   "cluster_id": "0bea91a1facf120d",
-  "cluster_size": 26,
-  "cluster_sources": 26,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 4
  },
  {
@@ -2688,9 +2957,50 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 24,
-  "cluster_sources": 24,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 2
+ },
+ {
+  "id": "004302dfc60d10c5",
+  "title": "[프로배구 전망] 외인 교체로 판 바꾼 의정부 KB손해보험, 우리카드 잡고 반등할까",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBISmZ2RE94M29UQWxBMFpabm8yRDNiMVRnQzloZmppVHdUeWpKcFR4eXRrTzlXQ1lGMG54LUw2OUplaDBhZHN3WUNMeXFJbUY2YkwxSWwtZE54X002MVpxcHln?oc=5",
+  "source": "경기신문",
+  "source_type": "media",
+  "published_at": "2026-11-30T07:01:06+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": false,
+  "companies": [
+   "KB손해보험"
+  ],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "5bef5fbe548d21d7",
+  "title": "한화리츠, 사옥 추가 편입·임대료 인상…연 32억 수입 확대",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02emY3OEkzQUJxcDBSRmtVU3FrSS05OE5fZGZFbGtrWWtWY1lod1BJSDdycWNOTjZOVVRVdXljVDhIV1NWaVNFMHZyOGFieE92azFNckJIb1hQT3lVVENvVGRtNzRSZzdMRG1LMNIBbEFVX3lxTE02emY3OEkzQUJxcDBSRmtVU3FrSS05OE5fZGZFbGtrWWtWY1lod1BJSDdycWNOTjZOVVRVdXljVDhIV1NWaVNFMHZyOGFieE92azFNckJIb1hQT3lVVENvVGRtNzRSZzdMRG1LMA?oc=5",
+  "source": "블로터",
+  "source_type": "media",
+  "published_at": "2026-11-30T06:57:04+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·메리츠·한화",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "09daab724e4a71b9",
+  "cluster_size": 44,
+  "cluster_sources": 43,
+  "score_v2": 1
  },
  {
   "id": "8e67489ed84331e5",
@@ -2727,8 +3037,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 24,
-  "cluster_sources": 24,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 1
  },
  {
@@ -2752,8 +3062,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -2826,6 +3136,29 @@
   "score_v2": 2
  },
  {
+  "id": "6ff0f5b9c9776c81",
+  "title": "DB손보, 충주성심학교·희귀질환연합과 ‘아름다운 동행’",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SeWE1TlItTVF0UzIxazB5RTFaZ3hTTnA1ajgzNDhFdkxZOG9URTJxU1hJZGduazBNR1lXQThvMDRUdmNKYXMzdW5SV25UdkpWSnRJV3RTOXl1WFkya3ZGbDZMQ1hsX2dqWGF2dA?oc=5",
+  "source": "뉴시안",
+  "source_type": "media",
+  "published_at": "2026-11-30T06:49:25+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": true,
+  "companies": [
+   "DB손해보험"
+  ],
+  "orgs": [],
+  "cluster_id": "fa328f0757edb14c",
+  "cluster_size": 17,
+  "cluster_sources": 17,
+  "score_v2": 2
+ },
+ {
   "id": "32de892ccd787060",
   "title": "성장 둔화 앞둔 보험사들…해외 확장·사업 재편으로 돌파구 찾는다",
   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPMktlSjdTS2tiMVdSMEdsTnhJY1p0Y1JlM2c4MFFMZ3hQZlY5V1ZFWllUOGk5SFZ1cTVsRXlMdVVtb2JYOGxSOWpJcjlSVHhxS0VHSmh2VWpNZ9IBWEFVX3lxTE5Ibmp0czBvdkdWQUdNWVl6SElrMGF4TTdWdVdwNzd1Zi05OV9mZkNKdjhYdHpXUXRHUFhkTS12Sjhsa1hLUXNZMXpKcmhLS3FIRFdMMExzZUw?oc=5",
@@ -2886,8 +3219,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -2912,7 +3245,11 @@
    "삼성화재"
   ],
   "orgs": [],
-  "score_v2": 3
+  "score_v2": 3,
+  "cluster_id": "a83dacd5a935f466",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "cluster_lead": true
  },
  {
   "id": "6f41aae23e727cbd",
@@ -2936,8 +3273,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -2981,7 +3318,11 @@
   "relevant": false,
   "companies": [],
   "orgs": [],
-  "score_v2": 1
+  "score_v2": 1,
+  "cluster_id": "b1d3ee8055482995",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "cluster_lead": true
  },
  {
   "id": "a960887cb0f55a49",
@@ -3005,6 +3346,30 @@
   "cluster_size": 19,
   "cluster_sources": 19,
   "score_v2": 4
+ },
+ {
+  "id": "5c47263edacaa115",
+  "title": "보험사, 해약환급금준비금 기본자본 인정 범위 확대…듀레이션 갭 지표 신설",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE93MnFKaV8xNVdjR2p1Mzg5ZUhTYndWT0U3ZlFVYTRBbUNzODhfOEZwTDgwaUdrYlV2dzh4ZXE5UHRqamxZLWVIS0hLbkR2QQ?oc=5",
+  "source": "전자신문",
+  "source_type": "media",
+  "published_at": "2026-11-30T06:25:34+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "금융시장·자산운용",
+  "sub_categories": [],
+  "tags": [
+   "듀레이션"
+  ],
+  "score": 3,
+  "feed_name": "기관·금융감독원",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "5c47263edacaa115",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 3,
+  "cluster_lead": true
  },
  {
   "id": "d377473f6ac4afa9",
@@ -3046,8 +3411,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 24,
-  "cluster_sources": 24,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 1
  },
  {
@@ -3088,8 +3453,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -3164,6 +3529,75 @@
   "score_v2": 4
  },
  {
+  "id": "d4d248005cf5beb9",
+  "title": "이석현 현대해상 대표 '사람 살리는 금융' 캠페인 동참",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90RFlIN2Q5eEh2SzZ2UXE0Q19uZ2hhdl9kRWNTWlBkdklaN056bkNFZEFtSkpKN1A2cUR4QTREUVptRDJpUWdFd094UW1GcUhkQWRyMU1qSy1yd9IBVEFVX3lxTFBMX1dZVlBQaEM1WEhmeV9KTTd0Tzc0S0YyYVhZWXVmTnBnM09sZGJhb1JsQ2V3bnNHcU9vTkg0VzhIeXlkRlV5WXBpNUl5N05LNG5OaQ?oc=5",
+  "source": "더팩트",
+  "source_type": "media",
+  "published_at": "2026-11-30T06:06:07+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "손보사·현대해상",
+  "relevant": false,
+  "companies": [
+   "현대해상"
+  ],
+  "orgs": [],
+  "cluster_id": "0b47a8be0d913aff",
+  "cluster_size": 56,
+  "cluster_sources": 56,
+  "score_v2": 1
+ },
+ {
+  "id": "367e72835918f945",
+  "title": "교보생명 광화문글판 겨울편…\"하얀 마음을 가지게 해주세요\"",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53bVA1enUxc09ITDMzSVp5ZUZQUW1NMGRySGlIM0x4U0ZzSmg5S1Y1bUFjS05PZkUzOUo4OHBRSGpxeWNJMy1ISnNWdEtDaDdrRDBnUEhiS2pRX3pkc2h1T0k5Y1NJbF8xenIw0gFwQVVfeXFMUHhmOU9YM09hZnkzb21qa1hkNzhBVzF5MFI1MmJLeXpycDc1WGItTjdneVQtNWdBczBjRG1VeE1LLTJ5N1NOcERIRzBpdHZvX25kWVY4WlRYcUFHT2N1NlpPZ1J0aVBtc0lqS0w1MlJSRQ?oc=5",
+  "source": "머니투데이",
+  "source_type": "media",
+  "published_at": "2026-11-30T06:04:05+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·교보·신한·농협",
+  "relevant": true,
+  "companies": [
+   "교보생명"
+  ],
+  "orgs": [],
+  "cluster_id": "e3b4f2f31dd5d3da",
+  "cluster_size": 9,
+  "cluster_sources": 9,
+  "score_v2": 2
+ },
+ {
+  "id": "dfa483b6c5d8f949",
+  "title": "NH농협금융, 전남광주에 '금융허브' 출범…기업대출 650억 지원",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Yd3hKTWdMZmhoRThFbmtaaFJKeExyWm5Fc3k0cHRRdEQ1WEh6WG9vdTNxZU51bGg1djJ3bVA3Vk00WFBoN3pkN2h4NzNuYWx3X3hjSzZNVmF0YzVlbTk4Zl9MUkU3QlNHYkJZ0gFwQVVfeXFMTkFtc0JaOEdrbFNzcDlnYWNlT2NwRmVyRjVrWnZHeWRZc1VSU0FMSi12QmlHb09iNTlVVW9zbkxmbDVpd0cwSFhGODcwalB3Tmdoc1RzTGZubHd0YTd2dGs2NlZ0SHRTZFVjMjR0ZDZTMg?oc=5",
+  "source": "머니투데이",
+  "source_type": "media",
+  "published_at": "2026-11-30T06:01:11+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "주요 경제지·금융시장",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "82c65d6198765430",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 1
+ },
+ {
   "id": "b949f2f117503381",
   "title": "금융당국, 불법 보험광고 철퇴···금소법 시행 후 첫 제재",
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10VmhrY0dNTmtUX3JHNzc4ZFdxTHJEOUx0MFp4YmdXdGs5MWNSY3Z5Y2wxcFdNX2ZEeWVEUm1VRG10ZE1oRFRxVHBtSkRDSk5nVGxNSmJTaDlXYVFiNHlhN0s0MkRoem1YLUtv?oc=5",
@@ -3183,8 +3617,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -3351,8 +3785,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -3374,6 +3808,29 @@
   ],
   "orgs": [],
   "score_v2": 2
+ },
+ {
+  "id": "6cfc6d2415d4716e",
+  "title": "KB손보, 드론보험 보장 확대…가족 조종·경기 중 사고 특약",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FQTN2NkdLWXBpd19VUURhaWl4THVkRnpPQkRoX1pya0JfWEcwa2JtQ0NZY1l0YTdpVGVJb3RLVmJtTGg2b0NyY1pKUElRbzJHT3RucEtpckxCN3hRZ244S3NzNVA4S1U3NEE?oc=5",
+  "source": "비즈월드",
+  "source_type": "media",
+  "published_at": "2026-11-30T05:51:00+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": true,
+  "companies": [
+   "KB손해보험"
+  ],
+  "orgs": [],
+  "cluster_id": "0bea91a1facf120d",
+  "cluster_size": 34,
+  "cluster_sources": 34,
+  "score_v2": 4
  },
  {
   "id": "aec867cdf32df34d",
@@ -3400,8 +3857,8 @@
    "금융위원회"
   ],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -3451,8 +3908,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -3475,6 +3932,26 @@
   "companies": [],
   "orgs": [],
   "score_v2": 3
+ },
+ {
+  "id": "4ad5b74f9b67cfb4",
+  "title": "만기 3개월 어음금리 2년4개월만에 최고…회사채로 갈아타는 기업들",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTRVpNanZGcnA5U2NhNnk4T0stTnJrMlF1SW9Wa2ZZbXlFSTlkRjgxU2NUbnd6dnV5YXFVdEM0M3pKMmRBUnI4NDJLbzJYVjZsbWFUTUJ2aFhic1h2TVBneHkweF9HN1FB0gFuQVVfeXFMUFd3RUd3b1FhX3pMdDJBYmRzb1ROZ0pkT0VLSFhKTFJaTTJRdnVKN3REazZjaXBIVlQ1TC10UmZQVGM4czF4dE4tRXFHSFFlS0NyY3lGZEhFZmhEZElwWTBJcWQ3azJkODJCYmJ1bXc?oc=5",
+  "source": "머니투데이",
+  "source_type": "media",
+  "published_at": "2026-11-30T05:39:04+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "금리"
+  ],
+  "score": 2,
+  "feed_name": "주요 경제지·금융시장",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
  },
  {
   "id": "b6764a8da5b270bc",
@@ -3500,6 +3977,54 @@
   "score_v2": 2
  },
  {
+  "id": "a38e07c126018109",
+  "title": "금융권, 증안펀드 증액 합의…정부는 출자사 규제 완화 검토",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oTW9WZmNiT1FIZUxkSFUyMzVZSWViNWxjeUVuY2c3VXlwS2F4bWR3dVpoM2JWaXNzN094akVPSEdVQTdwLVZ2eWVFU3pfa1Y5cTBHYlU0ZTBnM3oySk1aNThTY010Y0RBcjFWSWFpYlpSUQ?oc=5",
+  "source": "중앙이코노미뉴스",
+  "source_type": "media",
+  "published_at": "2026-11-30T05:37:42+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "규제"
+  ],
+  "score": 2,
+  "feed_name": "기관·생명보험협회",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "b032de3bf2107118",
+  "cluster_size": 29,
+  "cluster_sources": 29,
+  "score_v2": 2
+ },
+ {
+  "id": "a28b6e20c7573ada",
+  "title": "이석현 현대해상 대표, ‘사람 살리는 금융’ 캠페인 동참",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4TTh6WmJCY1lZczdKeFk4Nkh3NVU2cC1mTXFyUEcyU3RQUDFUbl8wLVJWa2l0Ymsyb3I3UXUtUGlCUFdwcWN4bE1TM2UxX0Fyc1V2ZG5OZEI1XzZMZG5LanRvb0V3R0dONEd2V0RzQmnSAXBBVV95cUxQeE04elpiQmNZWXM3SnhZODZIdzVVNnAtZk1xclBHMlN0UFAxVG5fMC1SVmtpdGJrMm9yN1F1LVBpQlBXcHFjeGxNUzNlMV9BcnNVdmRuTmRCNV82TGRuS2p0b29Fd0dHTjRHdldEc0Jp?oc=5",
+  "source": "한국금융경제신문",
+  "source_type": "media",
+  "published_at": "2026-11-30T05:35:35+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "손보사·현대해상",
+  "relevant": false,
+  "companies": [
+   "현대해상"
+  ],
+  "orgs": [],
+  "cluster_id": "0b47a8be0d913aff",
+  "cluster_size": 56,
+  "cluster_sources": 56,
+  "score_v2": 1
+ },
+ {
   "id": "82c65d6198765430",
   "title": "농협, 전남광주 금융 허브 출범…\"AI·반도체·에너지 지원\"",
   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBfY2pJVlFfV3NEdkkwS1NjaTFlTHA4VEVYWm9OSS1welEzbFV2NlpsWVVfcUhJRFNIRHFaNXJXNDRGcHdWaTc3aVdvajFyQXpIMTZFMUJrWlZOQmF3QzBjMFdjX0Vzbk1kekdzR1dBQlQ3aXVNV281StIBeEFVX3lxTFBfY2pJVlFfV3NEdkkwS1NjaTFlTHA4VEVYWm9OSS1welEzbFV2NlpsWVVfcUhJRFNIRHFaNXJXNDRGcHdWaTc3aVdvajFyQXpIMTZFMUJrWlZOQmF3QzBjMFdjX0Vzbk1kekdzR1dBQlQ3aXVNV281Sg?oc=5",
@@ -3517,7 +4042,11 @@
   "relevant": false,
   "companies": [],
   "orgs": [],
-  "score_v2": 1
+  "score_v2": 1,
+  "cluster_id": "82c65d6198765430",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "cluster_lead": true
  },
  {
   "id": "2da9a4cbbb4aca4d",
@@ -3571,8 +4100,8 @@
    "금융위원회"
   ],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -3639,8 +4168,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -3662,9 +4191,32 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
+ },
+ {
+  "id": "ad8eedbdb6ee370f",
+  "title": "증시 변동성 커지자 금융권 공동 대응…'증안펀드' 확대 추진",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UMUZqVHRtOG93dlY0eHNOWGR2UlpaZXJFQzdtU0ZxNE1Rd0Y1anlQendHV0REYzY1bkhVLVd6aHhuNUMzWldvM2lnY3cxNy1CWGdERVBSQURRV21jVzFaZFNfUGE5RjFYREpJWmV2Mm1leFXSAXdBVV95cUxQUkprR0pOWGl5cERXS1lub21Iem5yVTIxcGlUeDN4WktVejFkSERLbHRmOHhPc1ZSd1NFSm5CcllsUDFLTXJXUUpxcDFYWnpfMExWaUw3VmI5Nkh5ZHR6eDY2OUVYeE5sUDRnZ2hxbGo2dGc5VXVmWQ?oc=5",
+  "source": "핀포인트뉴스",
+  "source_type": "media",
+  "published_at": "2026-11-30T05:26:21+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "증시"
+  ],
+  "score": 2,
+  "feed_name": "기관·생명보험협회",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "b032de3bf2107118",
+  "cluster_size": 29,
+  "cluster_sources": 29,
+  "score_v2": 2
  },
  {
   "id": "59cf05aafdfa82f2",
@@ -3687,8 +4239,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -3736,8 +4288,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -3759,7 +4311,11 @@
   "relevant": false,
   "companies": [],
   "orgs": [],
-  "score_v2": 1
+  "score_v2": 1,
+  "cluster_id": "4b5f7449aea7d631",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "cluster_lead": true
  },
  {
   "id": "f1d761b8a04a6bc8",
@@ -3780,8 +4336,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 2
  },
  {
@@ -3809,8 +4365,8 @@
   ],
   "orgs": [],
   "cluster_id": "f5dd19991fb7495b",
-  "cluster_size": 13,
-  "cluster_sources": 13,
+  "cluster_size": 14,
+  "cluster_sources": 14,
   "score_v2": 3
  },
  {
@@ -3838,8 +4394,8 @@
   ],
   "orgs": [],
   "cluster_id": "f5dd19991fb7495b",
-  "cluster_size": 13,
-  "cluster_sources": 13,
+  "cluster_size": 14,
+  "cluster_sources": 14,
   "score_v2": 3
  },
  {
@@ -3863,8 +4419,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -3912,8 +4468,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 24,
-  "cluster_sources": 24,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 1
  },
  {
@@ -3989,8 +4545,38 @@
   ],
   "orgs": [],
   "cluster_id": "f5dd19991fb7495b",
-  "cluster_size": 13,
-  "cluster_sources": 13,
+  "cluster_size": 14,
+  "cluster_sources": 14,
+  "score_v2": 3
+ },
+ {
+  "id": "4f1646db09c76892",
+  "title": "\"간병가족 디지털 보험영업지원\" 롯데손보, 돌봄의신과 '맞손'",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VMmZMZVhIY2Uwdm1iUGNnZDZ2dmk3LUhkcm84QzctV3dKV25falpDdWFiZ3p4ZWNDR0FQLVJkQlozNHlZb3dZallQUDlCRzM1NzZra0VuN0FHLVllMklSeGJBSGQzOGJfa1Z3?oc=5",
+  "source": "CatchNews",
+  "source_type": "media",
+  "published_at": "2026-11-30T04:55:00+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "사회·인구·기술 변화",
+   "보험경영·판매"
+  ],
+  "tags": [
+   "간병",
+   "영업",
+   "돌봄"
+  ],
+  "score": 2,
+  "feed_name": "손보사·중소·인터넷",
+  "relevant": true,
+  "companies": [
+   "롯데손해보험"
+  ],
+  "orgs": [],
+  "cluster_id": "f5dd19991fb7495b",
+  "cluster_size": 14,
+  "cluster_sources": 14,
   "score_v2": 3
  },
  {
@@ -4015,8 +4601,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -4047,6 +4633,29 @@
   "cluster_size": 19,
   "cluster_sources": 19,
   "score_v2": 4
+ },
+ {
+  "id": "6c259df30b16f32c",
+  "title": "DB손보, 충주성심학교·희귀난치성질환연합회 초청 농구관람",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMndDZEhhUVZOaDUtZC1RMm1zQkZQbnh0eEpUMGJKdjdCMGZiQlc2MFhvZEtVR3JOVDFfT1diXzNIZXdkdmY3MUVUeXZuaXc5YlVqSU9mRkpWTTlkOGd6Zk1WLVJGUWxiOWR1R1dBQXRBLTFHc1UyUElfYkRBekh2V2FWVkg?oc=5",
+  "source": "글로벌이코노믹",
+  "source_type": "media",
+  "published_at": "2026-11-30T04:52:27+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": true,
+  "companies": [
+   "DB손해보험"
+  ],
+  "orgs": [],
+  "cluster_id": "fa328f0757edb14c",
+  "cluster_size": 17,
+  "cluster_sources": 17,
+  "score_v2": 2
  },
  {
   "id": "b8b255f9deb09493",
@@ -4091,8 +4700,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -4132,10 +4741,9 @@
   ],
   "orgs": [],
   "cluster_id": "ee343522a2f3df0c",
-  "cluster_size": 3,
-  "cluster_sources": 3,
-  "score_v2": 1,
-  "cluster_lead": true
+  "cluster_size": 30,
+  "cluster_sources": 23,
+  "score_v2": 1
  },
  {
   "id": "76a954f33033671c",
@@ -4156,8 +4764,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 24,
-  "cluster_sources": 24,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 2
  },
  {
@@ -4295,8 +4903,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 2
  },
  {
@@ -4313,6 +4921,24 @@
    "배당",
    "ETF"
   ],
+  "score": 2,
+  "feed_name": "주요 경제지·금융시장",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "4315ead841b0a925",
+  "title": "한화운용, PLUS 200커버드콜액티브 5개월 연속 분배금 비과세 달성",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OQkloSDBSbHRqRDVHRmhVWDN0Q29Wd2lZaXJEcEZyT2dzQkNodkljZjZaZUtST3dvdEtKVlJ3Zzh5MkRjNDV1a3FwbGNlWjBzU0xOWEZ4VElqODhDN3ZGQdIBeEFVX3lxTE1IZGVrMkJfZmZJbW1pNmJ2bVJrRjJTNWNNQW1MYmo5TU1fV0FpLXN4SGtpemNOdm0tYlAtS2l5Rno0cExvTDZGQzNWeDFOYlR5NXN6RXV1bXR5QzQxTzU1RXhuYW42VnZHX2RGUGFRSk5iS21vbXVYTA?oc=5",
+  "source": "뉴시스",
+  "source_type": "media",
+  "published_at": "2026-11-30T04:31:10+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
   "score": 2,
   "feed_name": "주요 경제지·금융시장",
   "relevant": false,
@@ -4344,8 +4970,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5,
   "cluster_lead": true
  },
@@ -4371,9 +4997,36 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
+ },
+ {
+  "id": "e075386b4d5d495b",
+  "title": "가족 운전·경기 중 사고까지 보장…KB손보, 드론보험 개정 출시",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KS1VzQzY5VE9fcE9MaXFFOWdSTXJ4NXF5T0NabkI2ODdTU0JKMTgyVVd2emsyZU56YVcxZUszNDZFWURsSlQ5dHd5aXF6TG1iU3F3YUpmU082QnB4Qm1GWWJXVjZCZmdla3FpcA?oc=5",
+  "source": "뉴시안",
+  "source_type": "media",
+  "published_at": "2026-11-30T04:30:00+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "출시"
+  ],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": true,
+  "companies": [
+   "KB손해보험"
+  ],
+  "orgs": [],
+  "cluster_id": "0bea91a1facf120d",
+  "cluster_size": 34,
+  "cluster_sources": 34,
+  "score_v2": 4
  },
  {
   "id": "85dbf22574205b32",
@@ -4400,8 +5053,8 @@
    "금융위원회"
   ],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -4428,8 +5081,8 @@
    "금융위원회"
   ],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -4476,6 +5129,24 @@
   "score_v2": 2
  },
  {
+  "id": "9a4163631fde3c73",
+  "title": "취임 100일 내 보험금 지급 속도 높이겠다",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83QlZvSFdtWDItX2dxZkFKS1lPaXZEVGJ6NGw5TGlSclpNVC11Tk44OVdpUmFzSExsbnhhaGVLaXFRN19XUzJ3M0FLdloxY2lpenRuZmwxNmpBV3FmeVZNV1Vn?oc=5",
+  "source": "미주중앙일보",
+  "source_type": "media",
+  "published_at": "2026-11-30T04:26:00+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "자동차보험",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
   "id": "5a664fdb6b7b69b7",
   "title": "금융위, 10.76조 증안펀드 '즉각 가동'…자금 납입에 추가 증액도",
   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWmhkVTg2dks1R2FINHhKcGJQekJWck90VHlsNkhRMEtNY0FVano3RDhpTWo4MV9NYVh4RXVHMmxTQmZJQnkyRHZ2aGdxdTZZRW5GeXd6Z2ZXTDVyT1I5TW0weDhYbDVaRUZlMDFlaXJHeUgtWFZfWjR1WGZwRjBtRGU3TXlGMnA4?oc=5",
@@ -4494,8 +5165,32 @@
    "금융위원회"
   ],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 24,
-  "cluster_sources": 24,
+  "cluster_size": 29,
+  "cluster_sources": 29,
+  "score_v2": 2
+ },
+ {
+  "id": "26cdd9240951365a",
+  "title": "[증시 프리즘] 증안펀드 10.7조원 오늘부터 투입…규모도 확대, 코스피 4% 급등",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLeldyUnBoSndEN0h2RGJrODU0X1JldnRQcXo4VFlETFNjNVNyNWtJUUxmaE9hOWprSG9jYXhOeFBXRW1NYk9ZbjJCRU9neFNCbC1MM0JORC1EMjJuMGZTVDVMSnhHcHdzR1E?oc=5",
+  "source": "머니스톰",
+  "source_type": "media",
+  "published_at": "2026-11-30T04:16:25+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "증시",
+   "코스피"
+  ],
+  "score": 2,
+  "feed_name": "기관·생명보험협회",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "b032de3bf2107118",
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 2
  },
  {
@@ -4515,8 +5210,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 24,
-  "cluster_sources": 24,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 1
  },
  {
@@ -4569,6 +5264,31 @@
   "score_v2": 3
  },
  {
+  "id": "3361cadd75c712d6",
+  "title": "현대해상 이석현 '사람 살리는 금융' 캠페인 동참 : \"보험은 예측 어려운 위험에서 고객 삶 지키는 사회 안전망\"",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xdVg1X0lWdEZvcE0zMGZ3eXJfeXNRdXRVTzEwcDQwS21NRGNYVFJCUDdYV1hTRkQxZkFHMUtPTFBfUlZwRERMc0owTVp0U0szNXFqUHJRQQ?oc=5",
+  "source": "허프포스트코리아",
+  "source_type": "media",
+  "published_at": "2026-11-30T03:57:12+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "기관·보험연구원",
+  "relevant": false,
+  "companies": [
+   "현대해상"
+  ],
+  "orgs": [],
+  "cluster_id": "0b47a8be0d913aff",
+  "cluster_size": 56,
+  "cluster_sources": 56,
+  "score_v2": 1
+ },
+ {
   "id": "431e7649641e1514",
   "title": "“상담은 카톡으로” 달면 광고…금융위, 보험 유튜버·대리점 첫 제재",
   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5XUUhnTndEVGU2LUV6LWR2dEN6Uy01VXFnQmxKUEV0SDNqYUhuX0FhQm1hMWFDdDhOMkRWY2xiX2VlaUxGQXhIa3NlblVUSVJDVU8tRVpVOGRONU1mcEo3RUVXQWxnY0ZLQldqX3N0THdseGhOZEUw?oc=5",
@@ -4589,8 +5309,8 @@
    "금융위원회"
   ],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -4642,8 +5362,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -4706,8 +5426,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 24,
-  "cluster_sources": 24,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 2
  },
  {
@@ -4732,8 +5452,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -4753,8 +5473,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 24,
-  "cluster_sources": 24,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 1
  },
  {
@@ -4776,8 +5496,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 2
  },
  {
@@ -4801,8 +5521,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -4825,8 +5545,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -4922,8 +5642,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -5009,8 +5729,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -5036,8 +5756,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -5104,8 +5824,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -5174,8 +5894,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -5268,8 +5988,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -5335,8 +6055,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -5358,8 +6078,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -5385,8 +6105,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -5412,8 +6132,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -5479,8 +6199,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 24,
-  "cluster_sources": 24,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 1
  },
  {
@@ -5500,8 +6220,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 24,
-  "cluster_sources": 24,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 1
  },
  {
@@ -5530,8 +6250,8 @@
   ],
   "orgs": [],
   "cluster_id": "f5dd19991fb7495b",
-  "cluster_size": 13,
-  "cluster_sources": 13,
+  "cluster_size": 14,
+  "cluster_sources": 14,
   "score_v2": 3,
   "cluster_lead": true
  },
@@ -5574,8 +6294,8 @@
   ],
   "orgs": [],
   "cluster_id": "fa328f0757edb14c",
-  "cluster_size": 13,
-  "cluster_sources": 13,
+  "cluster_size": 17,
+  "cluster_sources": 17,
   "score_v2": 2
  },
  {
@@ -5599,8 +6319,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -5684,9 +6404,32 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
+ },
+ {
+  "id": "da150b0cafe28543",
+  "title": "KB손보, 드론보험 보장 확대…가족 조종·경기 중 사고도 보상",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtc2FsS3pBc0NDcFlUcklxNzVzeGtOcjU1Y1FnaTF5UU5ZcUU4dnJhNmVraDVlb1FDR3RJdmpGUGU2d3lOaTFicW5NdUhmcW0xTERz0gFTQVVfeXFMUG1zYWxLekFzQ0NwWVRySXE3NXN4a05yNTVjUWdpMXlRTllxRTh2cmE2ZWtoNWVvUUNHdEl2akZQZTZ3eU5pMWJxbk11SGZxbTFMRHM?oc=5",
+  "source": "KPI뉴스",
+  "source_type": "media",
+  "published_at": "2026-11-30T02:45:05+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": true,
+  "companies": [
+   "KB손해보험"
+  ],
+  "orgs": [],
+  "cluster_id": "0bea91a1facf120d",
+  "cluster_size": 34,
+  "cluster_sources": 34,
+  "score_v2": 4
  },
  {
   "id": "002eea09ad0f6abf",
@@ -5758,8 +6501,8 @@
   ],
   "orgs": [],
   "cluster_id": "f5dd19991fb7495b",
-  "cluster_size": 13,
-  "cluster_sources": 13,
+  "cluster_size": 14,
+  "cluster_sources": 14,
   "score_v2": 3
  },
  {
@@ -5782,9 +6525,34 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 24,
-  "cluster_sources": 24,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 2
+ },
+ {
+  "id": "2a13008bc128578a",
+  "title": "현대해상, 이석현 대표 ‘사람 살리는 금융’ 릴레이 캠페인 참여",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sQk80b0w0SGF2VlVRMGZBNHdlekptZVVLbHNHZG5fZlFwdEJCdExNM0NxOGl5YXl5QTZHREpkX2gyM01pbkR1TTNYc0tOSG1XTkVrcUxfQ09pZVgxdlpHWGM5OFM2NG1MQkFN?oc=5",
+  "source": "퍼블릭뉴스통신",
+  "source_type": "media",
+  "published_at": "2026-11-30T02:36:12+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "기관·보험연구원",
+  "relevant": false,
+  "companies": [
+   "현대해상"
+  ],
+  "orgs": [],
+  "cluster_id": "0b47a8be0d913aff",
+  "cluster_size": 56,
+  "cluster_sources": 56,
+  "score_v2": 1
  },
  {
   "id": "f2e7b14461319bb7",
@@ -5825,8 +6593,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 24,
-  "cluster_sources": 24,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 2
  },
  {
@@ -5873,8 +6641,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 38,
-  "cluster_sources": 38,
+  "cluster_size": 40,
+  "cluster_sources": 40,
   "score_v2": 5
  },
  {
@@ -5894,8 +6662,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 24,
-  "cluster_sources": 24,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 1
  },
  {
@@ -5917,8 +6685,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 24,
-  "cluster_sources": 24,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 2
  },
  {
@@ -5946,8 +6714,8 @@
   ],
   "orgs": [],
   "cluster_id": "f5dd19991fb7495b",
-  "cluster_size": 13,
-  "cluster_sources": 13,
+  "cluster_size": 14,
+  "cluster_sources": 14,
   "score_v2": 3
  },
  {
@@ -5994,8 +6762,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -6018,8 +6786,77 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "fa328f0757edb14c",
-  "cluster_size": 13,
-  "cluster_sources": 13,
+  "cluster_size": 17,
+  "cluster_sources": 17,
+  "score_v2": 2
+ },
+ {
+  "id": "0304a1fc8d31ec08",
+  "title": "[주목 e-보험] \"의무보험부터 고가 특수기체까지\" 드론 보험시장↑…'배상한도·면책조항' 확인이 핵심",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JZUF4MmdEdER2aVh6UFFoaTFuMVBBVmJZckpPWlpWUWRYZWcwY2ZsQVpwLVIyY1ViV004UE9DeEh2UklfeWJ6N2FaNUtSTjE5eHF5Tl9jLWlsMG9wRzlSbkNaS0tzdlFnNXF0cjBR?oc=5",
+  "source": "이코노미톡뉴스",
+  "source_type": "media",
+  "published_at": "2026-11-30T02:18:16+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보업권",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "175a24d86b789979",
+  "title": "한화손보, K-ICS비율 230% 돌파…3개 분기 연속 상승",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83NWN1bjhVRzNYS3paczFoc29JbjVKUHo0MXZSekF1YnpqMWJGSmxyX29rZDlZQTZKTXlWczZ1U29GWTNYZGlHWHZkT21SNGtvdmctYkwxYTNyUXZ0ZUNFTlc4WkQ3Rmxq?oc=5",
+  "source": "FETV",
+  "source_type": "media",
+  "published_at": "2026-11-30T02:08:53+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "제도·회계·건전성",
+  "sub_categories": [
+   "손해보험"
+  ],
+  "tags": [
+   "K-ICS"
+  ],
+  "score": 4,
+  "feed_name": "손보사·메리츠·한화",
+  "relevant": true,
+  "companies": [
+   "한화손해보험"
+  ],
+  "orgs": [],
+  "cluster_id": "175a24d86b789979",
+  "cluster_size": 2,
+  "cluster_sources": 1,
+  "score_v2": 4,
+  "cluster_lead": true
+ },
+ {
+  "id": "8f9a8127f6c92f55",
+  "title": "이석현 현대해상 대표, 금융취약계층 보호 릴레이 동참",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xTjVkNnlOblduUTk0ZXk5by1iQTVVVXJoVGhRclBic3NYWnBjb2RlZlZmWTBEZWxlTUNrZE5XblJvd3cwejR1V1JHNXRGWUpTZEpJRmdzN0ZBQXg1Y0Rvb18wcUk2X0pKd1hCTDlLWVVhb1HSAXdBVV95cUxOSjJxMFVIcmJXT2JhRDBfX1JKeVZnNFlsdm13TVQtYkZmbjNwTnJPWGJaNmFGUUxUQ2JWY0MxMjZramlHVTZBVklFd3YwT3ZIanNMWm95RXF3cGNUQlNaM2EwbnFXZ211d0dqMGo1ZHdOa3Fyb1Bkaw?oc=5",
+  "source": "인사이트코리아",
+  "source_type": "media",
+  "published_at": "2026-11-30T02:08:25+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·현대해상",
+  "relevant": true,
+  "companies": [
+   "현대해상"
+  ],
+  "orgs": [],
+  "cluster_id": "0b47a8be0d913aff",
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 2
  },
  {
@@ -6095,8 +6932,8 @@
   ],
   "orgs": [],
   "cluster_id": "f5dd19991fb7495b",
-  "cluster_size": 13,
-  "cluster_sources": 13,
+  "cluster_size": 14,
+  "cluster_sources": 14,
   "score_v2": 3
  },
  {
@@ -6121,6 +6958,49 @@
    "현대해상"
   ],
   "orgs": [],
+  "score_v2": 2,
+  "cluster_id": "a959bcb88de76b94",
+  "cluster_size": 5,
+  "cluster_sources": 5
+ },
+ {
+  "id": "f1b015b4f0d7e39e",
+  "title": "\"재난 출동 공무원 차량 피해 보상해야\"…서천군수, 법개정 건의",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MaW5uLXpxV2E4OV82dlAxSHpDTUFydHBZenBtaXppV29VZEcxWTBtMG4wYW53VU9TQ1ZRTVNhMUZ0R21XV2VMYmpLcklMTm1hRDB5YW1LQlBvNllEUlZRetIBYEFVX3lxTE5MaW5uLXpxV2E4OV82dlAxSHpDTUFydHBZenBtaXppV29VZEcxWTBtMG4wYW53VU9TQ1ZRTVNhMUZ0R21XV2VMYmpLcklMTm1hRDB5YW1LQlBvNllEUlZReg?oc=5",
+  "source": "연합뉴스",
+  "source_type": "media",
+  "published_at": "2026-11-30T02:00:03+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "자동차보험",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "1b608cde6b63793c",
+  "title": "박병희 NH농협생명 대표, 장기납 종신·건강보험 확대 성과…농협중앙회 개혁 연임 변수 [농협금융 자회사 인사]",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wc1dfT2J2YVB6blVSZ20yMWRlQ29lZGRjXzB5bHlKMFBtd1F5UkZZd25lckNPY19qYlI1Zm5JbUVlN1QxSHlKTGhLZDBZYTlfVi01cHBtQzJoT3FzSGVrNC1hMXZ3MUtHOW5wWDdkeE1MOVB6OV9GRnF1RFk?oc=5",
+  "source": "한국금융신문",
+  "source_type": "media",
+  "published_at": "2026-11-30T02:00:00+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [
+   "종신"
+  ],
+  "score": 3,
+  "feed_name": "생보사·교보·신한·농협",
+  "relevant": true,
+  "companies": [
+   "NH농협생명"
+  ],
+  "orgs": [],
   "score_v2": 2
  },
  {
@@ -6142,8 +7022,8 @@
   ],
   "orgs": [],
   "cluster_id": "e3b4f2f31dd5d3da",
-  "cluster_size": 4,
-  "cluster_sources": 4,
+  "cluster_size": 9,
+  "cluster_sources": 9,
   "score_v2": 2,
   "cluster_lead": true
  },
@@ -6170,8 +7050,8 @@
   ],
   "orgs": [],
   "cluster_id": "0bea91a1facf120d",
-  "cluster_size": 26,
-  "cluster_sources": 26,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 4
  },
  {
@@ -6337,6 +7217,52 @@
   "score_v2": 3
  },
  {
+  "id": "77f396f616068450",
+  "title": "KB손보, 개인용 드론보험 개정…가족 운전, 경기 중 사고도 보장",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQUNSOV96RF90aHo5YUJXcGxLRjY4cjUyTzEwekxBZkw3ekJDZEtKa3g2MEZOemF2QmFiekhvSGFaX2dMeHFEaHZpWVFzVGN2ZHZra1dvaVRraGhqNkE3ZDZySU1WaU42dlN0YlZOblFpRFAxLUZSXzJzbDV1NFVaeTZCNUo?oc=5",
+  "source": "글로벌이코노믹",
+  "source_type": "media",
+  "published_at": "2026-11-30T01:49:17+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": true,
+  "companies": [
+   "KB손해보험"
+  ],
+  "orgs": [],
+  "cluster_id": "0bea91a1facf120d",
+  "cluster_size": 34,
+  "cluster_sources": 34,
+  "score_v2": 4
+ },
+ {
+  "id": "2962e806af21eb2d",
+  "title": "교보생명, 광화문글판 겨울편 새단장···“하얀 마음을 가지게 해주세요”",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zSzlOTTVyYS1NWWxKUXhfUGJuYWxhZFNFNTZqdEIzTkJBekhrbTNtVVBqV3Yza1E5LXV0LUpwSTZkamhGZ25iTjRacmp3OXRaZEVlMXpaa0VXN05WYzVyUDZoS3BWQTNYaGdR?oc=5",
+  "source": "보험신보",
+  "source_type": "media",
+  "published_at": "2026-11-30T01:48:08+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·교보·신한·농협",
+  "relevant": true,
+  "companies": [
+   "교보생명"
+  ],
+  "orgs": [],
+  "cluster_id": "e3b4f2f31dd5d3da",
+  "cluster_size": 9,
+  "cluster_sources": 9,
+  "score_v2": 2
+ },
+ {
   "id": "77f7ea033b54e217",
   "title": "DB생명, GA와 금융소비자보호 협력 강화",
   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110742",
@@ -6385,8 +7311,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -6479,8 +7405,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -6504,8 +7430,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -6527,8 +7453,8 @@
   ],
   "orgs": [],
   "cluster_id": "0bea91a1facf120d",
-  "cluster_size": 26,
-  "cluster_sources": 26,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 4
  },
  {
@@ -6598,8 +7524,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -6629,6 +7555,34 @@
   "score_v2": 3
  },
  {
+  "id": "eb197aa921e70875",
+  "title": "[장중수급포착] 삼성생명, 외국인/기관 동시 순매수… 주가 +9.13%",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBleDNTbmpGTHMxc0w0blNEQ1pqSnJxdTFuclpHMncxQlNENHpxdVZxS2JoREZVUTFBSGpnTFRkZTVzVjFpbTlwLUNST3FBMTVNUWNTRXI1dDJrX2Y3?oc=5",
+  "source": "뉴스핌",
+  "source_type": "media",
+  "published_at": "2026-11-30T01:23:00+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "생명보험",
+  "sub_categories": [
+   "금융시장·자산운용"
+  ],
+  "tags": [
+   "주가"
+  ],
+  "score": 2,
+  "feed_name": "생보사·삼성·한화",
+  "relevant": true,
+  "companies": [
+   "삼성생명"
+  ],
+  "orgs": [],
+  "cluster_id": "eb197aa921e70875",
+  "cluster_size": 2,
+  "cluster_sources": 1,
+  "score_v2": 2,
+  "cluster_lead": true
+ },
+ {
   "id": "f71d3f4ae772b677",
   "title": "롯데손보, 돌봄의신과 제휴…가족 간병인 소득 활동 지원",
   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ydV83MFVhcUl5cWd0TUlkcE9yRC03UFJ3d3RYVXlxOHFwWkpuTW1XQTVhRkdRN3RhVEtxRi1BbnJoVWgydHd1cDBBYkNPdzFHYnRnbEFEZEJnZ9IBWEFVX3lxTE5fdkMtdGQxWFFFYlJNTE82eFZfd19WSmtZeTNydTNlRFp5eUFWSTYwYU1qWVlZY1k0eWh4QnUyQnBDVGROd0hwWjlsSjlkek1DUFRTanZ6alA?oc=5",
@@ -6652,8 +7606,8 @@
   ],
   "orgs": [],
   "cluster_id": "f5dd19991fb7495b",
-  "cluster_size": 13,
-  "cluster_sources": 13,
+  "cluster_size": 14,
+  "cluster_sources": 14,
   "score_v2": 3
  },
  {
@@ -6729,8 +7683,8 @@
   ],
   "orgs": [],
   "cluster_id": "f5dd19991fb7495b",
-  "cluster_size": 13,
-  "cluster_sources": 13,
+  "cluster_size": 14,
+  "cluster_sources": 14,
   "score_v2": 3
  },
  {
@@ -6754,8 +7708,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -6774,7 +7728,10 @@
   "relevant": true,
   "companies": [],
   "orgs": [],
-  "score_v2": 3
+  "score_v2": 3,
+  "cluster_id": "c69d50147826222c",
+  "cluster_size": 2,
+  "cluster_sources": 2
  },
  {
   "id": "d651c21f3faaa0e0",
@@ -6847,6 +7804,28 @@
   "score_v2": 2
  },
  {
+  "id": "c69d50147826222c",
+  "title": "[이윤구의 프리킥스] 대통령의 관료주의 비판과 보험협회장 선거",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ObFE3VDUxUEkxYXVlXzlzNGpiRmdPY3NDNXpESlZVdjRGS0REQVp0OUVnME0zY1RUR0JsSU92WE83TVlvOFpta1lmd1c4eTRJM2VjVEV0ZkpCaEotMl9ZdHZvSnMtUjNhQkQ0RGtiVmxVUQ?oc=5",
+  "source": "KB Think",
+  "source_type": "media",
+  "published_at": "2026-11-30T01:07:53+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "기관·생명보험협회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "c69d50147826222c",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 3,
+  "cluster_lead": true
+ },
+ {
   "id": "af7d55827145f505",
   "title": "현대해상 이석현 대표, ‘사람 살리는 금융’ 캠페인 참여… 포용금융 실천 의지 강조",
   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FWjFDTkZ5c3FGOWZwMm94T0tGYU5JM29jbU9BS2x0YjR3dFZKbndxMXFmMktDWEpsaWFVY1QxT0hZbkN1dkRzM2ZiczlKNkdseHJ3S0NaeDRXQjVTUTNCQk85dVBVUVB6bDdyQzJVLV8?oc=5",
@@ -6867,8 +7846,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -6896,6 +7875,29 @@
   "cluster_lead": true
  },
  {
+  "id": "bf448f2c4c2e2cd7",
+  "title": "KB손보, 개인용 드론보험 보장 확대…가족 조종·경기 사고도 보상",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IMFZSd0Mxc3FJMDlsaWZBZ0RQSW9qdmtwQnMtS2dmLWlsNWV5LU9ZYzVVWGw2ci1EMl9zSEVyU2VSS1FnQmJmN2Fyakc2YVJSUlg1V3JBWGNydC1FbUkwRWh5TWxzNzNyV1hz?oc=5",
+  "source": "라이센스뉴스",
+  "source_type": "media",
+  "published_at": "2026-11-30T01:04:59+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": true,
+  "companies": [
+   "KB손해보험"
+  ],
+  "orgs": [],
+  "cluster_id": "0bea91a1facf120d",
+  "cluster_size": 34,
+  "cluster_sources": 34,
+  "score_v2": 4
+ },
+ {
   "id": "dbb9affeb0cde04a",
   "title": "롯데손보, 간병 플랫폼 '돌봄의신'과 제휴…원더 영업인력 확대",
   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZdVh2dzVlRWxfVTJKTGVjV2R4eUFCVVltQWhqbE5UU0ZFU2dxVkVGSEJsYllmMmVvbnB4U0thVnhKWHVoS21ZSHdUWDNvQzJWRTRkbk1Sd3U?oc=5",
@@ -6921,8 +7923,8 @@
   ],
   "orgs": [],
   "cluster_id": "f5dd19991fb7495b",
-  "cluster_size": 13,
-  "cluster_sources": 13,
+  "cluster_size": 14,
+  "cluster_sources": 14,
   "score_v2": 3
  },
  {
@@ -6989,6 +7991,31 @@
   "score_v2": 1
  },
  {
+  "id": "9f886c4f11c7131b",
+  "title": "현대해상 이석현 대표, ‘사람 살리는 금융’ 캠페인 동참",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tclF5SzE1SE5Lb2owY0JNWkpLdl8tZHQ1VjVQc1FCXzZkc0N2NWZFcGNLMnFrMWZJMkhQQURReW1FN1NINmgwaTdCc2FoX3JPZkhYalFRclZVZzBGeDdRSnRzYVppYks3dXdwYVNR0gFuQVVfeXFMT21yUXlLMTVITktvajBjQk1aSkt2Xy1kdDVWNVBzUUJfNmRzQ3Y1ZkVwY0sycWsxZkkySFBBRFF5bUU3U0g2aDBpN0JzYWhfck9mSFhqUVFyVlVnMEZ4N1FKdHNhWmliSzd1d3BhU1E?oc=5",
+  "source": "뉴스드림",
+  "source_type": "media",
+  "published_at": "2026-11-30T00:59:47+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "손보사·현대해상",
+  "relevant": false,
+  "companies": [
+   "현대해상"
+  ],
+  "orgs": [],
+  "cluster_id": "0b47a8be0d913aff",
+  "cluster_size": 56,
+  "cluster_sources": 56,
+  "score_v2": 1
+ },
+ {
   "id": "56a87060623d962a",
   "title": "KP&I, 사업 영역 확장 본격 추진",
   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YNTlMTmJ5VzdtRElBWnlSZTNrd01WMmhZeEJuTEZ4SlRCTGNVbTVCdDM1Z2tGOGZXbWpQelFxdV9BNjVXN1JhdWhDSWgyLUdrSVFEVjA1dHgxMWhiVlpDM0VyVnFXZE1ERU8tYWVxOXFuTWc?oc=5",
@@ -7027,8 +8054,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -7055,8 +8082,8 @@
   ],
   "orgs": [],
   "cluster_id": "f5dd19991fb7495b",
-  "cluster_size": 13,
-  "cluster_sources": 13,
+  "cluster_size": 14,
+  "cluster_sources": 14,
   "score_v2": 3
  },
  {
@@ -7078,9 +8105,103 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 2
+ },
+ {
+  "id": "30cc0b48576d210a",
+  "title": "DB손해보험, 충주성심학교·희귀질환 환우 초청 농구관람 행사",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XN0pSLU5oWmRvdllfNVRpRk85dTBsdTVHcmVOT1NhajJZTzNoQ2VGZWhZb2NDQXJoUmduZmZVeExOYXBVMHQ0aG1JUm84MkxkWlpHZHBEcC0?oc=5",
+  "source": "더트래커",
+  "source_type": "media",
+  "published_at": "2026-11-30T00:50:15+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": true,
+  "companies": [
+   "DB손해보험"
+  ],
+  "orgs": [],
+  "cluster_id": "fa328f0757edb14c",
+  "cluster_size": 17,
+  "cluster_sources": 17,
+  "score_v2": 2
+ },
+ {
+  "id": "9776ed4e08a019a1",
+  "title": "이석현 현대해상 대표, ‘사람 살리는 금융’ 캠페인 참여",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16Q1FNb0FfNE5RcWtfVlhPV0FsZVdvZHJCVkpDYlNMQzhNSV9QSHNoclVqSGEzOW1mTGY5U05TV2JlcV9YRzFTODM0eHF1RjZqN3ZQd1dMeGFqalB0Qi1iRFU5OVN0OTF6N3ZNWG1B?oc=5",
+  "source": "이지경제",
+  "source_type": "media",
+  "published_at": "2026-11-30T00:50:07+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "손보사·현대해상",
+  "relevant": false,
+  "companies": [
+   "현대해상"
+  ],
+  "orgs": [],
+  "cluster_id": "0b47a8be0d913aff",
+  "cluster_size": 56,
+  "cluster_sources": 56,
+  "score_v2": 1
+ },
+ {
+  "id": "3a32c88c65632ccd",
+  "title": "KB손해보험, 가족·경기 보장 ‘드론보험’ 개정 선봬",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IYzFQV0pTcWtJcW9wQkFGTVdzRkJ6Wm9YbWppU2FhQmtaeThWcHRKTnhPVXd1dG42Y04wRzhiT3Y1clp4VF9haFJSUW5qeGVpSXZXYXMyMks0QVJObmRYNjVXMklpQlBEcWNr?oc=5",
+  "source": "CNB뉴스",
+  "source_type": "media",
+  "published_at": "2026-11-30T00:48:26+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": true,
+  "companies": [
+   "KB손해보험"
+  ],
+  "orgs": [],
+  "cluster_id": "0bea91a1facf120d",
+  "cluster_size": 34,
+  "cluster_sources": 34,
+  "score_v2": 4
+ },
+ {
+  "id": "79f445585647ae7d",
+  "title": "[포토뉴스] DB손해보험, ‘아름다운 동행’ 농구관람 실시",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PMExuQU1QVmQ2a2xsVkNmbzhvQjdoQk9kLTEzQThOZUNuaFpPdW5zNEpkWWljVDU0aE1yZ0ZYX0VUYVo1aWdKa2J6VWpiRzhUYUtiU3c0UHJMNFJEQnVoZ0VDWHFHTk1ZZ040?oc=5",
+  "source": "CNB뉴스",
+  "source_type": "media",
+  "published_at": "2026-11-30T00:47:54+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": false,
+  "companies": [
+   "DB손해보험"
+  ],
+  "orgs": [],
+  "cluster_id": "fa328f0757edb14c",
+  "cluster_size": 17,
+  "cluster_sources": 17,
+  "score_v2": 1
  },
  {
   "id": "5f570b81ef29295c",
@@ -7103,8 +8224,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -7148,8 +8269,28 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
+  "score_v2": 1
+ },
+ {
+  "id": "9991624a8cb889df",
+  "title": "한화생명e스포츠, 2026시즌 선수단 소양교육 마무리",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12TW9vd1I3ZllqMndnbnRFTU03YzJpZTR3cE9FZnk1QVhuYW1XNmxBSlNUbDQ1RC1WZFhieFFqbzBxR3d1M1JlZmNGUGdDdWFTTVBSUA?oc=5",
+  "source": "이투데이",
+  "source_type": "media",
+  "published_at": "2026-11-30T00:40:00+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·삼성·한화",
+  "relevant": false,
+  "companies": [
+   "한화생명"
+  ],
+  "orgs": [],
   "score_v2": 1
  },
  {
@@ -7171,8 +8312,8 @@
   ],
   "orgs": [],
   "cluster_id": "0bea91a1facf120d",
-  "cluster_size": 26,
-  "cluster_sources": 26,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 4
  },
  {
@@ -7194,8 +8335,8 @@
   ],
   "orgs": [],
   "cluster_id": "0bea91a1facf120d",
-  "cluster_size": 26,
-  "cluster_sources": 26,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 4
  },
  {
@@ -7219,8 +8360,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -7262,8 +8403,8 @@
   ],
   "orgs": [],
   "cluster_id": "fa328f0757edb14c",
-  "cluster_size": 13,
-  "cluster_sources": 13,
+  "cluster_size": 17,
+  "cluster_sources": 17,
   "score_v2": 2
  },
  {
@@ -7285,8 +8426,8 @@
   ],
   "orgs": [],
   "cluster_id": "e3b4f2f31dd5d3da",
-  "cluster_size": 4,
-  "cluster_sources": 4,
+  "cluster_size": 9,
+  "cluster_sources": 9,
   "score_v2": 2
  },
  {
@@ -7308,8 +8449,8 @@
   ],
   "orgs": [],
   "cluster_id": "e3b4f2f31dd5d3da",
-  "cluster_size": 4,
-  "cluster_sources": 4,
+  "cluster_size": 9,
+  "cluster_sources": 9,
   "score_v2": 2
  },
  {
@@ -7387,8 +8528,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 2
  },
  {
@@ -7410,8 +8551,8 @@
   ],
   "orgs": [],
   "cluster_id": "fa328f0757edb14c",
-  "cluster_size": 13,
-  "cluster_sources": 13,
+  "cluster_size": 17,
+  "cluster_sources": 17,
   "score_v2": 2
  },
  {
@@ -7433,8 +8574,8 @@
   ],
   "orgs": [],
   "cluster_id": "0bea91a1facf120d",
-  "cluster_size": 26,
-  "cluster_sources": 26,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 4
  },
  {
@@ -7456,8 +8597,8 @@
   ],
   "orgs": [],
   "cluster_id": "fa328f0757edb14c",
-  "cluster_size": 13,
-  "cluster_sources": 13,
+  "cluster_size": 17,
+  "cluster_sources": 17,
   "score_v2": 2
  },
  {
@@ -7483,8 +8624,8 @@
   ],
   "orgs": [],
   "cluster_id": "0bea91a1facf120d",
-  "cluster_size": 26,
-  "cluster_sources": 26,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 4
  },
  {
@@ -7510,8 +8651,8 @@
   ],
   "orgs": [],
   "cluster_id": "0bea91a1facf120d",
-  "cluster_size": 26,
-  "cluster_sources": 26,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 4
  },
  {
@@ -7537,8 +8678,8 @@
   ],
   "orgs": [],
   "cluster_id": "0bea91a1facf120d",
-  "cluster_size": 26,
-  "cluster_sources": 26,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 4
  },
  {
@@ -7562,8 +8703,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -7605,8 +8746,8 @@
   ],
   "orgs": [],
   "cluster_id": "fa328f0757edb14c",
-  "cluster_size": 13,
-  "cluster_sources": 13,
+  "cluster_size": 17,
+  "cluster_sources": 17,
   "score_v2": 1
  },
  {
@@ -7628,8 +8769,8 @@
   ],
   "orgs": [],
   "cluster_id": "0bea91a1facf120d",
-  "cluster_size": 26,
-  "cluster_sources": 26,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 4
  },
  {
@@ -7674,8 +8815,8 @@
   ],
   "orgs": [],
   "cluster_id": "fa328f0757edb14c",
-  "cluster_size": 13,
-  "cluster_sources": 13,
+  "cluster_size": 17,
+  "cluster_sources": 17,
   "score_v2": 2
  },
  {
@@ -7697,8 +8838,8 @@
   ],
   "orgs": [],
   "cluster_id": "0bea91a1facf120d",
-  "cluster_size": 26,
-  "cluster_sources": 26,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 4
  },
  {
@@ -7722,8 +8863,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -7798,8 +8939,8 @@
   "orgs": [],
   "score_v2": 3,
   "cluster_id": "f5dd19991fb7495b",
-  "cluster_size": 13,
-  "cluster_sources": 13
+  "cluster_size": 14,
+  "cluster_sources": 14
  },
  {
   "id": "7f4bb50f7f23c916",
@@ -7890,8 +9031,8 @@
   ],
   "orgs": [],
   "cluster_id": "0bea91a1facf120d",
-  "cluster_size": 26,
-  "cluster_sources": 26,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 4
  },
  {
@@ -7913,8 +9054,8 @@
   ],
   "orgs": [],
   "cluster_id": "0bea91a1facf120d",
-  "cluster_size": 26,
-  "cluster_sources": 26,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 4
  },
  {
@@ -7936,8 +9077,8 @@
   ],
   "orgs": [],
   "cluster_id": "fa328f0757edb14c",
-  "cluster_size": 13,
-  "cluster_sources": 13,
+  "cluster_size": 17,
+  "cluster_sources": 17,
   "score_v2": 2
  },
  {
@@ -7984,8 +9125,8 @@
   ],
   "orgs": [],
   "cluster_id": "0bea91a1facf120d",
-  "cluster_size": 26,
-  "cluster_sources": 26,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 4
  },
  {
@@ -8027,8 +9168,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -8054,8 +9195,8 @@
   ],
   "orgs": [],
   "cluster_id": "0bea91a1facf120d",
-  "cluster_size": 26,
-  "cluster_sources": 26,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 4
  },
  {
@@ -8103,8 +9244,8 @@
   ],
   "orgs": [],
   "cluster_id": "0bea91a1facf120d",
-  "cluster_size": 26,
-  "cluster_sources": 26,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 4
  },
  {
@@ -8144,8 +9285,8 @@
   ],
   "orgs": [],
   "cluster_id": "fa328f0757edb14c",
-  "cluster_size": 13,
-  "cluster_sources": 13,
+  "cluster_size": 17,
+  "cluster_sources": 17,
   "score_v2": 1
  },
  {
@@ -8171,8 +9312,8 @@
   ],
   "orgs": [],
   "cluster_id": "0bea91a1facf120d",
-  "cluster_size": 26,
-  "cluster_sources": 26,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 4
  },
  {
@@ -8194,8 +9335,8 @@
   ],
   "orgs": [],
   "cluster_id": "0bea91a1facf120d",
-  "cluster_size": 26,
-  "cluster_sources": 26,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 4
  },
  {
@@ -8582,8 +9723,8 @@
   ],
   "orgs": [],
   "cluster_id": "fa328f0757edb14c",
-  "cluster_size": 13,
-  "cluster_sources": 13,
+  "cluster_size": 17,
+  "cluster_sources": 17,
   "score_v2": 2,
   "cluster_lead": true
  },
@@ -8606,8 +9747,8 @@
   ],
   "orgs": [],
   "cluster_id": "fa328f0757edb14c",
-  "cluster_size": 13,
-  "cluster_sources": 13,
+  "cluster_size": 17,
+  "cluster_sources": 17,
   "score_v2": 2
  },
  {
@@ -8631,8 +9772,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -8654,8 +9795,8 @@
   ],
   "orgs": [],
   "cluster_id": "0bea91a1facf120d",
-  "cluster_size": 26,
-  "cluster_sources": 26,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 4
  },
  {
@@ -8677,8 +9818,8 @@
   ],
   "orgs": [],
   "cluster_id": "0bea91a1facf120d",
-  "cluster_size": 26,
-  "cluster_sources": 26,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 4,
   "cluster_lead": true
  },
@@ -8703,8 +9844,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -8728,8 +9869,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -8799,8 +9940,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -8824,8 +9965,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -8847,8 +9988,8 @@
   ],
   "orgs": [],
   "cluster_id": "fa328f0757edb14c",
-  "cluster_size": 13,
-  "cluster_sources": 13,
+  "cluster_size": 17,
+  "cluster_sources": 17,
   "score_v2": 2
  },
  {
@@ -8870,9 +10011,32 @@
   ],
   "orgs": [],
   "cluster_id": "fa328f0757edb14c",
-  "cluster_size": 13,
-  "cluster_sources": 13,
+  "cluster_size": 17,
+  "cluster_sources": 17,
   "score_v2": 1
+ },
+ {
+  "id": "05a035398c66ecbe",
+  "title": "이석현 현대해상 대표, ‘사람 살리는 금융’ 릴레이 참여",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnU2p0dndnLTZxNjFQQkZQVHVhai0tTHVWM3Fjcll0cjE2NXF4NmRIZWJVNWlMNlpodVE5c3NObDJ4UVZTZkxndm9lOEp1VVlKbVhsUDNYaGkzd2FCRHBQNTR3SUhBeDBwamY5ODM1d0RrZ9IBckFVX3lxTFBnU2p0dndnLTZxNjFQQkZQVHVhai0tTHVWM3Fjcll0cjE2NXF4NmRIZWJVNWlMNlpodVE5c3NObDJ4UVZTZkxndm9lOEp1VVlKbVhsUDNYaGkzd2FCRHBQNTR3SUhBeDBwamY5ODM1d0RrZw?oc=5",
+  "source": "메가경제",
+  "source_type": "media",
+  "published_at": "2026-11-29T23:44:05+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·메리츠·한화",
+  "relevant": true,
+  "companies": [
+   "현대해상"
+  ],
+  "orgs": [],
+  "cluster_id": "0b47a8be0d913aff",
+  "cluster_size": 56,
+  "cluster_sources": 56,
+  "score_v2": 2
  },
  {
   "id": "59a5518b53bb7c21",
@@ -8895,8 +10059,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -8918,8 +10082,8 @@
   ],
   "orgs": [],
   "cluster_id": "0bea91a1facf120d",
-  "cluster_size": 26,
-  "cluster_sources": 26,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 4
  },
  {
@@ -8969,8 +10133,8 @@
   ],
   "orgs": [],
   "cluster_id": "0bea91a1facf120d",
-  "cluster_size": 26,
-  "cluster_sources": 26,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 4
  },
  {
@@ -8992,8 +10156,8 @@
   ],
   "orgs": [],
   "cluster_id": "0bea91a1facf120d",
-  "cluster_size": 26,
-  "cluster_sources": 26,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 4
  },
  {
@@ -9015,8 +10179,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -9067,8 +10231,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -9117,8 +10281,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 2
  },
  {
@@ -9192,8 +10356,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -9215,8 +10379,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 2,
   "cluster_lead": true
  },
@@ -9241,8 +10405,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 45,
-  "cluster_sources": 45,
+  "cluster_size": 56,
+  "cluster_sources": 56,
   "score_v2": 1
  },
  {
@@ -11276,8 +12440,8 @@
   ],
   "orgs": [],
   "cluster_id": "53374a08563b2321",
-  "cluster_size": 2,
-  "cluster_sources": 2,
+  "cluster_size": 3,
+  "cluster_sources": 3,
   "score_v2": 1
  },
  {
@@ -11319,10 +12483,35 @@
   ],
   "orgs": [],
   "cluster_id": "53374a08563b2321",
-  "cluster_size": 2,
-  "cluster_sources": 2,
-  "score_v2": 1,
-  "cluster_lead": true
+  "cluster_size": 3,
+  "cluster_sources": 3,
+  "score_v2": 1
+ },
+ {
+  "id": "102f78fadf266bf0",
+  "title": "유튜브 보험광고 첫 금소법 제재…무등록 설계사 유튜버도 과태료",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15eUpicXVRVVVKTVdTempVWmJ6Qk51S21zVnEtZ2ZFS0JUaHpEaHpMS29RazctV3N5dXVfWm5iN3dvU05SUWt2MU5UZnNaenpRT003cGt4TUlEQmYtUFVvOA?oc=5",
+  "source": "헤럴드경제 미주판",
+  "source_type": "media",
+  "published_at": "2026-11-29T10:38:00+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "보험경영·판매",
+  "sub_categories": [
+   "제도·회계·건전성"
+  ],
+  "tags": [
+   "설계사",
+   "제재"
+  ],
+  "score": 3,
+  "feed_name": "기관·금융위원회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "f0cec635e9edeac1",
+  "cluster_size": 40,
+  "cluster_sources": 40,
+  "score_v2": 5
  },
  {
   "id": "301f6f61c99cced6",
@@ -11381,6 +12570,29 @@
   "score_v2": 2
  },
  {
+  "id": "59606bc22c012733",
+  "title": "[인사] 현대해상",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tZEMtNFdFd3g2OFpmeFFOQkEyWnUwZ0F3QkRiaFk0SEV4UnJsbUxERUxnRnhtY2VmbDMzWjNrVjVuYkZuamVIS182V1MySzlNTXFPMVZKdmhUVm9sblBEaUJSNU94Z1praC1R?oc=5",
+  "source": "내외경제TV",
+  "source_type": "media",
+  "published_at": "2026-11-29T09:58:14+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·현대해상",
+  "relevant": true,
+  "companies": [
+   "현대해상"
+  ],
+  "orgs": [],
+  "cluster_id": "a959bcb88de76b94",
+  "cluster_size": 5,
+  "cluster_sources": 5,
+  "score_v2": 2
+ },
+ {
   "id": "d7b416742752662a",
   "title": "[AI상보] '5명 두 자릿수 득점' BNK, 삼성생명 꺾고 3위 도약",
   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PRDM2cmV2T0FMWnZpN0VBaUVyQzhzS2lISnpxN0R4Q1ZieDBsZVkwdi1JOUR3dkZ0U2JHajM0TGNBbkRubi11ZU9ROVFoUmlETkluemdpZGVfX3Et?oc=5",
@@ -11404,6 +12616,29 @@
   "cluster_size": 5,
   "cluster_sources": 5,
   "score_v2": 1
+ },
+ {
+  "id": "c713cfb6c6e70b46",
+  "title": "보험 약관 이해도 48%→86%, AI 가상 소비자 '모의창구' 비결",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfaFdaQnZqS0xOSVlaMnEtZXBZZ1haeU54Q3A2UU5CQ1NtN1JwY2piX0hRV05VSzc0V2czSGw4elZiN2JsdlpLdnloUUlOMmdGV1hQd3RB?oc=5",
+  "source": "대한청년일보",
+  "source_type": "media",
+  "published_at": "2026-11-29T09:41:17+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "사회·인구·기술 변화",
+  "sub_categories": [
+   "제도·회계·건전성"
+  ],
+  "tags": [
+   "AI",
+   "약관"
+  ],
+  "score": 2,
+  "feed_name": "손보사·메리츠·한화",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
  },
  {
   "id": "ec5bedad324f07d2",
@@ -11585,6 +12820,30 @@
   "cluster_id": "542c3de4f2648e9d",
   "cluster_size": 5,
   "cluster_sources": 5,
+  "score_v2": 1,
+  "cluster_lead": true
+ },
+ {
+  "id": "26a1cb3e1f6968a8",
+  "title": "[여자농구 부산전적] BNK 84-72 삼성생명",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pc2RyTF9MUDY2NmJucjllM2FpRVlRNkt6ZHkxWVBCSHZqZmZ2ZFp5OWh5aGtKeFllS0FEclZ5c3lFY3F1dDBWMEE1bEtDcTZ0bUhqU3EwVGpVSUXSAWBBVV95cUxQZVdYWlJHZHpuNEdTVm9UMkhpanVjY0VrTDAwSU92UzgtUkJzcDlqS19oU3JHNHlCUnVuV2NIUXN5QkJrd1RfdkxXRWRPWUhsa0h3Qkw2a1RtSFd3WnhKNC0?oc=5",
+  "source": "연합뉴스",
+  "source_type": "media",
+  "published_at": "2026-11-29T08:58:03+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·삼성·한화",
+  "relevant": false,
+  "companies": [
+   "삼성생명"
+  ],
+  "orgs": [],
+  "cluster_id": "53374a08563b2321",
+  "cluster_size": 3,
+  "cluster_sources": 3,
   "score_v2": 1,
   "cluster_lead": true
  },
@@ -11827,8 +13086,8 @@
   ],
   "orgs": [],
   "cluster_id": "e3b4f2f31dd5d3da",
-  "cluster_size": 4,
-  "cluster_sources": 4,
+  "cluster_size": 9,
+  "cluster_sources": 9,
   "score_v2": 2
  },
  {
@@ -12096,8 +13355,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "ed7926a62a2d699f",
-  "cluster_size": 9,
-  "cluster_sources": 9,
+  "cluster_size": 10,
+  "cluster_sources": 10,
   "score_v2": 3
  },
  {
@@ -12864,6 +14123,27 @@
   "score_v2": 3
  },
  {
+  "id": "4402d311ffa2d445",
+  "title": "고령 차 사고 증가 속 면허 반납은 '거부감'…예방책은",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vZXdmUUE2SWg1dkQzLVBZdXhhWldzb1A3QmRQVW9wRkxhMlZBcEtPa3NyeEVtU01yTEVkVVdQWlhQRUFUbVRCUGtCOS11MnRzc0pJ0gFYQVVfeXFMT0UwRzhUaHJPNHJYYmc3UlZoeHNFYXE3a29ydTF5MXlPXzRydE1MMFFNVVJHWWw2Z1VfbjFYRU1qMnVIQjhna2diWmJNbUNGdmFYZjBVNTg1dw?oc=5",
+  "source": "SBS Biz",
+  "source_type": "media",
+  "published_at": "2026-11-28T23:00:00+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "자동차보험",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "8c5bad886e123cd8",
+  "cluster_size": 4,
+  "cluster_sources": 4,
+  "score_v2": 3
+ },
+ {
   "id": "fbca041d4c47d0cf",
   "title": "실손보험 비급여 관리 확대 주목",
   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110739",
@@ -13112,6 +14392,27 @@
   "companies": [],
   "orgs": [],
   "score_v2": 2
+ },
+ {
+  "id": "fbcb7c641dd593f3",
+  "title": "김용범 메리츠금융 부회장, 자본시장 대전환 이끈다",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pM0xhUzFtYV9xSE96T1dPNmEzUU91Wm91Q0R4YzJuNmFGQ016NGJRZGpjVHgwZW5aUERhNFRGTWJaNUN6a3VPUlhrRXo5VjNHeUVGNk00YjFpSm4yY2xpZzMwQkl0SlBmZTJvUA?oc=5",
+  "source": "ER 이코노믹리뷰",
+  "source_type": "media",
+  "published_at": "2026-11-28T21:11:00+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·메리츠·한화",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "5a03d9abfbdaf6d4",
+  "cluster_size": 5,
+  "cluster_sources": 4,
+  "score_v2": 1
  },
  {
   "id": "25b615f905f7f6d8",
@@ -13453,8 +14754,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "ed7926a62a2d699f",
-  "cluster_size": 9,
-  "cluster_sources": 9,
+  "cluster_size": 10,
+  "cluster_sources": 10,
   "score_v2": 3
  },
  {
@@ -14159,8 +15460,8 @@
    "금융위원회"
   ],
   "cluster_id": "b730a1ce99ef6f5c",
-  "cluster_size": 9,
-  "cluster_sources": 9,
+  "cluster_size": 10,
+  "cluster_sources": 10,
   "score_v2": 2
  },
  {
@@ -14492,7 +15793,10 @@
    "하나생명"
   ],
   "orgs": [],
-  "score_v2": 2
+  "score_v2": 3,
+  "cluster_id": "77017e1b0cd55ebb",
+  "cluster_size": 2,
+  "cluster_sources": 2
  },
  {
   "id": "163fcd24964ac6b3",
@@ -14957,8 +16261,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "ed7926a62a2d699f",
-  "cluster_size": 9,
-  "cluster_sources": 9,
+  "cluster_size": 10,
+  "cluster_sources": 10,
   "score_v2": 3
  },
  {
@@ -16871,8 +18175,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -18004,6 +19308,27 @@
   "score_v2": 1
  },
  {
+  "id": "3fd3aedd3b24d6be",
+  "title": "국민연금 적립금 석달새 202조원 감소…9월말 1664조원",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlbFk2R240NThSVjB6bnMwTWJJR0RkR2o3VVF6WmZkTmIxVmE3clo4S043N2NxMjk5MV9kRlBwR0FxeXRSZ0Z0NE1FSnd1QXNTOGRyUkJQVjhsVDJqTklyTXdWX3JYWEwy0gFuQVVfeXFMT0Y3Z0hwREIyUi1Mcno4dzlxUVQ3ZnVLV1RzZVRXTEtCRHk3Zm1LMWFUbzZINEM3dDUtNG5TdFNoMHhvVXY4by0yaWFSRzhuZnZuSm95eWZXc0d3RGVhZUJPYjZSOGpnbU5iLWVkWnc?oc=5",
+  "source": "머니투데이",
+  "source_type": "media",
+  "published_at": "2026-11-27T09:31:41+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "금융시장·자산운용",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "주요 경제지·금융시장",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "2781d0ce6ad1e0e7",
+  "cluster_size": 7,
+  "cluster_sources": 6,
+  "score_v2": 2
+ },
+ {
   "id": "0792c69b686b8b00",
   "title": "롯데손보, 19년 만에 간판 바꾼다…내년 7월 '신한손해보험'",
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oSmVvZTh1VVU4RlZKcG9yWEVKWEtKTXpzV2NjVUlmSUFta0NCc1p0Y3ZfZ2UtWHlVS0ZHVUlneHFhZmVkVVRDbEpSeEhWelU?oc=5",
@@ -18048,8 +19373,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "2781d0ce6ad1e0e7",
-  "cluster_size": 6,
-  "cluster_sources": 5,
+  "cluster_size": 7,
+  "cluster_sources": 6,
   "score_v2": 2
  },
  {
@@ -18226,8 +19551,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "2781d0ce6ad1e0e7",
-  "cluster_size": 6,
-  "cluster_sources": 5,
+  "cluster_size": 7,
+  "cluster_sources": 6,
   "score_v2": 2
  },
  {
@@ -18249,8 +19574,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "2781d0ce6ad1e0e7",
-  "cluster_size": 6,
-  "cluster_sources": 5,
+  "cluster_size": 7,
+  "cluster_sources": 6,
   "score_v2": 2
  },
  {
@@ -18297,8 +19622,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "2781d0ce6ad1e0e7",
-  "cluster_size": 6,
-  "cluster_sources": 5,
+  "cluster_size": 7,
+  "cluster_sources": 6,
   "score_v2": 2
  },
  {
@@ -18320,8 +19645,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "2781d0ce6ad1e0e7",
-  "cluster_size": 6,
-  "cluster_sources": 5,
+  "cluster_size": 7,
+  "cluster_sources": 6,
   "score_v2": 2
  },
  {
@@ -18363,6 +19688,27 @@
   "score_v2": 1
  },
  {
+  "id": "7808f04c6dec27b8",
+  "title": "비트코인 6만달러 턱걸이…금리·증시 겹불안 계속",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yRVEwWkk1QUJzV1dQN3ZPNERqeUF0Wm5STml4OFZvaFFnMmZuMF9VbFVLc1FjS1ZJZ0E4akxQczdlUGo1WlVMSUItWXhBV3dqRjFLSlJLRGpPazRDcktIcEdtN2xWN2Rz0gFuQVVfeXFMUHRjWDk4TTNlcHFYZ1pWZndidlU2QzQyckktay1scUsyN2ZqVGF6d0plVHRXeC13dXo0RHltZDJkRXB6SWRDeFprb3ctN3NYcUUxSDdZOHRtek10SEY1OWtLamN5dzZnSmFYQmpVV2c?oc=5",
+  "source": "머니투데이",
+  "source_type": "media",
+  "published_at": "2026-11-27T08:57:04+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "증시",
+   "금리"
+  ],
+  "score": 2,
+  "feed_name": "주요 경제지·금융시장",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
   "id": "82c8e676ef06ab4e",
   "title": "화재보험협, 부산 녹산단지에 안전물품 기증",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE52Q3lXTmpabEY2LVFKS0dyNThYNXZPeDBiRUxJY0ZsdnU3MFRWcW1JQ3ZDbGcwaWdoUndLc3RwTDg2RVBLS2NMc0V6WHF3X2x2c0hoUGJpV1ppQWFYblV1ZEh1d2JJeVN0TVotUGZIWVJ0QdIBdEFVX3lxTE85WFExakN1UXEwSFk0eDdRX3lHTW5UTVhSZVRsNlIzUkR4VlNzd3hXZF9HZ1pGSzh3OGdocnU4MWRWcnp4Y0huVU1nN29CX2FvNXpvNFAtbGNnUjZQQUJFYjFWUTlzdnRrYi1wbUxfRWg3SUZa?oc=5",
@@ -18384,8 +19730,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "ed7926a62a2d699f",
-  "cluster_size": 9,
-  "cluster_sources": 9,
+  "cluster_size": 10,
+  "cluster_sources": 10,
   "score_v2": 3
  },
  {
@@ -18425,8 +19771,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "2781d0ce6ad1e0e7",
-  "cluster_size": 6,
-  "cluster_sources": 5,
+  "cluster_size": 7,
+  "cluster_sources": 6,
   "score_v2": 2,
   "cluster_lead": true
  },
@@ -18677,7 +20023,10 @@
    "삼성화재"
   ],
   "orgs": [],
-  "score_v2": 1
+  "score_v2": 1,
+  "cluster_id": "f6468f5e25bafc76",
+  "cluster_size": 9,
+  "cluster_sources": 9
  },
  {
   "id": "0e47dde08f5a5756",
@@ -18763,7 +20112,11 @@
    "현대해상"
   ],
   "orgs": [],
-  "score_v2": 2
+  "score_v2": 2,
+  "cluster_id": "a959bcb88de76b94",
+  "cluster_size": 5,
+  "cluster_sources": 5,
+  "cluster_lead": true
  },
  {
   "id": "e1e3037a0fb2cf93",
@@ -18900,8 +20253,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -19074,6 +20427,24 @@
   "tags": [],
   "score": 2,
   "feed_name": "기관·금융감독원",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "721daf6489e0c298",
+  "title": "디파이 테크놀로지스, 발루어 11월 순유입 950만달러·AUM 4억2200만",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BSFBRS0tvMUl4R0R5UklhTXZITjVSZlpRWDkwZm1EZGhpTEdLZEdaWFE2NDdRT0hLVE5JS3JpOVN2TU90TU1fVTBlVmk1bTFVY2c?oc=5",
+  "source": "매일경제",
+  "source_type": "media",
+  "published_at": "2026-11-27T08:00:00+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "주요 경제지·금융시장",
   "relevant": false,
   "companies": [],
   "orgs": [],
@@ -19415,8 +20786,8 @@
   ],
   "orgs": [],
   "cluster_id": "8c5bad886e123cd8",
-  "cluster_size": 3,
-  "cluster_sources": 3,
+  "cluster_size": 4,
+  "cluster_sources": 4,
   "score_v2": 3
  },
  {
@@ -19467,8 +20838,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -19544,8 +20915,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -19594,8 +20965,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "ed7926a62a2d699f",
-  "cluster_size": 9,
-  "cluster_sources": 9,
+  "cluster_size": 10,
+  "cluster_sources": 10,
   "score_v2": 3
  },
  {
@@ -19791,8 +21162,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "ed7926a62a2d699f",
-  "cluster_size": 9,
-  "cluster_sources": 9,
+  "cluster_size": 10,
+  "cluster_sources": 10,
   "score_v2": 3
  },
  {
@@ -20034,8 +21405,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "ed7926a62a2d699f",
-  "cluster_size": 9,
-  "cluster_sources": 9,
+  "cluster_size": 10,
+  "cluster_sources": 10,
   "score_v2": 3,
   "cluster_lead": true
  },
@@ -20313,8 +21684,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -20446,8 +21817,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -20497,6 +21868,32 @@
   "score_v2": 1
  },
  {
+  "id": "8c8b5ea78987d2a1",
+  "title": "화재보험協, 녹산국가산단 소규모 공장 전기화재 예방 지원",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzOW9fR3dhLXZQa3JqUlEwcFpvZGRtSVBjOFZpSzZ5UHBTNnVzOFNLRlBON2wzRUNkWmFpb2l5cW1wX0JKZ0RiVG03NEhoeG1VR3h0eUJWYnRteWU3Y2duMDNqZWxIT1nSAWtBVV95cUxPTlFybURPT0tSY0ozdUl0MDdBNmNFMEY4WTg1c0w1T29CeXRGbkN4eExROFVqMTNWYXdZX3daZ2RCUFVLTmZSMVQ0Rm1ZVUNjZDF3M3NNUU9ieXVxUEtERFZYZnVWNFl0eEVJaw?oc=5",
+  "source": "인사이트에너지뉴스",
+  "source_type": "media",
+  "published_at": "2026-11-27T05:47:40+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "위험관리·재보험"
+  ],
+  "tags": [
+   "화재보험",
+   "재보험"
+  ],
+  "score": 3,
+  "feed_name": "기관·손해보험협회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "ed7926a62a2d699f",
+  "cluster_size": 10,
+  "cluster_sources": 10,
+  "score_v2": 3
+ },
+ {
   "id": "e4e2dd2d133693a3",
   "title": "'결단 내린' KB손해보험, 리누스와 결별하며 V-리그 경험자 아히 영입",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE80T3B5S2haM0VFVTQtZFpUdE01RzItUzQzaG1MWVQ5OFAyMEZOdTF6LVdnLXI1dHRiZ3hXb2dMUWx4NmhkdW9Ib0EySExPeFdJaHBMMVZIT2FyQ0VaSk9LbkNMZTViZEpGMzhGSURVTHMxZw?oc=5",
@@ -20541,8 +21938,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "ed7926a62a2d699f",
-  "cluster_size": 9,
-  "cluster_sources": 9,
+  "cluster_size": 10,
+  "cluster_sources": 10,
   "score_v2": 3
  },
  {
@@ -20624,8 +22021,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -20672,8 +22069,33 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
+  "score_v2": 3
+ },
+ {
+  "id": "28df9a968f210c0e",
+  "title": "한화리츠, 시청역 앞 한화손보 사옥 815억에 매입 추진",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCVW9TNzNZOFdpVzU1Ull6TkxNWUQ0RVhTT3B4N3J2UWxGa1p3Q0NlZ2c3S05sS3RXSmZkZEpVMFdCZjZYeDFoMFBBazJJU2djTHo4OWVEejRuTXhBMTVoN3NwOHVUaVY20gFuQVVfeXFMTnpXZjBBVG5CbDYwUVJJT3psdmFFeUh4S1h5QlRpdmo5MmViLWZQVEV0VHF4eDYzUXRMQmR4ZDZvZ19UeWk2ZGtfenNQQVFlYzEzUW5heGFxbUUzVEZJUmVoU29ONWRaUFlDdm12MUE?oc=5",
+  "source": "머니투데이",
+  "source_type": "media",
+  "published_at": "2026-11-27T05:38:19+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [
+   "손보사"
+  ],
+  "score": 2,
+  "feed_name": "손보사·메리츠·한화",
+  "relevant": true,
+  "companies": [
+   "한화손해보험"
+  ],
+  "orgs": [],
+  "cluster_id": "09daab724e4a71b9",
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -20852,8 +22274,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "ed7926a62a2d699f",
-  "cluster_size": 9,
-  "cluster_sources": 9,
+  "cluster_size": 10,
+  "cluster_sources": 10,
   "score_v2": 1
  },
  {
@@ -20923,8 +22345,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -21041,8 +22463,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -21157,8 +22579,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -21347,8 +22769,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -21393,8 +22815,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -21831,8 +23253,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -22375,8 +23797,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -22493,8 +23915,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -22579,7 +24001,10 @@
   "relevant": false,
   "companies": [],
   "orgs": [],
-  "score_v2": 2
+  "score_v2": 2,
+  "cluster_id": "8b83acac3411c97b",
+  "cluster_size": 8,
+  "cluster_sources": 7
  },
  {
   "id": "b037b6cdbef790ec",
@@ -22632,6 +24057,24 @@
   "score_v2": 3
  },
  {
+  "id": "610ff588e76800e5",
+  "title": "미·이란 대치에 길어진 고유가…금융권 부담 확대",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE03MUU1eERXajJXT1djOTJrZGdiUmlZSkRxSWFlNHN6TkxvSU1ReG56ZHpseFJQSnM3VkdvbDBUQVBHTUJxN0w3bm9QOXpwdGNGa1V4WXZCMmxIaFVRWXExNlZqdDEya3o0T1dZYkUyS0loajTSAXdBVV95cUxPNXBSOHNidDRzUS1xcUxnd1ktS2dEUVJmOC12dUkwU1p0UVFJY0NrMWJiWnNQVWFnQmowZFplNVlIdXo2dnU3RTFqMkdXMEwwd2pDRUJHYUlTRTA3b3ZFUG8tSjBGbDFCYnoyYzhwRWZ4b0JiZWNwdw?oc=5",
+  "source": "스트레이트뉴스",
+  "source_type": "media",
+  "published_at": "2026-11-27T02:20:34+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "자동차보험",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
   "id": "8256f239ce90aa87",
   "title": "생활비에 빚투까지 … 보험 해약환급금 1년 새 13.7조 급증",
   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pRE0zRTVxREZEejF0VDlmc1dkZmQzZWd0aURQLUFiOVoxZi1TcVU5a3lTelFxX1RGS19tNjkwdkJxSUU4QldsMUxiVGtpMS1EeVl2UUdwb1M4MDhJb3RVNVRULXBfX1dhS3hCdXNiSkFURzhPVE4wOXNIUdIBgAFBVV95cUxOUV9GRjFMZDNta0JyN202RVFRVFdzNVY3VTJvRnRydHBBTy1BN1ZTdkUxcUhZWXdrZ0R2MGJZTEZjUDRNeUtubnJCWUZKdzBtdzFDZm5TajRCY2U0ZlJxekltRm8yeHViN1RQS0FMYmoxUjBpQ052T3JzMU1UU3hPbg?oc=5",
@@ -22673,8 +24116,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -22748,8 +24191,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -22871,8 +24314,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -22894,8 +24337,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -22986,8 +24429,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -23099,8 +24542,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -23306,8 +24749,8 @@
   ],
   "orgs": [],
   "cluster_id": "8c5bad886e123cd8",
-  "cluster_size": 3,
-  "cluster_sources": 3,
+  "cluster_size": 4,
+  "cluster_sources": 4,
   "score_v2": 3
  },
  {
@@ -23417,8 +24860,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -23465,8 +24908,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -24150,8 +25593,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3,
   "cluster_lead": true
  },
@@ -24292,8 +25735,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -24362,8 +25805,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -24439,8 +25882,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -24517,8 +25960,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -24540,8 +25983,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -24589,8 +26032,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -24632,8 +26075,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -24657,8 +26100,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -24756,8 +26199,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -24832,6 +26275,28 @@
   "cluster_size": 31,
   "cluster_sources": 30,
   "score_v2": 4
+ },
+ {
+  "id": "5c1bdc5302694e96",
+  "title": "메리츠, 금감원·금융위·기재부 관(官) 출신 '7인' 라인업",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3b01fajh4TkpTdzY2SnkwdHcwM1pMSkV5RnluaFc4djA2djVOMlc2WXBCdV9KaHYtZi1ZUVVNejM4enJiX3lwZmNZRkQ2a3BWaGc4aEctLUEwYzVGUjlRYWVqNEQwX3hvVUMw?oc=5",
+  "source": "넘버스",
+  "source_type": "media",
+  "published_at": "2026-11-27T00:29:55+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·메리츠·한화",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "금융감독원",
+   "금융위원회",
+   "기획재정부"
+  ],
+  "score_v2": 2
  },
  {
   "id": "3b72b15f9cc23a6b",
@@ -25071,8 +26536,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "5a03d9abfbdaf6d4",
-  "cluster_size": 4,
-  "cluster_sources": 3,
+  "cluster_size": 5,
+  "cluster_sources": 4,
   "score_v2": 1
  },
  {
@@ -25166,8 +26631,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -25212,8 +26677,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -25310,8 +26775,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -25363,8 +26828,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -25753,8 +27218,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -25796,8 +27261,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -25868,8 +27333,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "8c5bad886e123cd8",
-  "cluster_size": 3,
-  "cluster_sources": 3,
+  "cluster_size": 4,
+  "cluster_sources": 4,
   "score_v2": 3,
   "cluster_lead": true
  },
@@ -25923,6 +27388,26 @@
   "score_v2": 4
  },
  {
+  "id": "620f8884c3ecb450",
+  "title": "\"ESR켄달스퀘어리츠, 목표가↓…금리부담 관건\"-신한",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDdXVOVDhXU3lGNTFhc2VjYzNDejlmRE40ZTU5SEowazZZZ21YTWVMYjZ5enRlSjJ5dEhVU0NITXd6N052ckROYnNOYkxoOGRudFZobjZCSWhhV1dpMDU4ajdRRGNtcW5k0gFuQVVfeXFMT0hDaldxX19rd2xLdzdIMlRDUzlzZXBjOFdaczFQMWo2ei1Qb2ZQMmhidG1uWXBEaTlTU3haUl92TmZwZjFDMU0zLTRWX09VNlFrRi00dGdGa0lvUWdKLVVWTTVCRDhkMnBBQ2N3RVE?oc=5",
+  "source": "머니투데이",
+  "source_type": "media",
+  "published_at": "2026-11-26T23:40:31+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "금리"
+  ],
+  "score": 2,
+  "feed_name": "주요 경제지·금융시장",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
   "id": "120f28384c039932",
   "title": "한화리츠, 815억에 한화손보 사옥 매입 추진",
   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHZTMUd1UTBxelM3RklRTVJfbHA4WndCNWpoVTRiYmtoYnVqNVFScmxsNEtvVWNFTnRwUXBrSk1ZRWJ3aTZZeHlrZjVTUXJoR3dsOWFKLTU2YVMtVl9xTWtfdFd4ZU1Rd3NyYVZEdThyY2N2RWFXMUM2NGJ6VTdBeS1ONGZCWHdrSUN2cXU4QjRjU2FaekE?oc=5",
@@ -25943,8 +27428,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -25989,8 +27474,8 @@
   ],
   "orgs": [],
   "cluster_id": "09daab724e4a71b9",
-  "cluster_size": 42,
-  "cluster_sources": 42,
+  "cluster_size": 44,
+  "cluster_sources": 43,
   "score_v2": 3
  },
  {
@@ -27195,6 +28680,24 @@
   "score_v2": 4
  },
  {
+  "id": "438edc3e91bf1e66",
+  "title": "\"트리부터 먹거리까지\" 12월 연말 분위기 가득한 전국 축제 8",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XWWtuRDIxeDFucWhrdG9LUWpOY3lqTEJUVmU0bmJEVFhNb3hRdlNsdmZuaUlRNGV1SWdDU210RXlUd2wzc1BJT2dIcGRKeVdaQWZCZUxYUnIwZw?oc=5",
+  "source": "이투데이",
+  "source_type": "media",
+  "published_at": "2026-11-26T21:00:00+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "기관·보험개발원",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
   "id": "2be0c136dc65a23f",
   "title": "출생아 27개월 연속 늘었다…올해 증가율 14% '역대 최고'",
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNHNRdkpuZFFYU2xGNlhUSzFOSk5uNGhYSDRtVDREcDhOWnFTWTQwU01JaENnVTR1RnhyeUVLdlNEWjU4X2JCcml4LWpNZDlqTUhGc3JQVDV1RGJjbUZpY254Vk5oUGJsRVAwc0gzT2NlanZwTFFBbWZjYXprS0d4V2FoM0ZvLVB1WlBWcEJON3dMRFZlZ2lwNkpfUl8yajR4VktaNGxET0ZsRDdSVmc?oc=5",
@@ -27339,8 +28842,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "8b83acac3411c97b",
-  "cluster_size": 6,
-  "cluster_sources": 5,
+  "cluster_size": 8,
+  "cluster_sources": 7,
   "score_v2": 2
  },
  {
@@ -27362,8 +28865,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "8b83acac3411c97b",
-  "cluster_size": 6,
-  "cluster_sources": 5,
+  "cluster_size": 8,
+  "cluster_sources": 7,
   "score_v2": 2
  },
  {
@@ -28009,8 +29512,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b730a1ce99ef6f5c",
-  "cluster_size": 9,
-  "cluster_sources": 9,
+  "cluster_size": 10,
+  "cluster_sources": 10,
   "score_v2": 1
  },
  {
@@ -28509,8 +30012,8 @@
   ],
   "orgs": [],
   "cluster_id": "8b83acac3411c97b",
-  "cluster_size": 6,
-  "cluster_sources": 5,
+  "cluster_size": 8,
+  "cluster_sources": 7,
   "score_v2": 3
  },
  {
@@ -28781,7 +30284,10 @@
   "relevant": false,
   "companies": [],
   "orgs": [],
-  "score_v2": 1
+  "score_v2": 1,
+  "cluster_id": "85d8b9f92de0fe48",
+  "cluster_size": 5,
+  "cluster_sources": 4
  },
  {
   "id": "5b455106580a5830",
@@ -29304,8 +30810,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "5a03d9abfbdaf6d4",
-  "cluster_size": 4,
-  "cluster_sources": 3,
+  "cluster_size": 5,
+  "cluster_sources": 4,
   "score_v2": 1
  },
  {
@@ -29615,8 +31121,8 @@
    "금융위원회"
   ],
   "cluster_id": "b730a1ce99ef6f5c",
-  "cluster_size": 9,
-  "cluster_sources": 9,
+  "cluster_size": 10,
+  "cluster_sources": 10,
   "score_v2": 2
  },
  {
@@ -30070,6 +31576,24 @@
   "score_v2": 3
  },
  {
+  "id": "789ed8c24667d396",
+  "title": "피부에 발생한 양성종양을 적출하는 수술을 받았는데 수술보험금을 지급받지 못한 사례",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hMVRhYzVIamdla3RlNjUxcnJBNnVsMVBDa3RxZHh6WDg4QWZBLTJtcXctcGJoUDdtRmZnU3ZNNU5hRjdTdzI4OWtLOUFkZWQ3N2NQYW1BaHZqVVVLZmVFeVpKMzYyOUts?oc=5",
+  "source": "이즈보험",
+  "source_type": "media",
+  "published_at": "2026-11-26T08:00:00+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "기관·금융감독원",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
   "id": "d2f282396ceb0979",
   "title": "제3회 ETF투자왕 대회 시상식…'수익률 243%' 정정룡씨 대상 - 머니투데이",
   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kVnJIemowaHc3ampOc0FjNm55U2FJd1ZBNkNVaWNicVQyZzlZNlZMSlVBUXBDbGxKNWhQY2NTNE5UUGZIdVBjRngzN25ZMk1BS0k2cmJlYWpjQjhSdUQ0SlhRTU80TW9D0gFuQVVfeXFMTjhlZWtYb09sVUtrdENZWl9UbmxNN28xRV9JS1hiZ0piMWNOdl9tSkxmd3pFb0tlRU1DSzhyMzJPRllZQ3ZTV2JqSWpvZUN4a3ZmZkFzRFZFOVR6ZXZ5cHUxTWRIWTJUd3pfYkpsS3c?oc=5",
@@ -30110,8 +31634,8 @@
    "금융위원회"
   ],
   "cluster_id": "b730a1ce99ef6f5c",
-  "cluster_size": 9,
-  "cluster_sources": 9,
+  "cluster_size": 10,
+  "cluster_sources": 10,
   "score_v2": 2
  },
  {
@@ -30151,6 +31675,31 @@
   "score_v2": 2
  },
  {
+  "id": "388ae50ab8a1206d",
+  "title": "증안펀드 투자관리위 29일 개최…금융위, 금융지주 회장 소집(종합)",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nWVFMa2lmdWtJdTFTdVcxazQ2Ui1uWVIzOVp3cC1NNW5Lcm9yNXU1WFJPLThoQmZ3QXFnVnoyQlc0UW5YTGVKSEFJRjlscGtjeWplazE1TkJKZw?oc=5",
+  "source": "파이낸셜뉴스",
+  "source_type": "media",
+  "published_at": "2026-11-26T07:55:31+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "투자"
+  ],
+  "score": 2,
+  "feed_name": "기관·생명보험협회",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "금융위원회"
+  ],
+  "cluster_id": "b730a1ce99ef6f5c",
+  "cluster_size": 10,
+  "cluster_sources": 10,
+  "score_v2": 2
+ },
+ {
   "id": "0e80b51823bda6ac",
   "title": "\"10조원대 실탄으론 역부족\"... 금융위, 5대 금융지주 소집해 증안펀드 증액 타진",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EYUNSdUVpc1BvZ2VRcWFPdkI2T2l5U1dmcFRKaU1wdU54UXlaMWIzYjhlc2Y2d1VHNTFJWmV1alFNeUlwZWw0UWkyUDVtQmxfZlV4Y2liazdfa1E2cXhHVkNYdmhkcVFZUGV3M25NWGdVQQ?oc=5",
@@ -30169,8 +31718,8 @@
    "금융위원회"
   ],
   "cluster_id": "b730a1ce99ef6f5c",
-  "cluster_size": 9,
-  "cluster_sources": 9,
+  "cluster_size": 10,
+  "cluster_sources": 10,
   "score_v2": 2
  },
  {
@@ -30430,8 +31979,8 @@
    "금융위원회"
   ],
   "cluster_id": "5a03d9abfbdaf6d4",
-  "cluster_size": 4,
-  "cluster_sources": 3,
+  "cluster_size": 5,
+  "cluster_sources": 4,
   "score_v2": 2
  },
  {
@@ -30547,8 +32096,8 @@
   ],
   "orgs": [],
   "cluster_id": "8b83acac3411c97b",
-  "cluster_size": 6,
-  "cluster_sources": 5,
+  "cluster_size": 8,
+  "cluster_sources": 7,
   "score_v2": 3
  },
  {
@@ -30942,8 +32491,8 @@
    "금융위원회"
   ],
   "cluster_id": "b730a1ce99ef6f5c",
-  "cluster_size": 9,
-  "cluster_sources": 9,
+  "cluster_size": 10,
+  "cluster_sources": 10,
   "score_v2": 2
  },
  {
@@ -31213,8 +32762,8 @@
    "금융위원회"
   ],
   "cluster_id": "b730a1ce99ef6f5c",
-  "cluster_size": 9,
-  "cluster_sources": 9,
+  "cluster_size": 10,
+  "cluster_sources": 10,
   "score_v2": 2,
   "cluster_lead": true
  },
@@ -32008,8 +33557,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b730a1ce99ef6f5c",
-  "cluster_size": 9,
-  "cluster_sources": 9,
+  "cluster_size": 10,
+  "cluster_sources": 10,
   "score_v2": 1
  },
  {
@@ -33306,7 +34855,10 @@
   "relevant": true,
   "companies": [],
   "orgs": [],
-  "score_v2": 2
+  "score_v2": 3,
+  "cluster_id": "d874e33a6c624acc",
+  "cluster_size": 5,
+  "cluster_sources": 5
  },
  {
   "id": "c786843e2c28553b",
@@ -33490,6 +35042,29 @@
   "tags": [
    "생보사",
    "엔화"
+  ],
+  "score": 3,
+  "feed_name": "생보업권·외국계",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "3f9391bc24497512",
+  "title": "“229조 쏟아부었는데”…엔화 방어에 발 뺀 日생보사들, 왜",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93ZVE3aTBOMVM2MHllZVBId1pWUUUyNWxwcWdmTUtvcU9xaDdfUW02RlNrRFlwRzR6OTVLRTlUb21zcWhEMHFWTTBZZGVJYXh0UlI3SmRzSFVTZS1qOUNVRzhhMEFvVWNTWVFFaGdVeEVFLXc?oc=5",
+  "source": "이데일리",
+  "source_type": "media",
+  "published_at": "2026-11-26T04:03:44+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "생명보험",
+  "sub_categories": [
+   "금융시장·자산운용"
+  ],
+  "tags": [
+   "엔화",
+   "생보사"
   ],
   "score": 3,
   "feed_name": "생보업권·외국계",
@@ -35134,8 +36709,8 @@
   ],
   "orgs": [],
   "cluster_id": "8b83acac3411c97b",
-  "cluster_size": 6,
-  "cluster_sources": 5,
+  "cluster_size": 8,
+  "cluster_sources": 7,
   "score_v2": 3
  },
  {
@@ -36391,8 +37966,8 @@
   ],
   "orgs": [],
   "cluster_id": "f6468f5e25bafc76",
-  "cluster_size": 8,
-  "cluster_sources": 8,
+  "cluster_size": 9,
+  "cluster_sources": 9,
   "score_v2": 3
  },
  {
@@ -37168,7 +38743,10 @@
    "롯데손해보험"
   ],
   "orgs": [],
-  "score_v2": 3
+  "score_v2": 4,
+  "cluster_id": "baeb3293652fd3f4",
+  "cluster_size": 72,
+  "cluster_sources": 68
  },
  {
   "id": "9f1da2e6af6f2a82",
@@ -37880,8 +39458,8 @@
   ],
   "orgs": [],
   "cluster_id": "f6468f5e25bafc76",
-  "cluster_size": 8,
-  "cluster_sources": 8,
+  "cluster_size": 9,
+  "cluster_sources": 9,
   "score_v2": 3
  },
  {
@@ -38170,8 +39748,8 @@
   "orgs": [],
   "score_v2": 3,
   "cluster_id": "8b83acac3411c97b",
-  "cluster_size": 6,
-  "cluster_sources": 5,
+  "cluster_size": 8,
+  "cluster_sources": 7,
   "cluster_lead": true
  },
  {
@@ -39078,8 +40656,8 @@
   ],
   "orgs": [],
   "cluster_id": "f6468f5e25bafc76",
-  "cluster_size": 8,
-  "cluster_sources": 8,
+  "cluster_size": 9,
+  "cluster_sources": 9,
   "score_v2": 3
  },
  {
@@ -39425,8 +41003,8 @@
   ],
   "department": "자본시장과",
   "cluster_id": "5a03d9abfbdaf6d4",
-  "cluster_size": 4,
-  "cluster_sources": 3,
+  "cluster_size": 5,
+  "cluster_sources": 4,
   "score_v2": 2,
   "cluster_lead": true
  },
@@ -39779,6 +41357,27 @@
   "score_v2": 1
  },
  {
+  "id": "960a01d924a39ad9",
+  "title": "이강인 웃고 김민재 울고…UCL서 엇갈린 희비",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zT2hpVTE5MWpPN19kTkNvSUZPbm5YWGh1NjltM1ZSM3VjOEwweU9UT255YjR3SGVSZW4ybGpNdGYtcEk4Q2ZxRml6Y1VGZ294XzhISEt3?oc=5",
+  "source": "네이트",
+  "source_type": "media",
+  "published_at": "2026-11-25T23:50:00+00:00",
+  "collected_at": "2026-12-02T15:20:25.065282+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "재보험",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "301faa275acd4c32",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 1
+ },
+ {
   "id": "301faa275acd4c32",
   "title": "이강인 웃고 김민재 울고…UCL서 엇갈린 희비",
   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SczlmZ2pkS1VxTE1lZmJtaWlfWnZ1Q0pTMWdobjBsbnFxTlZCZ2ttcFBsUUZVd0MxTDQ3MzRLOFRiUHFadGdXc0tscDhpNi0yMlFXSDZFU01fNmNPbDU1SDFB?oc=5",
@@ -39794,7 +41393,11 @@
   "relevant": false,
   "companies": [],
   "orgs": [],
-  "score_v2": 1
+  "score_v2": 1,
+  "cluster_id": "301faa275acd4c32",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "cluster_lead": true
  },
  {
   "id": "1bc6e42c93d00a67",
@@ -39970,7 +41573,10 @@
    "롯데손해보험"
   ],
   "orgs": [],
-  "score_v2": 2
+  "score_v2": 4,
+  "cluster_id": "baeb3293652fd3f4",
+  "cluster_size": 72,
+  "cluster_sources": 68
  },
  {
   "id": "b4720161e72b40a9",
@@ -40181,8 +41787,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b730a1ce99ef6f5c",
-  "cluster_size": 9,
-  "cluster_sources": 9,
+  "cluster_size": 10,
+  "cluster_sources": 10,
   "score_v2": 1
  },
  {
@@ -40408,8 +42014,8 @@
   ],
   "orgs": [],
   "cluster_id": "f6468f5e25bafc76",
-  "cluster_size": 8,
-  "cluster_sources": 8,
+  "cluster_size": 9,
+  "cluster_sources": 9,
   "score_v2": 3
  },
  {
@@ -46155,7 +47761,10 @@
   "relevant": false,
   "companies": [],
   "orgs": [],
-  "score_v2": 2
+  "score_v2": 2,
+  "cluster_id": "8b83acac3411c97b",
+  "cluster_size": 8,
+  "cluster_sources": 7
  },
  {
   "id": "67c1b2e662a4d078",
@@ -48143,8 +49752,8 @@
   ],
   "orgs": [],
   "cluster_id": "f6468f5e25bafc76",
-  "cluster_size": 8,
-  "cluster_sources": 8,
+  "cluster_size": 9,
+  "cluster_sources": 9,
   "score_v2": 3
  },
  {
@@ -51541,7 +53150,11 @@
   "relevant": true,
   "companies": [],
   "orgs": [],
-  "score_v2": 3
+  "score_v2": 3,
+  "cluster_id": "77017e1b0cd55ebb",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "cluster_lead": true
  },
  {
   "id": "2bb9f249352e192c",
@@ -53454,8 +55067,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "d874e33a6c624acc",
-  "cluster_size": 4,
-  "cluster_sources": 4,
+  "cluster_size": 5,
+  "cluster_sources": 5,
   "score_v2": 3
  },
  {
@@ -62717,8 +64330,8 @@
   "orgs": [],
   "score_v2": 3,
   "cluster_id": "d874e33a6c624acc",
-  "cluster_size": 4,
-  "cluster_sources": 4
+  "cluster_size": 5,
+  "cluster_sources": 5
  },
  {
   "id": "1ccefed6e3687455",
@@ -68710,7 +70323,7 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "85d8b9f92de0fe48",
-  "cluster_size": 4,
+  "cluster_size": 5,
   "cluster_sources": 4,
   "score_v2": 1,
   "cluster_lead": true
@@ -68850,8 +70463,8 @@
   "orgs": [],
   "score_v2": 3,
   "cluster_id": "f6468f5e25bafc76",
-  "cluster_size": 8,
-  "cluster_sources": 8
+  "cluster_size": 9,
+  "cluster_sources": 9
  },
  {
   "id": "b5c34462f08b3f67",
@@ -69403,7 +71016,10 @@
   "relevant": false,
   "companies": [],
   "orgs": [],
-  "score_v2": 1
+  "score_v2": 1,
+  "cluster_id": "d7a74e39b984a604",
+  "cluster_size": 7,
+  "cluster_sources": 5
  },
  {
   "id": "20b0669346f86b80",
@@ -71089,7 +72705,7 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "85d8b9f92de0fe48",
-  "cluster_size": 4,
+  "cluster_size": 5,
   "cluster_sources": 4,
   "score_v2": 1
  },
@@ -71654,8 +73270,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -71769,8 +73385,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -74366,7 +75982,7 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "d7a74e39b984a604",
-  "cluster_size": 6,
+  "cluster_size": 7,
   "cluster_sources": 5,
   "score_v2": 1
  },
@@ -74724,8 +76340,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "d874e33a6c624acc",
-  "cluster_size": 4,
-  "cluster_sources": 4,
+  "cluster_size": 5,
+  "cluster_sources": 5,
   "score_v2": 3,
   "cluster_lead": true
  },
@@ -77160,7 +78776,7 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "85d8b9f92de0fe48",
-  "cluster_size": 4,
+  "cluster_size": 5,
   "cluster_sources": 4,
   "score_v2": 1
  },
@@ -78430,8 +80046,8 @@
   "orgs": [],
   "score_v2": 3,
   "cluster_id": "f6468f5e25bafc76",
-  "cluster_size": 8,
-  "cluster_sources": 8,
+  "cluster_size": 9,
+  "cluster_sources": 9,
   "cluster_lead": true
  },
  {
@@ -80565,7 +82181,7 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "d7a74e39b984a604",
-  "cluster_size": 6,
+  "cluster_size": 7,
   "cluster_sources": 5,
   "score_v2": 2
  },
@@ -81475,7 +83091,7 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "d7a74e39b984a604",
-  "cluster_size": 6,
+  "cluster_size": 7,
   "cluster_sources": 5,
   "score_v2": 2
  },
@@ -81554,8 +83170,8 @@
   ],
   "orgs": [],
   "cluster_id": "f6468f5e25bafc76",
-  "cluster_size": 8,
-  "cluster_sources": 8,
+  "cluster_size": 9,
+  "cluster_sources": 9,
   "score_v2": 3
  },
  {
@@ -82230,8 +83846,8 @@
   "orgs": [],
   "score_v2": 3,
   "cluster_id": "d874e33a6c624acc",
-  "cluster_size": 4,
-  "cluster_sources": 4
+  "cluster_size": 5,
+  "cluster_sources": 5
  },
  {
   "id": "dd3286c100fc4e8f",
@@ -82610,8 +84226,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -82788,7 +84404,7 @@
   "orgs": [],
   "score_v2": 1,
   "cluster_id": "85d8b9f92de0fe48",
-  "cluster_size": 4,
+  "cluster_size": 5,
   "cluster_sources": 4
  },
  {
@@ -85625,8 +87241,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -85722,7 +87338,7 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "d7a74e39b984a604",
-  "cluster_size": 6,
+  "cluster_size": 7,
   "cluster_sources": 5,
   "score_v2": 2
  },
@@ -85743,7 +87359,7 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "d7a74e39b984a604",
-  "cluster_size": 6,
+  "cluster_size": 7,
   "cluster_sources": 5,
   "score_v2": 2
  },
@@ -86183,7 +87799,7 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "d7a74e39b984a604",
-  "cluster_size": 6,
+  "cluster_size": 7,
   "cluster_sources": 5,
   "score_v2": 2,
   "cluster_lead": true
@@ -87424,8 +89040,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -88046,8 +89662,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -88092,8 +89708,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -90884,8 +92500,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -91080,8 +92696,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -91504,8 +93120,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -91763,8 +93379,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -91950,8 +93566,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -91977,8 +93593,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -92000,8 +93616,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -92436,8 +94052,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -93290,8 +94906,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -93336,8 +94952,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -93359,8 +94975,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -93452,8 +95068,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -94923,8 +96539,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -96060,8 +97676,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -96107,8 +97723,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -96222,8 +97838,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -96263,8 +97879,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -96306,8 +97922,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -96379,8 +97995,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -96402,8 +98018,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -96425,8 +98041,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -96518,8 +98134,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -96579,8 +98195,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -96602,8 +98218,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -96625,8 +98241,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -96648,8 +98264,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -96671,8 +98287,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -96694,8 +98310,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -96717,8 +98333,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -96810,8 +98426,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4,
   "cluster_lead": true
  },
@@ -96834,8 +98450,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -96917,8 +98533,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -96993,8 +98609,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -97093,8 +98709,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -97181,8 +98797,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -97231,8 +98847,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -97348,8 +98964,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -97463,8 +99079,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -97486,8 +99102,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -97509,8 +99125,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -97532,8 +99148,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -97688,8 +99304,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -97779,8 +99395,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -97822,8 +99438,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -97845,8 +99461,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -97895,8 +99511,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -97938,8 +99554,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -98057,8 +99673,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -98139,8 +99755,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -98162,8 +99778,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -98185,8 +99801,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -98208,8 +99824,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -98344,8 +99960,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -98367,8 +99983,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -98673,8 +100289,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -98817,8 +100433,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -98865,8 +100481,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -98911,8 +100527,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -98934,8 +100550,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -98979,8 +100595,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -99116,8 +100732,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -99139,8 +100755,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
@@ -99162,8 +100778,8 @@
   ],
   "orgs": [],
   "cluster_id": "baeb3293652fd3f4",
-  "cluster_size": 70,
-  "cluster_sources": 66,
+  "cluster_size": 72,
+  "cluster_sources": 68,
   "score_v2": 4
  },
  {
