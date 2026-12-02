@@ -1,9 +1,9 @@
 {
  "last_run": {
-  "started_at": "2026-12-01T19:57:32.813857+00:00",
-  "finished_at": "2026-12-01T19:57:35.154575+00:00",
-  "candidates": 302,
-  "added": 29,
+  "started_at": "2026-12-02T08:16:52.892876+00:00",
+  "finished_at": "2026-12-02T08:16:55.305415+00:00",
+  "candidates": 301,
+  "added": 55,
   "failed": [],
   "noted": [],
   "blocked": {}
@@ -11,17 +11,17 @@
  "sources": {
   "OpenAI News": {
    "ok": true,
-   "last_run_at": "2026-12-01T19:57:32.813857+00:00",
-   "last_success_at": "2026-12-01T19:57:32.813857+00:00",
+   "last_run_at": "2026-12-02T08:16:52.892876+00:00",
+   "last_success_at": "2026-12-02T08:16:52.892876+00:00",
    "consecutive_failures": 0,
    "entries": 1434,
-   "kept": 90,
+   "kept": 88,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
     "junk_title": 1,
-    "too_old": 9
+    "too_old": 11
    },
    "filtered": [
     "[노이즈 제목] LifeVal"
@@ -36,8 +36,8 @@
   },
   "Google DeepMind": {
    "ok": true,
-   "last_run_at": "2026-12-01T19:57:32.813857+00:00",
-   "last_success_at": "2026-12-01T19:57:32.813857+00:00",
+   "last_run_at": "2026-12-02T08:16:52.892876+00:00",
+   "last_success_at": "2026-12-02T08:16:52.892876+00:00",
    "consecutive_failures": 0,
    "entries": 100,
    "kept": 14,
@@ -58,8 +58,8 @@
   },
   "Hugging Face Blog": {
    "ok": true,
-   "last_run_at": "2026-12-01T19:57:32.813857+00:00",
-   "last_success_at": "2026-12-01T19:57:32.813857+00:00",
+   "last_run_at": "2026-12-02T08:16:52.892876+00:00",
+   "last_success_at": "2026-12-02T08:16:52.892876+00:00",
    "consecutive_failures": 0,
    "entries": 922,
    "kept": 31,
@@ -80,17 +80,19 @@
   },
   "NVIDIA Blog": {
    "ok": true,
-   "last_run_at": "2026-12-01T19:57:32.813857+00:00",
-   "last_success_at": "2026-12-01T19:57:32.813857+00:00",
+   "last_run_at": "2026-12-02T08:16:52.892876+00:00",
+   "last_success_at": "2026-12-02T08:16:52.892876+00:00",
    "consecutive_failures": 0,
    "entries": 18,
    "kept": 18,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 11
+    "low_relevance": 10
    },
    "filtered": [
+    "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+    "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
     "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
     "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
     "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
@@ -98,12 +100,10 @@
     "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
     "Come for the Games, Stay for the Community With GeForce NOW",
     "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
-    "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
-    "Season’s Streamings and Savings: Black Friday Deals Come to GeForce NOW",
-    "NVIDIA RTX Spark Compact Desktops Out Now"
+    "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs"
    ],
-   "oldest": "2026-11-16T23:00:05+00:00",
-   "newest": "2026-12-01T18:00:22+00:00",
+   "oldest": "2026-11-19T17:00:35+00:00",
+   "newest": "2026-12-02T01:19:00+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -112,27 +112,28 @@
   },
   "TechCrunch AI": {
    "ok": true,
-   "last_run_at": "2026-12-01T19:57:32.813857+00:00",
-   "last_success_at": "2026-12-01T19:57:32.813857+00:00",
+   "last_run_at": "2026-12-02T08:16:52.892876+00:00",
+   "last_success_at": "2026-12-02T08:16:52.892876+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 7
+    "low_relevance": 8
    },
    "filtered": [
+    "The unfolding Jensen Huang scandal: a timeline",
+    "SpaceX is planning to launch $19 billion of chips into space every year",
+    "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+    "Meta’s Muse Charm is officially on sale",
     "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
     "Google expands its tools for publishers as search traffic dries up",
     "Huang defends China chip strategy, denies national security violations",
-    "Nvidia tightens chip controls with new hires and tracking requirements",
-    "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-    "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-    "From smart contact lenses to smart bandages, tech is getting closer to the human body"
+    "Nvidia tightens chip controls with new hires and tracking requirements"
    ],
-   "oldest": "2026-11-29T21:54:57+00:00",
-   "newest": "2026-12-01T18:59:25+00:00",
+   "oldest": "2026-11-30T16:15:45+00:00",
+   "newest": "2026-12-01T23:45:58+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -141,8 +142,8 @@
   },
   "Ars Technica AI": {
    "ok": true,
-   "last_run_at": "2026-12-01T19:57:32.813857+00:00",
-   "last_success_at": "2026-12-01T19:57:32.813857+00:00",
+   "last_run_at": "2026-12-02T08:16:52.892876+00:00",
+   "last_success_at": "2026-12-02T08:16:52.892876+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
@@ -168,30 +169,30 @@
   },
   "AI타임스": {
    "ok": true,
-   "last_run_at": "2026-12-01T19:57:32.813857+00:00",
-   "last_success_at": "2026-12-01T19:57:32.813857+00:00",
+   "last_run_at": "2026-12-02T08:16:52.892876+00:00",
+   "last_success_at": "2026-12-02T08:16:52.892876+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 10
+    "low_relevance": 15
    },
    "filtered": [
-    "샤오미, 픽셀 단위 공간 인식하는 4B 모델 '렌즈 제로' 공개",
-    "EU, 아마존·MS 클라우드에 빅테크 규제 적용 추진",
-    "엔비디아, 황 CEO 복귀 후폭풍...이사진 교체·증원 검토",
-    "엔비디아 GPU 공급 과잉 조짐...서버 재고 늘고 임대료 최대 40% 하락",
-    "“마을의 역사와 자연을 한눈에”… 보성군 기남마을, 석재 안내판 조성",
-    "스페이스X, '커서' 브랜드 폐기...코딩 서비스 '그록 빌드'로 통합",
-    "가온전선 미국 생산법인, 530억 규모 AIDC 배전케이블 계약 수주",
-    "삼성중공업, 세계 첫 대형 부유식 데이터센터 수주 가시권",
-    "중국산 태양광 의존 낮추려는 EU…모듈 조달비용 최대 77% 늘 수도",
-    "수력발전 의존도 90% 키르기스스탄…저수지에 15MW 수상태양광 건설 추진"
+    "QAI, 한국생명공학연구원과 첨단바이오 양자 알고리즘 실증 착수",
+    "K-전력기기, 미국 데이터센터 수주 랠리…케이블·부품까지 확대",
+    "트위그팜, K-콘텐츠 전용 지식 그래프 서비스 '케이 아틀라스' 출시",
+    "메가스피드 내부 문건서 엔비디아칩 18조원 계약 확인…알리바바도 포함",
+    "AMD, 웨이모와 다년간 반도체 협력 계약…자율주행 사업 확대",
+    "엔비디아, 차세대 오픈 모델 '네모트론 4' 발표...내년 초 출시",
+    "엔비디아, 스페이스X와 우주 데이터센터용 슈퍼컴퓨터 공개",
+    "아마존, 1.1조 매개변수 '에르고' 공개...\"오픈모델 코딩 1~2위\"",
+    "트럼프, 인텔 이어 엔비디아 지분도 인수 검토",
+    "젠슨 황, 미 의회서 기밀 유출 의혹 부인...트럼프도 옹호"
    ],
-   "oldest": "2026-11-30T08:10:00+00:00",
-   "newest": "2026-12-01T09:06:27+00:00",
+   "oldest": "2026-12-01T04:43:54+00:00",
+   "newest": "2026-12-02T08:13:38+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -200,25 +201,26 @@
   },
   "인공지능신문": {
    "ok": true,
-   "last_run_at": "2026-12-01T19:57:32.813857+00:00",
-   "last_success_at": "2026-12-01T19:57:32.813857+00:00",
+   "last_run_at": "2026-12-02T08:16:52.892876+00:00",
+   "last_success_at": "2026-12-02T08:16:52.892876+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 5
+    "low_relevance": 6
    },
    "filtered": [
+    "웨이모, AMD와 손잡고 완전 자율주행 확산 가속…차량 내 실시간 컴퓨팅 역량 강화",
+    "농진청, 농산물소득조사 50년…데이터 기반 농업경영 혁신 추진",
+    "엔비디아·스페이스X, 우주 데이터센터 시대 연다…베라 루빈 기반 ‘스페이스 컴퓨팅 플랫폼’ 공개",
     "대한민국 벤처기업 4만2000개 시대…매출 1000억원 이상 벤처 1031개사, 총매출 280조원",
     "KT, AX 기반 디지털 통신 브랜드 ‘냅냅’ 출범…5G 무제한에 데이터 적게 쓰면 혜택 더 준다",
-    "이미타사이언스, 인체 장기 간 상호작용 재현하는 다중장기칩 개발…신약 효능·독성 평가 활용",
-    "트럼프, 초지능으로 美 국가 핵심 인프라 지킨다…범정부 사이버보안 역량 총동원",
-    "연합 디지털 트윈 프레임워크 ‘페딧’ 오픈소스 공개…ETRI, 개별 디지털 트윈 연결해 통합 분석·예측"
+    "이미타사이언스, 인체 장기 간 상호작용 재현하는 다중장기칩 개발…신약 효능·독성 평가 활용"
    ],
-   "oldest": "2026-11-27T09:10:33+00:00",
-   "newest": "2026-12-01T11:09:02+00:00",
+   "oldest": "2026-11-30T00:33:38+00:00",
+   "newest": "2026-12-02T07:57:26+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -227,8 +229,8 @@
   },
   "Anthropic 공식(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-01T19:57:32.813857+00:00",
-   "last_success_at": "2026-12-01T19:57:32.813857+00:00",
+   "last_run_at": "2026-12-02T08:16:52.892876+00:00",
+   "last_success_at": "2026-12-02T08:16:52.892876+00:00",
    "consecutive_failures": 0,
    "entries": 9,
    "kept": 4,
@@ -245,8 +247,8 @@
     "[노이즈 제목] - Anthropic",
     "[노이즈 제목] - Anthropic"
    ],
-   "oldest": "2026-11-25T17:15:45+00:00",
-   "newest": "2026-12-01T19:31:19+00:00",
+   "oldest": "2026-11-25T16:25:47+00:00",
+   "newest": "2026-12-02T07:06:30+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -255,19 +257,19 @@
   },
   "Meta AI(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-01T19:57:32.813857+00:00",
-   "last_success_at": "2026-12-01T19:57:32.813857+00:00",
+   "last_run_at": "2026-12-02T08:16:52.892876+00:00",
+   "last_success_at": "2026-12-02T08:16:52.892876+00:00",
    "consecutive_failures": 0,
-   "entries": 5,
-   "kept": 5,
+   "entries": 6,
+   "kept": 6,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0
    },
    "filtered": [],
-   "oldest": "2026-11-29T05:30:00+00:00",
-   "newest": "2026-12-01T06:36:00+00:00",
+   "oldest": "2026-11-30T03:42:04+00:00",
+   "newest": "2026-12-02T04:27:32+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
