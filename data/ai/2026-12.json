@@ -1,5 +1,461 @@
 [
  {
+  "id": "190eee10f77e801c",
+  "title": "엔비디아, AI 모델 위험 식별부터 사후 학습·안전성 검증까지…‘모델 리스크 벤치’ 공개",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43008",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-03T00:59:23+00:00",
+  "collected_at": "2026-12-03T01:07:17.295691+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "정책·규제·안전"
+  ],
+  "tags": [
+   "공개",
+   "안전",
+   "모델",
+   "위험"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
+  "id": "d8e6ea2e7e99313d",
+  "title": "엔비디아 브리스키 부사장, “오픈 모델이 소프트웨어 개발 방식 근본적으로 바꾼다”…맞춤형 슈퍼 에이전트 시대",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43007",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-03T00:30:20+00:00",
+  "collected_at": "2026-12-03T01:07:17.295691+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "모델"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "3878b1575bdc4063",
+  "title": "엔비디아 이안 벅 부사장, “미국 초지능 인프라, 자국 내 구축 넘어 우주로 확장”",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43006",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-03T00:17:31+00:00",
+  "collected_at": "2026-12-03T01:07:17.295691+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": false,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "1e2b0352e8d22eab",
+  "title": "KT, 글로벌 AI 토큰 시장 진출 한 달 만에 5000억 토큰 처리…국내 소버린 AI 해외 공급 확대",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43005",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-03T00:11:54+00:00",
+  "collected_at": "2026-12-03T01:07:17.295691+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "시장"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "f951f9b62dc3660c",
+  "title": "[AI리더의 서가] 무엇이 AX 성과를 만드는가",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=217879",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-03T00:00:00+00:00",
+  "collected_at": "2026-12-03T01:07:17.295691+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "AX"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "89168f62f5a656ad",
+  "title": "벡터, 마이크로컨트롤러부터 클라우드까지 하나로…AI 퍼스트 소프트웨어 플랫폼 ‘AXUMO’ 공개",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43004",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-02T23:44:18+00:00",
+  "collected_at": "2026-12-03T01:07:17.295691+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "공개"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "600ce3aa7e2825ce",
+  "title": "전문의도 어려운 희귀 종양, AI로 진단 격차 줄인다…분당서울대병원, 바터팽대부 판독 정확도 향상 입증",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43003",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-02T23:31:56+00:00",
+  "collected_at": "2026-12-03T01:07:17.295691+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "f4f6034e351f4435",
+  "title": "[12월2일] 앤트로픽의 속도 조절, 구글에 추격할 시간 벌어줄까",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218012",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-02T22:00:00+00:00",
+  "collected_at": "2026-12-03T01:07:17.295691+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Anthropic",
+   "Google·DeepMind"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "ccff98609472e203",
+  "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+  "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+  "source": "NVIDIA",
+  "source_type": "press",
+  "published_at": "2026-12-02T21:58:18+00:00",
+  "collected_at": "2026-12-03T01:07:17.295691+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "NVIDIA Blog",
+  "relevant": false,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "52877ecd7ef80899",
+  "title": "젠슨 황, GTC 깜짝 등장에 관객 환호...\"2주간 엔비디아가 그리웠다\"",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218044",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-02T21:31:43+00:00",
+  "collected_at": "2026-12-03T01:07:17.295691+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "d3634d2eff1b45ef",
+  "title": "Finding logic bugs without general-purpose bug oracles",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aVWFYbVJrZ3FjcUFkNUNLR2p5aFB1S01TS0NKN1BmN3hJa2NvaDM1WlVWbTg2S0pBVUd1cmw0MUxsQ2tBTUswaWdsZElMU29zN3AxbUVLT1NEWDNNTGgyTlA1OA?oc=5",
+  "source": "Anthropic",
+  "source_type": "press",
+  "published_at": "2026-12-02T20:52:56+00:00",
+  "collected_at": "2026-12-03T01:07:17.295691+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "3e05ecc0d00a6691",
+  "title": "'투자의 전설' 워렌 버핏 별세...AI 잠재력·위험 경고 재조명",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218043",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-02T20:50:41+00:00",
+  "collected_at": "2026-12-03T01:07:17.295691+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [
+   "정책·규제·안전"
+  ],
+  "tags": [
+   "투자",
+   "위험"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "200523ad9b3342c1",
+  "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+  "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-02T20:46:53+00:00",
+  "collected_at": "2026-12-03T01:07:17.295691+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "congress"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "b29cd02dde08de01",
+  "title": "The demand for frontier intelligence",
+  "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-02T20:00:00+00:00",
+  "collected_at": "2026-12-03T01:07:17.295691+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "cb268dfcb2ffdabc",
+  "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+  "url": "https://openai.com/business/customer-stories/leave-a-nest",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-02T20:00:00+00:00",
+  "collected_at": "2026-12-03T01:07:17.295691+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "d93486b9c6974125",
+  "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+  "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-02T19:29:16+00:00",
+  "collected_at": "2026-12-03T01:07:17.295691+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "66a06c37ae9835a3",
+  "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+  "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-12-02T19:21:36+00:00",
+  "collected_at": "2026-12-03T01:07:17.295691+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Ars Technica AI",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "f9051f0b96546cb4",
+  "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yaUwyYmFabEtVLUNMMlhMYTZYbU9tZmI2M0hsWVBaNzdvdnZyektfcl9kUTNldUNxNlFMRzJqNWdmZkNYemNVQm84cUhZNnhidjFMNTN4b0VmcFRQejRjSQ?oc=5",
+  "source": "Anthropic",
+  "source_type": "press",
+  "published_at": "2026-12-02T18:09:54+00:00",
+  "collected_at": "2026-12-03T01:07:17.295691+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "fe060be6bd696d06",
+  "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+  "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-02T17:02:00+00:00",
+  "collected_at": "2026-12-03T01:07:17.295691+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "ceo"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "53967b6ffc13e489",
+  "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+  "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-02T16:55:23+00:00",
+  "collected_at": "2026-12-03T01:07:17.295691+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "ceo"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "2a708e0db308f5be",
+  "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+  "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-02T16:00:00+00:00",
+  "collected_at": "2026-12-03T01:07:17.295691+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "b63be8ae138dbd99",
+  "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+  "url": "https://huggingface.co/blog/allenai/molmoweb2",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-02T15:59:23+00:00",
+  "collected_at": "2026-12-03T01:07:17.295691+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "introducing",
+   "agent"
+  ],
+  "score": 4,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "통계·ML·시계열"
+  ],
+  "score_v2": 4
+ },
+ {
   "id": "8d911eb36001a8ea",
   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
@@ -1178,6 +1634,32 @@
   "score_v2": 2
  },
  {
+  "id": "1e64b36b869d8d72",
+  "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+  "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-02T01:05:00+00:00",
+  "collected_at": "2026-12-03T01:07:17.295691+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "업계·투자 동향"
+  ],
+  "tags": [
+   "partnership"
+  ],
+  "score": 3,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
   "id": "5f73f576fa543927",
   "title": "AWS, 1조1000억 매개변수 오픈 AI 모델 ‘에르고’ 공개…제프 베이조스도 직접 소개",
   "url": "https://www.aitimes.kr/news/articleView.html?idxno=42988",
@@ -1273,6 +1755,28 @@
   "cluster_sources": 2,
   "score_v2": 3,
   "cluster_lead": true
+ },
+ {
+  "id": "8fe571ad384ef01f",
+  "title": "Voice Code Bench joins the Open ASR Leaderboard",
+  "url": "https://huggingface.co/blog/voice-code-bench",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-02T00:00:00+00:00",
+  "collected_at": "2026-12-03T01:07:17.295691+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "code"
+  ],
+  "score": 3,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "음성·오디오"
+  ],
+  "score_v2": 3
  },
  {
   "id": "0ca7459b6eeb5ca9",
