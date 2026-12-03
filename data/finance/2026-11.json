@@ -6357,6 +6357,26 @@
   "orgs": []
  },
  {
+  "id": "ea14645dde5ff134",
+  "title": "토스뱅크, 3분기 순익 403억·1.7%↓…누적은 '역대 최대'",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNTGtNSVdyenZkZmFhcThRYTljMHBmNFNhRGhwSlNhLWFET0dVWlh5MjJiTW1KQ3BhZUx1ODNsTVVjOVZORmREQnBEbjQ2SmoyZ3RLb3hLcW9kQ3V6d1VxNGJ3OWdzdVgwd0oybEtPbW8?oc=5",
+  "source": "연합인포맥스",
+  "source_type": "media",
+  "published_at": "2026-11-30T02:04:01+00:00",
+  "collected_at": "2026-12-03T20:00:44.765191+00:00",
+  "category": "핀테크·디지털금융",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "핀테크 기업",
+  "relevant": true,
+  "companies": [
+   "토스뱅크",
+   "비바리퍼블리카(토스)"
+  ],
+  "orgs": []
+ },
+ {
   "id": "22c973cf7870dc2e",
   "title": "장종환 농협캐피탈 대표, 포트폴리오 다각화·이미지 제고…농협중앙회 입김·2년 관행 변수 [농협금융 자회사 인사]",
   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LMEN5dXZFSFVxeGdxYTdJS2dGNm9Md2pLUW94TmY3LU91ZkdlbmJWazdWNE44Rl9LUm00ajA5OC1nb096TzdpZ054ellsaHU1VjBvYVZtQUwzUXRLQWoxbDZSZlpKV2tfelZVZndWVC1OUFRRSzJzQU1jSXc?oc=5",
@@ -8734,6 +8754,29 @@
   ],
   "tags": [
    "기준금리",
+   "금리인상",
+   "대출",
+   "규제"
+  ],
+  "score": 5,
+  "feed_name": "가계부채·대출규제",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "f6695a633e58fbcc",
+  "title": "부동산·대출 규제에 금리 인상까지… '매물 3분의 1토막' 경기도 전세난 커지나",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KTkpuUDQ5ZVd6N2drVVdnUWFNZTZUWUVwOTdXOFZTalpXTlA1WTNPSk5SYlBVMnphOGRITzZfdGJmb0xUb25zRzdKbk1TeTk5LVVGclByVGJYQkhIM3hQWEh2TzI1OG0xTmwzT1NPNA?oc=5",
+  "source": "중부일보",
+  "source_type": "media",
+  "published_at": "2026-11-29T09:29:00+00:00",
+  "collected_at": "2026-12-03T20:00:44.765191+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [
+   "금융정책·감독"
+  ],
+  "tags": [
    "금리인상",
    "대출",
    "규제"
