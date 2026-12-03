@@ -1,5 +1,336 @@
 [
  {
+  "id": "954a5cab6888cd47",
+  "title": "The most important indicator in AI hasn’t turned red yet",
+  "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-03T19:59:55+00:00",
+  "collected_at": "2026-12-03T20:00:49.256303+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "29eed7593d93fa84",
+  "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+  "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-03T19:52:11+00:00",
+  "collected_at": "2026-12-03T20:00:49.256303+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "ceo",
+   "chip"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "47925761b744bb10",
+  "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+  "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-12-03T18:39:06+00:00",
+  "collected_at": "2026-12-03T20:00:49.256303+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "data center"
+  ],
+  "score": 2,
+  "feed_name": "Ars Technica AI",
+  "relevant": false,
+  "companies": [
+   "Microsoft"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "16452e534a99b4b6",
+  "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+  "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+  "source": "NVIDIA",
+  "source_type": "press",
+  "published_at": "2026-12-03T17:43:50+00:00",
+  "collected_at": "2026-12-03T20:00:49.256303+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "NVIDIA Blog",
+  "relevant": false,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "991d19fe20c17a43",
+  "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+  "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-03T17:36:34+00:00",
+  "collected_at": "2026-12-03T20:00:49.256303+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "47c21b4c33ee9ca7",
+  "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+  "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-03T16:40:08+00:00",
+  "collected_at": "2026-12-03T20:00:49.256303+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "c16eeda0ca66cec8",
+  "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+  "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-03T16:27:49+00:00",
+  "collected_at": "2026-12-03T20:00:49.256303+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "valuation",
+   "startup"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "61f416511bc1cede",
+  "title": "Containing AI agents with honeytokens",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LMGRTd0hTMFhiVGZ6bXZQaV9qdlhwTTF6WnNZbndLRWlpY3VZMkZ5MGVNM0JnbDBhVlFkZU1hUDZUZmJYRmNWemtiS0JldnFuWWhaM0E0U0NfQQ?oc=5",
+  "source": "Anthropic",
+  "source_type": "press",
+  "published_at": "2026-12-03T16:09:11+00:00",
+  "collected_at": "2026-12-03T20:00:49.256303+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "agent"
+  ],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "cf1eed00b1ee7b21",
+  "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+  "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+  "source": "NVIDIA",
+  "source_type": "press",
+  "published_at": "2026-12-03T16:00:33+00:00",
+  "collected_at": "2026-12-03T20:00:49.256303+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "agent"
+  ],
+  "score": 3,
+  "feed_name": "NVIDIA Blog",
+  "relevant": true,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "c86dc9c84cf7f490",
+  "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+  "url": "https://huggingface.co/blog/allenai/molmo3",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-03T15:55:32+00:00",
+  "collected_at": "2026-12-03T20:00:49.256303+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "model"
+  ],
+  "score": 3,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "비전·멀티모달",
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "b40d859905b8dd26",
+  "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+  "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-03T15:48:02+00:00",
+  "collected_at": "2026-12-03T20:00:49.256303+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "chip"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "27c75adeb8cb3002",
+  "title": "Dew’s new web browser is an Arc alternative with AI agents",
+  "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-03T15:17:42+00:00",
+  "collected_at": "2026-12-03T20:00:49.256303+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "agent"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "368912ce04ef6d83",
+  "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+  "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-03T14:20:33+00:00",
+  "collected_at": "2026-12-03T20:00:49.256303+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "tool"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "f82bb4749d28b5ea",
+  "title": "\"대출 거절 이유부터 신용 개선 방법까지\"…어니스트AI, 금융 특화 ‘설명 가능한 AI’ 기술 확보",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43034",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-03T14:09:21+00:00",
+  "collected_at": "2026-12-03T20:00:49.256303+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "4cb875fa8c036c79",
+  "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+  "url": "https://openai.com/business/customer-stories/intuit",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-03T14:00:00+00:00",
+  "collected_at": "2026-12-03T20:00:49.256303+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "4a3e840857dbf54a",
+  "title": "AI, 일자리 창출과 소멸의 최대 변수로...세계경제포럼, 2032년까지 전 세계 일자리 8900만개 늘어날 전망",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43033",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-03T13:26:05+00:00",
+  "collected_at": "2026-12-03T20:00:49.256303+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
   "id": "b8973aaedc4f38bd",
   "title": "영국·인도, 에이전틱 AI 산업 현장 실증 본격화…AI 안전성 검증부터 기업용 ‘AI 두뇌’ 구축까지",
   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43032",
@@ -39,6 +370,26 @@
   "companies": [],
   "orgs": [],
   "score_v2": 2
+ },
+ {
+  "id": "945434b71ed25cba",
+  "title": "How we measure alignment",
+  "url": "https://openai.com/index/how-we-measure-alignment",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-03T12:00:00+00:00",
+  "collected_at": "2026-12-03T20:00:49.256303+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "alignment"
+  ],
+  "score": 3,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
  },
  {
   "id": "53205a357ed6797b",
@@ -340,6 +691,24 @@
   "companies": [
    "Google·DeepMind"
   ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "3e66faa090f5761e",
+  "title": "Pillsbury is rethinking access to its collective legal knowledge",
+  "url": "https://openai.com/business/customer-stories/pillsbury",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-03T08:00:00+00:00",
+  "collected_at": "2026-12-03T20:00:49.256303+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [],
   "orgs": [],
   "score_v2": 2
  },
