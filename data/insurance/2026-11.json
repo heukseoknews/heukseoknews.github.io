@@ -87,8 +87,8 @@
   ],
   "orgs": [],
   "cluster_id": "3d2fbf853022e008",
-  "cluster_size": 38,
-  "cluster_sources": 37,
+  "cluster_size": 39,
+  "cluster_sources": 38,
   "score_v2": 3
  },
  {
@@ -113,8 +113,8 @@
   ],
   "orgs": [],
   "cluster_id": "b9360623c0f74c86",
-  "cluster_size": 22,
-  "cluster_sources": 22,
+  "cluster_size": 23,
+  "cluster_sources": 23,
   "score_v2": 4,
   "cluster_lead": true
  },
@@ -137,8 +137,8 @@
   ],
   "orgs": [],
   "cluster_id": "3d2fbf853022e008",
-  "cluster_size": 38,
-  "cluster_sources": 37,
+  "cluster_size": 39,
+  "cluster_sources": 38,
   "score_v2": 3,
   "cluster_lead": true
  },
@@ -185,8 +185,8 @@
   ],
   "orgs": [],
   "cluster_id": "3d2fbf853022e008",
-  "cluster_size": 38,
-  "cluster_sources": 37,
+  "cluster_size": 39,
+  "cluster_sources": 38,
   "score_v2": 3
  },
  {
@@ -228,8 +228,8 @@
   ],
   "orgs": [],
   "cluster_id": "3d2fbf853022e008",
-  "cluster_size": 38,
-  "cluster_sources": 37,
+  "cluster_size": 39,
+  "cluster_sources": 38,
   "score_v2": 3
  },
  {
@@ -254,8 +254,8 @@
   ],
   "orgs": [],
   "cluster_id": "b9360623c0f74c86",
-  "cluster_size": 22,
-  "cluster_sources": 22,
+  "cluster_size": 23,
+  "cluster_sources": 23,
   "score_v2": 4
  },
  {
@@ -307,6 +307,26 @@
   "score_v2": 2
  },
  {
+  "id": "720fdbedf3bbb5d9",
+  "title": "생보사 기본자본비율 22곳 중 20곳 하락…대형사도 기준선 미달",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14aGJ2SVdjeGt1THdwWklQeE9tRTRwYlJyMm1tb0VGRWhzZlhnSF9WeDZCeDEwTlljOE9tOGcyM3FpRFJLLWlPOTFMTk1XRG5ZNlRhS0IxY1lwNFRKMTdaeA?oc=5",
+  "source": "라온신문",
+  "source_type": "media",
+  "published_at": "2026-11-30T23:23:28+00:00",
+  "collected_at": "2026-12-03T20:00:46.987997+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [
+   "생보사"
+  ],
+  "score": 3,
+  "feed_name": "생보업권·외국계",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
   "id": "b9360623c0f74c86",
   "title": "iM라이프, 한수현 GA영업총괄이사 위촉…현장 중심 영업 강화",
   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSDVyNU1UM1RHSWhyVE1kUU9OOFp5OWVxOHJYNmx1Vjg2REZkMDZJWUROMjVtNHdxb2otX3hvVlM1SWdKWkQ3SFNzMy1weTV6U2JCZVV1cVJYR1hKcFlCb3hVYXNCNkRrZDQ0azI1OUMwSFdMUUNWTlFVMFFCTmNpbHZR?oc=5",
@@ -328,9 +348,30 @@
   ],
   "orgs": [],
   "cluster_id": "b9360623c0f74c86",
-  "cluster_size": 22,
-  "cluster_sources": 22,
+  "cluster_size": 23,
+  "cluster_sources": 23,
   "score_v2": 4
+ },
+ {
+  "id": "19547f3c571b1404",
+  "title": "보험 유튜브 상담 전화도 광고…심의필·판매자 정보 확인해야",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16d1ZrR2xTNzN5VzZBNEp5ZC15aU5fbW9oSWJlSmR1bFVoaHp3TDBUSlZ6bnN0TXBuVEt3OTRVSlJwaHhJTU90THRwMUpTVFlhbnZrQ1hLVG1VWnJIQjkzMWVrTXdaUHQxSnVZ?oc=5",
+  "source": "https://www.diarypoint.com/",
+  "source_type": "media",
+  "published_at": "2026-11-30T23:10:00+00:00",
+  "collected_at": "2026-12-03T20:00:46.987997+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "기관·금융위원회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "f0cec635e9edeac1",
+  "cluster_size": 46,
+  "cluster_sources": 46,
+  "score_v2": 5
  },
  {
   "id": "386d0a343d91e51a",
@@ -502,8 +543,8 @@
   ],
   "orgs": [],
   "cluster_id": "3d2fbf853022e008",
-  "cluster_size": 38,
-  "cluster_sources": 37,
+  "cluster_size": 39,
+  "cluster_sources": 38,
   "score_v2": 3
  },
  {
@@ -635,7 +676,11 @@
    "롯데손해보험"
   ],
   "orgs": [],
-  "score_v2": 3
+  "score_v2": 3,
+  "cluster_id": "3f1690205b2bbb81",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "cluster_lead": true
  },
  {
   "id": "05ae53e8775a9e8b",
@@ -704,6 +749,30 @@
   "score_v2": 3
  },
  {
+  "id": "af11b24cae069137",
+  "title": "5세대가 끝이 아니다…'건보 보완재'로 돌아가는 실손보험",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tTDM3aVFpU19jTTdBaks3aDNaQVNDVUVoY3FKcHRKV1VmclZ2bEhWREFudVFvWkJFWUJjOV9iOWZGcWZTeVdyemQ2YUJnemNmdzVqOW1NTndrdw?oc=5",
+  "source": "파이낸셜뉴스",
+  "source_type": "media",
+  "published_at": "2026-11-30T21:20:19+00:00",
+  "collected_at": "2026-12-03T20:00:46.987997+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [
+   "실손",
+   "손보"
+  ],
+  "score": 4,
+  "feed_name": "기관·손해보험협회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "0f570be4666f0cd0",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 3
+ },
+ {
   "id": "0f570be4666f0cd0",
   "title": "5세대가 끝이 아니다…'건보 보완재'로 돌아가는 실손보험",
   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16SDJJYm5oMW5hbkJuM2hFTjhFUk5QSUlIOU1mR0tjYVVpSmZHOGM4OXdPREhKQmdmLTVKTWgwMnJXMnZFa19WTVVSM3J4dTJqa2xSNko4blFBd0lOa01QbQ?oc=5",
@@ -722,7 +791,11 @@
   "relevant": true,
   "companies": [],
   "orgs": [],
-  "score_v2": 3
+  "score_v2": 3,
+  "cluster_id": "0f570be4666f0cd0",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "cluster_lead": true
  },
  {
   "id": "ea3f84129198b776",
@@ -1068,8 +1141,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -1138,8 +1211,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -1165,8 +1238,8 @@
    "금융감독원"
   ],
   "cluster_id": "744701db927edc26",
-  "cluster_size": 3,
-  "cluster_sources": 3,
+  "cluster_size": 5,
+  "cluster_sources": 4,
   "score_v2": 3
  },
  {
@@ -1254,8 +1327,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -1342,8 +1415,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 29,
-  "cluster_sources": 29,
+  "cluster_size": 31,
+  "cluster_sources": 31,
   "score_v2": 1
  },
  {
@@ -1428,8 +1501,8 @@
    "금융위원회"
   ],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -1517,8 +1590,8 @@
    "금융위원회"
   ],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 29,
-  "cluster_sources": 29,
+  "cluster_size": 31,
+  "cluster_sources": 31,
   "score_v2": 2
  },
  {
@@ -1677,8 +1750,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -1705,8 +1778,8 @@
    "금융위원회"
   ],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -1727,8 +1800,8 @@
   "orgs": [],
   "score_v2": 1,
   "cluster_id": "d8c83f4c2dbec6a9",
-  "cluster_size": 5,
-  "cluster_sources": 3,
+  "cluster_size": 6,
+  "cluster_sources": 4,
   "cluster_lead": true
  },
  {
@@ -1752,8 +1825,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -1816,8 +1889,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 29,
-  "cluster_sources": 29,
+  "cluster_size": 31,
+  "cluster_sources": 31,
   "score_v2": 1
  },
  {
@@ -2173,8 +2246,8 @@
   ],
   "orgs": [],
   "cluster_id": "e3b4f2f31dd5d3da",
-  "cluster_size": 9,
-  "cluster_sources": 9,
+  "cluster_size": 10,
+  "cluster_sources": 10,
   "score_v2": 2
  },
  {
@@ -2223,7 +2296,7 @@
   ],
   "orgs": [],
   "cluster_id": "9b6f5d044ec91f24",
-  "cluster_size": 3,
+  "cluster_size": 4,
   "cluster_sources": 3,
   "score_v2": 2,
   "cluster_lead": true
@@ -2323,8 +2396,8 @@
   ],
   "orgs": [],
   "cluster_id": "80dbe8807c0a94ac",
-  "cluster_size": 76,
-  "cluster_sources": 76,
+  "cluster_size": 85,
+  "cluster_sources": 83,
   "score_v2": 4
  },
  {
@@ -2364,8 +2437,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 29,
-  "cluster_sources": 29,
+  "cluster_size": 31,
+  "cluster_sources": 31,
   "score_v2": 1
  },
  {
@@ -2440,8 +2513,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 29,
-  "cluster_sources": 29,
+  "cluster_size": 31,
+  "cluster_sources": 31,
   "score_v2": 1
  },
  {
@@ -2464,8 +2537,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -2581,8 +2654,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -2675,8 +2748,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -2702,8 +2775,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -2723,8 +2796,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 29,
-  "cluster_sources": 29,
+  "cluster_size": 31,
+  "cluster_sources": 31,
   "score_v2": 1
  },
  {
@@ -2746,8 +2819,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -2796,8 +2869,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 2
  },
  {
@@ -2914,6 +2987,29 @@
   "score_v2": 4
  },
  {
+  "id": "6f02278456b0742b",
+  "title": "보험 유튜브 ‘상담 유도’도 광고… 업무광고 금소법 위반 첫 제재",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fZHdCdFExRXoxcmdNbW9aNm42VEtJUFRwUHdONnJxNlViMEZKT0lQOWVJb1prTnBYSUNERHNoVXpJMVlqN2o5bm0tYU5ka3dMdVpHd0V1Nl81QmJlTF9acE9zM0hNb085VXlOQUpDcTEtMmPSAXdBVV95cUxNOVJKLVl4TW1RenhWeWc4UE5Cd2kta1M1QmJPcTRZQnBpV0VWMHVsTnNRczliRW5GN0Z0TnBFa2dMVzYzWnk0VmxTdTJObXZ6TTFNZTM1T29ERzFDd1J4clk1UjZobWxiNm9VYUl0SEdwTkdjVEFUdw?oc=5",
+  "source": "핀포인트뉴스",
+  "source_type": "media",
+  "published_at": "2026-11-30T07:07:25+00:00",
+  "collected_at": "2026-12-03T20:00:46.987997+00:00",
+  "category": "제도·회계·건전성",
+  "sub_categories": [],
+  "tags": [
+   "제재"
+  ],
+  "score": 2,
+  "feed_name": "기관·금융위원회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "f0cec635e9edeac1",
+  "cluster_size": 46,
+  "cluster_sources": 46,
+  "score_v2": 5
+ },
+ {
   "id": "9a823c28d279cf26",
   "title": "신한라이프생명보험, 상품설계·특약 변경…보험 AX표준 세워",
   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pZFJoaklOMUtoZlNhX0owSVBpYzFBYkhmcjJILUR6SmdKUVNZQ1p4blp2dkJOVmdyUmJaZHRVRG9iSFJ5ZUlaVTBYNDVyQQ?oc=5",
@@ -2957,8 +3053,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 29,
-  "cluster_sources": 29,
+  "cluster_size": 31,
+  "cluster_sources": 31,
   "score_v2": 2
  },
  {
@@ -3037,8 +3133,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 29,
-  "cluster_sources": 29,
+  "cluster_size": 31,
+  "cluster_sources": 31,
   "score_v2": 1
  },
  {
@@ -3062,8 +3158,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -3131,7 +3227,7 @@
   ],
   "orgs": [],
   "cluster_id": "9b6f5d044ec91f24",
-  "cluster_size": 3,
+  "cluster_size": 4,
   "cluster_sources": 3,
   "score_v2": 2
  },
@@ -3219,8 +3315,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -3273,9 +3369,27 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
+ },
+ {
+  "id": "0b12e507092d6681",
+  "title": "“6500원 아끼려다 도로 위 무법자로”···무보험 중고차의 민낯",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oTnBxa3kwM1J3UGdhRG1lT214UFBCbmhpMVVTNGY2NjVNd0pMUXdYUWozZC1zNGhhcTRkQnZ0M3VmbGhudHNRakNQSE92LU1uaTJOTU1IdFpldWZxYVFGay0wWlBwUGY3aFo0YWQ3dDkwcWtC0gF0QVVfeXFMTmhOcHFreTAzUndQZ2FEbWVPbXhQUEJuaGkxVVM0ZjY2NU13SkxRd1hRajNkLXM0aGFxNGRCdnQzdWZsaG50c1FqQ1BIT3YtTW5pMk5NTUh0WmV1ZnFhUUZrLTBaUHBQZjdoWjRhZDd0OTBxa0I?oc=5",
+  "source": "이뉴스투데이",
+  "source_type": "media",
+  "published_at": "2026-11-30T06:37:02+00:00",
+  "collected_at": "2026-12-03T20:00:46.987997+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "기관·보험개발원",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
  },
  {
   "id": "c02f8eaf97eddd27",
@@ -3411,8 +3525,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 29,
-  "cluster_sources": 29,
+  "cluster_size": 31,
+  "cluster_sources": 31,
   "score_v2": 1
  },
  {
@@ -3453,8 +3567,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -3549,8 +3663,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -3572,8 +3686,8 @@
   ],
   "orgs": [],
   "cluster_id": "e3b4f2f31dd5d3da",
-  "cluster_size": 9,
-  "cluster_sources": 9,
+  "cluster_size": 10,
+  "cluster_sources": 10,
   "score_v2": 2
  },
  {
@@ -3617,8 +3731,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -3785,8 +3899,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -3857,8 +3971,8 @@
    "금융위원회"
   ],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -3908,8 +4022,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -3995,8 +4109,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 29,
-  "cluster_sources": 29,
+  "cluster_size": 31,
+  "cluster_sources": 31,
   "score_v2": 2
  },
  {
@@ -4020,8 +4134,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -4100,8 +4214,8 @@
    "금융위원회"
   ],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -4123,8 +4237,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "744701db927edc26",
-  "cluster_size": 3,
-  "cluster_sources": 3,
+  "cluster_size": 5,
+  "cluster_sources": 4,
   "score_v2": 3
  },
  {
@@ -4168,8 +4282,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -4191,8 +4305,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -4214,8 +4328,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 29,
-  "cluster_sources": 29,
+  "cluster_size": 31,
+  "cluster_sources": 31,
   "score_v2": 2
  },
  {
@@ -4239,8 +4353,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -4288,8 +4402,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -4336,8 +4450,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 2
  },
  {
@@ -4419,8 +4533,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -4468,8 +4582,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 29,
-  "cluster_sources": 29,
+  "cluster_size": 31,
+  "cluster_sources": 31,
   "score_v2": 1
  },
  {
@@ -4601,8 +4715,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -4633,6 +4747,32 @@
   "cluster_size": 19,
   "cluster_sources": 19,
   "score_v2": 4
+ },
+ {
+  "id": "53e2b6cd1fb894f8",
+  "title": "유튜브 불법 보험광고 첫 제재…대리점·설계사·무등록 유튜버 과태료",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GMHhpaHYzYzZpSEZBQ1FZY2VHbG12TUx1UC1WYTZqOTVGTWF1NHlJVVFqc2t1SkZpZnh6RnNiUElFRVo3dzhsVzUxUW1ybTJzbE04NzlJdS1adC1zWUQ5Mllfd0R6OEJ6Q2twRmhqT0FXbGRCb2YwR2twdTQ?oc=5",
+  "source": "글로벌에픽",
+  "source_type": "media",
+  "published_at": "2026-11-30T04:52:31+00:00",
+  "collected_at": "2026-12-03T20:00:46.987997+00:00",
+  "category": "보험경영·판매",
+  "sub_categories": [
+   "제도·회계·건전성"
+  ],
+  "tags": [
+   "설계사",
+   "제재"
+  ],
+  "score": 3,
+  "feed_name": "기관·금융위원회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "f0cec635e9edeac1",
+  "cluster_size": 46,
+  "cluster_sources": 46,
+  "score_v2": 5
  },
  {
   "id": "6c259df30b16f32c",
@@ -4700,8 +4840,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -4741,7 +4881,7 @@
   ],
   "orgs": [],
   "cluster_id": "ee343522a2f3df0c",
-  "cluster_size": 30,
+  "cluster_size": 32,
   "cluster_sources": 23,
   "score_v2": 1
  },
@@ -4764,8 +4904,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 29,
-  "cluster_sources": 29,
+  "cluster_size": 31,
+  "cluster_sources": 31,
   "score_v2": 2
  },
  {
@@ -4903,8 +5043,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 2
  },
  {
@@ -4970,8 +5110,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5,
   "cluster_lead": true
  },
@@ -4997,8 +5137,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -5053,8 +5193,8 @@
    "금융위원회"
   ],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -5081,8 +5221,8 @@
    "금융위원회"
   ],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -5165,8 +5305,8 @@
    "금융위원회"
   ],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 29,
-  "cluster_sources": 29,
+  "cluster_size": 31,
+  "cluster_sources": 31,
   "score_v2": 2
  },
  {
@@ -5189,8 +5329,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 29,
-  "cluster_sources": 29,
+  "cluster_size": 31,
+  "cluster_sources": 31,
   "score_v2": 2
  },
  {
@@ -5210,8 +5350,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 29,
-  "cluster_sources": 29,
+  "cluster_size": 31,
+  "cluster_sources": 31,
   "score_v2": 1
  },
  {
@@ -5284,8 +5424,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -5309,8 +5449,8 @@
    "금융위원회"
   ],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -5362,8 +5502,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -5426,8 +5566,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 29,
-  "cluster_sources": 29,
+  "cluster_size": 31,
+  "cluster_sources": 31,
   "score_v2": 2
  },
  {
@@ -5452,8 +5592,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -5473,8 +5613,29 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 29,
-  "cluster_sources": 29,
+  "cluster_size": 31,
+  "cluster_sources": 31,
+  "score_v2": 1
+ },
+ {
+  "id": "d90ba5e9534ad4bb",
+  "title": "증안펀드 10.7조원 납입 즉각 개시…20조원+α로 몸집 키우나",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PUVpsY0pRX2JqODlVSE1EbHQ1bVQ2bXpCMWRLSldULXE4WTl3N2g0aDAtQUVXdzZQVm5BSHNPRklwZWpfc0xRTVRmTmUzakQxWng4ZFk2eG1Cci03UzF3QzVpUVNtU2VoWWpTSUtLalFJODBSOEE?oc=5",
+  "source": "인포스탁데일리",
+  "source_type": "media",
+  "published_at": "2026-11-30T03:18:00+00:00",
+  "collected_at": "2026-12-03T20:00:46.987997+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "기관·손해보험협회",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "b032de3bf2107118",
+  "cluster_size": 31,
+  "cluster_sources": 31,
   "score_v2": 1
  },
  {
@@ -5496,9 +5657,32 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 2
+ },
+ {
+  "id": "b89f6f8d8513b397",
+  "title": "유튜브 보험광고 첫 제재…'카톡 상담'도 사전심의 없으면 위법",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BZGNvcG1VejdDaWM1cUROQXl4b0FNUllSRVRJUDhyQm9HTEpvaEFmWkVnNzFhclZLczNZdURaTk1xa3pMcERxUi1CeEFZdlo1eVRCTkl4Q2R6amg4WWJ1aEFfQUZJQQ?oc=5",
+  "source": "데일리메이커",
+  "source_type": "media",
+  "published_at": "2026-11-30T03:14:46+00:00",
+  "collected_at": "2026-12-03T20:00:46.987997+00:00",
+  "category": "제도·회계·건전성",
+  "sub_categories": [],
+  "tags": [
+   "제재"
+  ],
+  "score": 2,
+  "feed_name": "기관·금융위원회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "f0cec635e9edeac1",
+  "cluster_size": 46,
+  "cluster_sources": 46,
+  "score_v2": 5
  },
  {
   "id": "a1b402d46a262be2",
@@ -5521,8 +5705,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -5545,8 +5729,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -5642,8 +5826,34 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
+  "score_v2": 5
+ },
+ {
+  "id": "451b9136d4bc94f6",
+  "title": "유튜브서 보험 상담 유도하면 '광고'…심의 안받은 대리점·설계사 첫 제재",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE41YW5sRk5JNHJuTmhGeWhWYTBtZVBteExVVVh3SHQ4eW1uR291Y0VUdi1YNC14b01zTkk1N3A2OXpwanJEbDByUTBXSHRCZw?oc=5",
+  "source": "전자신문",
+  "source_type": "media",
+  "published_at": "2026-11-30T03:01:00+00:00",
+  "collected_at": "2026-12-03T20:00:46.987997+00:00",
+  "category": "보험경영·판매",
+  "sub_categories": [
+   "제도·회계·건전성"
+  ],
+  "tags": [
+   "설계사",
+   "제재"
+  ],
+  "score": 3,
+  "feed_name": "기관·금융위원회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "f0cec635e9edeac1",
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -5729,8 +5939,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -5756,8 +5966,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -5824,9 +6034,27 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
+ },
+ {
+  "id": "08c34f39750cbde2",
+  "title": "보험 꿀팁인 줄 알았는데 광고…영상 속 ‘상담 연락처’ 주의보",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQWE9pUW5TNDZQSkpsWkNLMDNhbmJYTV9TV0JWZktfXzZiWDVCZEdLM0hhSV8xSTlQMjdRU3JsbU5mZ29sQW1SazdaNk4ySkJoYkJheC1GaXFCb1RfOHkxamZrVQ?oc=5",
+  "source": "쿠키뉴스",
+  "source_type": "media",
+  "published_at": "2026-11-30T03:00:04+00:00",
+  "collected_at": "2026-12-03T20:00:46.987997+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "기관·금융위원회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
  },
  {
   "id": "1d526b7573f45bb8",
@@ -5894,8 +6122,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -5988,8 +6216,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -6055,8 +6283,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -6078,8 +6306,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -6105,8 +6333,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -6132,8 +6360,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -6199,8 +6427,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 29,
-  "cluster_sources": 29,
+  "cluster_size": 31,
+  "cluster_sources": 31,
   "score_v2": 1
  },
  {
@@ -6220,8 +6448,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 29,
-  "cluster_sources": 29,
+  "cluster_size": 31,
+  "cluster_sources": 31,
   "score_v2": 1
  },
  {
@@ -6319,8 +6547,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -6404,8 +6632,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -6525,8 +6753,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 29,
-  "cluster_sources": 29,
+  "cluster_size": 31,
+  "cluster_sources": 31,
   "score_v2": 2
  },
  {
@@ -6550,8 +6778,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -6593,8 +6821,29 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 29,
-  "cluster_sources": 29,
+  "cluster_size": 31,
+  "cluster_sources": 31,
+  "score_v2": 2
+ },
+ {
+  "id": "e39d89f56fd742ab",
+  "title": "증시 방어 '20조 실탄' 쏘나…금융당국·금융권 증안펀드 확대키로",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0OGV3NVZfTEZXVnB0UzdpLXdteUFrLUFabGl1TXZyX3E4RW9uWG8xdWpJWi1vbHZRZWstcHJSQTBxR3RJZnlzZTZVeDFBazF0NjZiSGo0cS1MaUpnT093akZ2SEhnR0Rx0gFuQVVfeXFMTm4wOGstLVpMR19rZ0VQQ0hSQnJaSFdnZ2pIc0J3V2JNMkJwaVJWRzNIRzk1S29pOVRmY0ZDVjNLSEkyZ2gwQ01TY3NGR09nVFZrVmhOUlpHUzhvMnpoT3FKdlpyMjdZck9Db0RRSFE?oc=5",
+  "source": "머니투데이",
+  "source_type": "media",
+  "published_at": "2026-11-30T02:33:38+00:00",
+  "collected_at": "2026-12-03T20:00:46.987997+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "증시",
+   "금융당국"
+  ],
+  "score": 2,
+  "feed_name": "기관·손해보험협회",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
   "score_v2": 2
  },
  {
@@ -6619,6 +6868,30 @@
   "score_v2": 2
  },
  {
+  "id": "db1a6d332e951ccf",
+  "title": "금융당국, 불법 유튜브 보험광고 제재…금소법 시행 이후 처음",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcG83M0VDSzZ5bjZJdERhUXhORC1rS1BHNjRZV2V3bGwxa08xVFJKNHJ0TmtFVnQwYnIxTjQ0YUdkcm5Fa2xMTUxjNkpPVW9GcWJpN2NMbWM3OFgtQXJlVF9hWGtSWDhwaDJSX3FuemNGVkk3djRkcjI2a0RsX1F1Z1RR?oc=5",
+  "source": "아시아경제",
+  "source_type": "media",
+  "published_at": "2026-11-30T02:30:00+00:00",
+  "collected_at": "2026-12-03T20:00:46.987997+00:00",
+  "category": "제도·회계·건전성",
+  "sub_categories": [],
+  "tags": [
+   "금융당국",
+   "제재"
+  ],
+  "score": 2,
+  "feed_name": "기관·금융위원회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "f0cec635e9edeac1",
+  "cluster_size": 46,
+  "cluster_sources": 46,
+  "score_v2": 5
+ },
+ {
   "id": "f0cec635e9edeac1",
   "title": "유튜브서 보험 상담 유도…보험대리점·설계사 무더기 제재",
   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpMnJKNnRDbzZuWW1laWt1MHZQZEhObWFsYnVEVWUwZklOZ2dxV25zdDFhSVkzY3JMWTgyc1lvWldibXF6ZkFxVl9yaUticjNPdmVF0gFYQVVfeXFMTUVzaEhEMl9CWUl4ZG9UZmZqNjFGREViQ2VROTNCQk44UGdxQTJLLWFlOFJ0QUwwdWh3TnQ2TUNFalUxTFdkRGNLdExHZDBNa2ZzQWY5cThnRA?oc=5",
@@ -6641,8 +6914,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -6662,8 +6935,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 29,
-  "cluster_sources": 29,
+  "cluster_size": 31,
+  "cluster_sources": 31,
   "score_v2": 1
  },
  {
@@ -6685,8 +6958,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 29,
-  "cluster_sources": 29,
+  "cluster_size": 31,
+  "cluster_sources": 31,
   "score_v2": 2
  },
  {
@@ -6762,8 +7035,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -6807,6 +7080,31 @@
   "companies": [],
   "orgs": [],
   "score_v2": 2
+ },
+ {
+  "id": "abd4a0fd1df0b9cc",
+  "title": "이석현 현대해상 대표, ‘사람 살리는 금융’ 캠페인 동참",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GdFJFVG1Sb0lBOW9LQkVLUU5yRVdibjg3b1ZQczZJUVdVUHdIc1JLLXFqRFlpUmdCSFB2ZUZ5SFVoRHhhZVB0NU1jWmdvNXNBVWZVSnE5V2lGQ0JhNmpVWjN6TXBTX3ZnclZwS29jb19OVVU?oc=5",
+  "source": "대한경제",
+  "source_type": "media",
+  "published_at": "2026-11-30T02:12:22+00:00",
+  "collected_at": "2026-12-03T20:00:46.987997+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "손보사·현대해상",
+  "relevant": false,
+  "companies": [
+   "현대해상"
+  ],
+  "orgs": [],
+  "cluster_id": "0b47a8be0d913aff",
+  "cluster_size": 57,
+  "cluster_sources": 57,
+  "score_v2": 1
  },
  {
   "id": "175a24d86b789979",
@@ -6855,8 +7153,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 2
  },
  {
@@ -7022,8 +7320,8 @@
   ],
   "orgs": [],
   "cluster_id": "e3b4f2f31dd5d3da",
-  "cluster_size": 9,
-  "cluster_sources": 9,
+  "cluster_size": 10,
+  "cluster_sources": 10,
   "score_v2": 2,
   "cluster_lead": true
  },
@@ -7258,8 +7556,8 @@
   ],
   "orgs": [],
   "cluster_id": "e3b4f2f31dd5d3da",
-  "cluster_size": 9,
-  "cluster_sources": 9,
+  "cluster_size": 10,
+  "cluster_sources": 10,
   "score_v2": 2
  },
  {
@@ -7311,8 +7609,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -7405,8 +7703,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -7430,8 +7728,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -7524,8 +7822,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -7658,6 +7956,26 @@
   "score_v2": 2
  },
  {
+  "id": "07e2aced82fc57ee",
+  "title": "[현장] 보험 바꾸고 예금 옮기는 AI... 이용자 동의만으로 책임 나눌 수 있나",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXaU9TYk5zVDJ1RXBJZ2pRNmY3QjhSeGw4ZlV5OENYRk5fcmZ0RDR3R1dzczFZemVyQUFQWGJPYThXRTlEX0hoYnFZb3U5UHlIcFVHWXZYdVR6MGEtTURIZ2NnejJCVTg1M281NFV3d3FEUdIBdkFVX3lxTE1OZ0xJRk9WYnZUSVcwVzhFUVp6dVA0dDVDNVc5WW1OUlRta0VmWnlkMFllZmZ4bWxoN25tYjU1VDFVbFNyNHJKVU8ybTlMZTViYXpMT3pKTFY4R19IX3p1c1Q4Q1Z1Um5Xbks1WWhrdFNVQXp6Ync?oc=5",
+  "source": "인베스트 | invest",
+  "source_type": "media",
+  "published_at": "2026-11-30T01:19:29+00:00",
+  "collected_at": "2026-12-03T20:00:46.987997+00:00",
+  "category": "사회·인구·기술 변화",
+  "sub_categories": [],
+  "tags": [
+   "AI"
+  ],
+  "score": 2,
+  "feed_name": "사회변화·보험",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
   "id": "95130be15fb513ce",
   "title": "롯데손보, 간병 플랫폼 '돌봄의신'과 제휴…'가족 간병인 보험영업 지원'",
   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rQUJxUTVReVp6ZXMyeUFHVFFiY0swUDN1ZVZWc2FBRlVtalMtRFZqRFlvaUdNaGxhQnFNcTNCdkY0VGx2UjZZWTUxeUN6Vk41cmR4b0taYm5Ob1lhaXFFcFNPTS1jX21W?oc=5",
@@ -7708,8 +8026,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -7846,8 +8164,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -8011,8 +8329,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -8054,8 +8372,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -8105,8 +8423,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 2
  },
  {
@@ -8153,8 +8471,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -8224,8 +8542,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -8269,8 +8587,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -8360,8 +8678,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -8426,8 +8744,8 @@
   ],
   "orgs": [],
   "cluster_id": "e3b4f2f31dd5d3da",
-  "cluster_size": 9,
-  "cluster_sources": 9,
+  "cluster_size": 10,
+  "cluster_sources": 10,
   "score_v2": 2
  },
  {
@@ -8449,8 +8767,8 @@
   ],
   "orgs": [],
   "cluster_id": "e3b4f2f31dd5d3da",
-  "cluster_size": 9,
-  "cluster_sources": 9,
+  "cluster_size": 10,
+  "cluster_sources": 10,
   "score_v2": 2
  },
  {
@@ -8528,8 +8846,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 2
  },
  {
@@ -8703,8 +9021,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -8863,8 +9181,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -9168,8 +9486,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -9503,8 +9821,8 @@
   ],
   "department": "자본시장과,금융시장분석과",
   "cluster_id": "13d487641e388e59",
-  "cluster_size": 2,
-  "cluster_sources": 2,
+  "cluster_size": 3,
+  "cluster_sources": 3,
   "score_v2": 1
  },
  {
@@ -9699,8 +10017,8 @@
   ],
   "department": "자본시장감독국/금융시장안정국/은행리스크감독국/계리리스크감독국/자본시장감독국",
   "cluster_id": "13d487641e388e59",
-  "cluster_size": 2,
-  "cluster_sources": 2,
+  "cluster_size": 3,
+  "cluster_sources": 3,
   "score_v2": 1,
   "cluster_lead": true
  },
@@ -9772,8 +10090,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -9844,8 +10162,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -9869,8 +10187,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -9940,8 +10258,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -9965,8 +10283,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -10034,8 +10352,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 2
  },
  {
@@ -10059,8 +10377,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -10179,8 +10497,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -10231,8 +10549,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -10281,8 +10599,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 2
  },
  {
@@ -10356,8 +10674,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -10379,8 +10697,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 2,
   "cluster_lead": true
  },
@@ -10405,8 +10723,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 56,
-  "cluster_sources": 56,
+  "cluster_size": 57,
+  "cluster_sources": 57,
   "score_v2": 1
  },
  {
@@ -10861,8 +11179,8 @@
   "orgs": [],
   "score_v2": 3,
   "cluster_id": "744701db927edc26",
-  "cluster_size": 3,
-  "cluster_sources": 3,
+  "cluster_size": 5,
+  "cluster_sources": 4,
   "cluster_lead": true
  },
  {
@@ -12509,8 +12827,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "f0cec635e9edeac1",
-  "cluster_size": 40,
-  "cluster_sources": 40,
+  "cluster_size": 46,
+  "cluster_sources": 46,
   "score_v2": 5
  },
  {
@@ -12756,7 +13074,10 @@
   "orgs": [
    "손해보험협회"
   ],
-  "score_v2": 3
+  "score_v2": 3,
+  "cluster_id": "41cdda3b43be7a59",
+  "cluster_size": 8,
+  "cluster_sources": 8
  },
  {
   "id": "307630ddb0d1c57e",
@@ -13086,8 +13407,8 @@
   ],
   "orgs": [],
   "cluster_id": "e3b4f2f31dd5d3da",
-  "cluster_size": 9,
-  "cluster_sources": 9,
+  "cluster_size": 10,
+  "cluster_sources": 10,
   "score_v2": 2
  },
  {
@@ -14139,8 +14460,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "8c5bad886e123cd8",
-  "cluster_size": 4,
-  "cluster_sources": 4,
+  "cluster_size": 5,
+  "cluster_sources": 5,
   "score_v2": 3
  },
  {
@@ -14584,6 +14905,24 @@
   "score_v2": 1
  },
  {
+  "id": "08af117b58862f5e",
+  "title": "\"정부 보조금도 올해가 마지막\"... 수백만 원 지원 끊기기 전 노후 디젤 차주들 비상",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HSklkWDBWVlV4VEhVQkc5VzRqMDZMTVJJdGZXdHM4M050VjJ6QVNDcXpPa2VrSzJ3dWdwQWNZVGc0bmFiTVlEYS1IdGxtaWRGV0Y1NGFBVjIwTGpuVzNaVDI4T01FVXNhdlhqTWxyVV8?oc=5",
+  "source": "오토트리뷴",
+  "source_type": "media",
+  "published_at": "2026-11-28T10:52:00+00:00",
+  "collected_at": "2026-12-03T20:00:46.987997+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "기관·보험개발원",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
   "id": "e24ce60d37e103cb",
   "title": "민주노총 선관위, '투표하면 커피 쿠폰'... 지부 2곳 투표 무효 처리",
   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CMTg3TzJSTUVPdlMxdVFRYkxKdDdFN3hMSlhJdGh0ODhOcnBrcERFTS13QUFTTHdMWWR4cDB3TktSaE9VSVR5QU1vYjhhM3BielBnc2hhN3RleUIwSUxKdVBoUmxWQTdNcHB4cHlGMmc4ZG1YZDJv0gF0QVVfeXFMTnJ5VGlrV1NGWUNnbFNkM3lZdHd3RlRwREx1UUFzUVBiY1RacVc2M0Vkb1JaOFFBT2NjRGFnanZBRTNLTEhFWWFmZklfT3B2aGZOZ21iR2RVQnJKX0g4bEZMSlBNQjlkTElhLXdLaDV1cVFnWVk?oc=5",
@@ -14667,6 +15006,24 @@
   "companies": [],
   "orgs": [],
   "score_v2": 1
+ },
+ {
+  "id": "c484a3e64f8e9020",
+  "title": "보험사 지분 100% 확보하고 운용은 외부에… 해외 M&A 전략 다변화",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoRURaQWhUMHRVbDVrZjFoR3BSYTBsQmRzOGdRR2RLOGpmQWtGSjJOUXhLMEZFdmJ6dVpkZ1BiNGNXSnNpT3NTLWdqX1VIVk9vT0VCSzB6WU52RWh6TkxFdlU2cE91VTVCUFVR0gFvQVVfeXFMT2dmMkliSzRlbDN0UGRWMlBCTUJBUGZSWl93SmY1eUNHdGFUSFdxRlFHeFZOX1JyaTNybTViTDFxeG9OUFB2aWVWZUdFTFRDckhBbDFDWkJNcG1NaktsVmUyVk00RFJiekxYZm95cFdr?oc=5",
+  "source": "한국보험신문",
+  "source_type": "media",
+  "published_at": "2026-11-28T08:00:00+00:00",
+  "collected_at": "2026-12-03T20:00:46.987997+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "기관·보험연구원",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
  },
  {
   "id": "5103eabc876bfa18",
@@ -15518,7 +15875,10 @@
   "relevant": true,
   "companies": [],
   "orgs": [],
-  "score_v2": 2
+  "score_v2": 3,
+  "cluster_id": "d874e33a6c624acc",
+  "cluster_size": 6,
+  "cluster_sources": 6
  },
  {
   "id": "650d368073f8d0f1",
@@ -17041,7 +17401,10 @@
    "삼성생명"
   ],
   "orgs": [],
-  "score_v2": 1
+  "score_v2": 1,
+  "cluster_id": "cadec9090c7a475d",
+  "cluster_size": 29,
+  "cluster_sources": 29
  },
  {
   "id": "50c9957420915bc0",
@@ -20451,6 +20814,26 @@
   "score_v2": 1
  },
  {
+  "id": "09f033bd76122e6e",
+  "title": "Disclosure of Current Status of Large-scale Business Groups (Quarterly Disclosure (For individual company)) - DART - Repository of Korea's Corporate Filings",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RUWduNlg1MTJILWUtajNLczBYT2h6c0FlZHBGQkdNMGJ2enRXQnRjNTh5aVdjMFJoSW5POHJ6dHp5c1lGakVFZnVnak5jNFJGN2dFVUNnQXFDbmFwYXhIdFVfZnR4RkhBbHBTVlFzSVg5ME9s?oc=5",
+  "source": "금융감독원",
+  "source_type": "press",
+  "published_at": "2026-11-27T08:00:00+00:00",
+  "collected_at": "2026-12-03T20:00:46.987997+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "금융감독원 검색",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "금융감독원"
+  ],
+  "score_v2": 1
+ },
+ {
   "id": "c0c536bd09f3d090",
   "title": "DB손해보험, 12월 1일자 부서장 승진 인사 단행… 김재형 등 34명",
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IN29YUzBXbFJ2WkRrQlFQSEpTQURHUXdPUzE0Q2hJd01CSjNJSEZzdHdkN1lEUlg5THQ0MTNZTm9zOEk5TUh2STBib1pMakFVNTlwbjlFQUV2WHE5SGZxMi1fZmVBbHBqWUxv?oc=5",
@@ -20540,8 +20923,8 @@
   ],
   "orgs": [],
   "cluster_id": "5953339db18203d0",
-  "cluster_size": 6,
-  "cluster_sources": 6,
+  "cluster_size": 7,
+  "cluster_sources": 7,
   "score_v2": 3
  },
  {
@@ -20736,7 +21119,10 @@
    "현대해상"
   ],
   "orgs": [],
-  "score_v2": 3
+  "score_v2": 4,
+  "cluster_id": "dcce66da8f963be6",
+  "cluster_size": 21,
+  "cluster_sources": 21
  },
  {
   "id": "263346d46c277f17",
@@ -20786,8 +21172,8 @@
   ],
   "orgs": [],
   "cluster_id": "8c5bad886e123cd8",
-  "cluster_size": 4,
-  "cluster_sources": 4,
+  "cluster_size": 5,
+  "cluster_sources": 5,
   "score_v2": 3
  },
  {
@@ -22116,7 +22502,10 @@
    "현대해상"
   ],
   "orgs": [],
-  "score_v2": 2
+  "score_v2": 4,
+  "cluster_id": "dcce66da8f963be6",
+  "cluster_size": 21,
+  "cluster_sources": 21
  },
  {
   "id": "a51fbf6fcbc1fdca",
@@ -23480,6 +23869,27 @@
   "score_v2": 3
  },
  {
+  "id": "fd5cbfcdab4d72c6",
+  "title": "고령운전자 10명 중 7~8명 \"면허반납 탐탁지 않아\"...'첨단안전장치 장착' 사고예방 대안될까",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDbEFpUXVveU5FSGpNYk9ueU1wNURnUXVRdDQ4Y1FZandVMWZhM0hUbGp1OG0wSWJ0NVVBMGd2ZzZ5MXZORnc2LVRCSVpSd28yc2pjZDZkbF91VkM0VTQ1dXJVVW9CcTB4?oc=5",
+  "source": "녹색경제신문",
+  "source_type": "media",
+  "published_at": "2026-11-27T03:10:00+00:00",
+  "collected_at": "2026-12-03T20:00:46.987997+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "손보업권",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "8c5bad886e123cd8",
+  "cluster_size": 5,
+  "cluster_sources": 5,
+  "score_v2": 3
+ },
+ {
   "id": "d2aeb56fed0df527",
   "title": "[프로배구] KB손해보험, 리누스 보내고 '경력자' 아히 영입",
   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ISnRvYlFDZjMtVHlDZHZyRGNHVWtudWRJcXBQNm5CS3ZLYWdnSnpwaXJvOXBBZmdOaDhzRTg3Sm9GMFpXX3MxU0ZodWFUbVRGX2JqZWtKVVFZZ3Nj?oc=5",
@@ -23679,7 +24089,10 @@
    "한화생명"
   ],
   "orgs": [],
-  "score_v2": 2
+  "score_v2": 2,
+  "cluster_id": "3d68196e7f103a8a",
+  "cluster_size": 6,
+  "cluster_sources": 6
  },
  {
   "id": "23b2cea3751edd84",
@@ -24749,8 +25162,8 @@
   ],
   "orgs": [],
   "cluster_id": "8c5bad886e123cd8",
-  "cluster_size": 4,
-  "cluster_sources": 4,
+  "cluster_size": 5,
+  "cluster_sources": 5,
   "score_v2": 3
  },
  {
@@ -27333,8 +27746,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "8c5bad886e123cd8",
-  "cluster_size": 4,
-  "cluster_sources": 4,
+  "cluster_size": 5,
+  "cluster_sources": 5,
   "score_v2": 3,
   "cluster_lead": true
  },
@@ -27383,8 +27796,8 @@
   ],
   "orgs": [],
   "cluster_id": "dcce66da8f963be6",
-  "cluster_size": 19,
-  "cluster_sources": 19,
+  "cluster_size": 21,
+  "cluster_sources": 21,
   "score_v2": 4
  },
  {
@@ -28936,8 +29349,8 @@
   ],
   "orgs": [],
   "cluster_id": "5953339db18203d0",
-  "cluster_size": 6,
-  "cluster_sources": 6,
+  "cluster_size": 7,
+  "cluster_sources": 7,
   "score_v2": 3
  },
  {
@@ -28959,8 +29372,8 @@
   ],
   "orgs": [],
   "cluster_id": "cadec9090c7a475d",
-  "cluster_size": 28,
-  "cluster_sources": 28,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 3
  },
  {
@@ -29396,8 +29809,8 @@
   ],
   "orgs": [],
   "cluster_id": "dcce66da8f963be6",
-  "cluster_size": 19,
-  "cluster_sources": 19,
+  "cluster_size": 21,
+  "cluster_sources": 21,
   "score_v2": 4
  },
  {
@@ -29442,8 +29855,8 @@
   ],
   "orgs": [],
   "cluster_id": "dcce66da8f963be6",
-  "cluster_size": 19,
-  "cluster_sources": 19,
+  "cluster_size": 21,
+  "cluster_sources": 21,
   "score_v2": 4
  },
  {
@@ -30173,8 +30586,8 @@
   ],
   "orgs": [],
   "cluster_id": "dcce66da8f963be6",
-  "cluster_size": 19,
-  "cluster_sources": 19,
+  "cluster_size": 21,
+  "cluster_sources": 21,
   "score_v2": 4
  },
  {
@@ -30519,8 +30932,8 @@
   ],
   "orgs": [],
   "cluster_id": "dcce66da8f963be6",
-  "cluster_size": 19,
-  "cluster_sources": 19,
+  "cluster_size": 21,
+  "cluster_sources": 21,
   "score_v2": 4
  },
  {
@@ -30641,8 +31054,8 @@
   ],
   "orgs": [],
   "cluster_id": "dcce66da8f963be6",
-  "cluster_size": 19,
-  "cluster_sources": 19,
+  "cluster_size": 21,
+  "cluster_sources": 21,
   "score_v2": 4
  },
  {
@@ -30789,8 +31202,8 @@
   ],
   "orgs": [],
   "cluster_id": "cadec9090c7a475d",
-  "cluster_size": 28,
-  "cluster_sources": 28,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 3
  },
  {
@@ -31823,8 +32236,8 @@
   ],
   "orgs": [],
   "cluster_id": "dcce66da8f963be6",
-  "cluster_size": 19,
-  "cluster_sources": 19,
+  "cluster_size": 21,
+  "cluster_sources": 21,
   "score_v2": 4
  },
  {
@@ -31846,8 +32259,8 @@
   ],
   "orgs": [],
   "cluster_id": "dcce66da8f963be6",
-  "cluster_size": 19,
-  "cluster_sources": 19,
+  "cluster_size": 21,
+  "cluster_sources": 21,
   "score_v2": 4
  },
  {
@@ -31931,8 +32344,8 @@
   ],
   "orgs": [],
   "cluster_id": "dcce66da8f963be6",
-  "cluster_size": 19,
-  "cluster_sources": 19,
+  "cluster_size": 21,
+  "cluster_sources": 21,
   "score_v2": 4
  },
  {
@@ -32190,8 +32603,8 @@
   ],
   "orgs": [],
   "cluster_id": "dcce66da8f963be6",
-  "cluster_size": 19,
-  "cluster_sources": 19,
+  "cluster_size": 21,
+  "cluster_sources": 21,
   "score_v2": 4
  },
  {
@@ -32332,8 +32745,8 @@
   ],
   "orgs": [],
   "cluster_id": "dcce66da8f963be6",
-  "cluster_size": 19,
-  "cluster_sources": 19,
+  "cluster_size": 21,
+  "cluster_sources": 21,
   "score_v2": 4,
   "cluster_lead": true
  },
@@ -32356,8 +32769,8 @@
   ],
   "orgs": [],
   "cluster_id": "dcce66da8f963be6",
-  "cluster_size": 19,
-  "cluster_sources": 19,
+  "cluster_size": 21,
+  "cluster_sources": 21,
   "score_v2": 4
  },
  {
@@ -33119,8 +33532,8 @@
   ],
   "orgs": [],
   "cluster_id": "cadec9090c7a475d",
-  "cluster_size": 28,
-  "cluster_sources": 28,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 3
  },
  {
@@ -34857,8 +35270,8 @@
   "orgs": [],
   "score_v2": 3,
   "cluster_id": "d874e33a6c624acc",
-  "cluster_size": 5,
-  "cluster_sources": 5
+  "cluster_size": 6,
+  "cluster_sources": 6
  },
  {
   "id": "c786843e2c28553b",
@@ -34959,8 +35372,8 @@
   ],
   "orgs": [],
   "cluster_id": "cadec9090c7a475d",
-  "cluster_size": 28,
-  "cluster_sources": 28,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 3
  },
  {
@@ -35290,8 +35703,8 @@
   ],
   "orgs": [],
   "cluster_id": "cadec9090c7a475d",
-  "cluster_size": 28,
-  "cluster_sources": 28,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 3
  },
  {
@@ -36291,8 +36704,8 @@
    "한국은행"
   ],
   "cluster_id": "1463be2b59583a00",
-  "cluster_size": 2,
-  "cluster_sources": 2,
+  "cluster_size": 3,
+  "cluster_sources": 3,
   "score_v2": 3,
   "cluster_lead": true
  },
@@ -37142,8 +37555,8 @@
   ],
   "orgs": [],
   "cluster_id": "cadec9090c7a475d",
-  "cluster_size": 28,
-  "cluster_sources": 28,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 3
  },
  {
@@ -37648,8 +38061,8 @@
   ],
   "orgs": [],
   "cluster_id": "cadec9090c7a475d",
-  "cluster_size": 28,
-  "cluster_sources": 28,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 3
  },
  {
@@ -38362,8 +38775,8 @@
   ],
   "orgs": [],
   "cluster_id": "cadec9090c7a475d",
-  "cluster_size": 28,
-  "cluster_sources": 28,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 3
  },
  {
@@ -38385,8 +38798,8 @@
   ],
   "orgs": [],
   "cluster_id": "cadec9090c7a475d",
-  "cluster_size": 28,
-  "cluster_sources": 28,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 3
  },
  {
@@ -38786,7 +39199,10 @@
   "orgs": [
    "한국은행"
   ],
-  "score_v2": 2
+  "score_v2": 2,
+  "cluster_id": "1463be2b59583a00",
+  "cluster_size": 3,
+  "cluster_sources": 3
  },
  {
   "id": "b9263e69e84df553",
@@ -39694,8 +40110,8 @@
   ],
   "orgs": [],
   "cluster_id": "cadec9090c7a475d",
-  "cluster_size": 28,
-  "cluster_sources": 28,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 3
  },
  {
@@ -39860,8 +40276,8 @@
   ],
   "orgs": [],
   "cluster_id": "cadec9090c7a475d",
-  "cluster_size": 28,
-  "cluster_sources": 28,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 3
  },
  {
@@ -39932,8 +40348,8 @@
   ],
   "orgs": [],
   "cluster_id": "cadec9090c7a475d",
-  "cluster_size": 28,
-  "cluster_sources": 28,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 3
  },
  {
@@ -40168,8 +40584,8 @@
   ],
   "orgs": [],
   "cluster_id": "cadec9090c7a475d",
-  "cluster_size": 28,
-  "cluster_sources": 28,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 3,
   "cluster_lead": true
  },
@@ -40235,8 +40651,8 @@
   ],
   "orgs": [],
   "cluster_id": "cadec9090c7a475d",
-  "cluster_size": 28,
-  "cluster_sources": 28,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 3
  },
  {
@@ -40402,8 +40818,8 @@
   ],
   "orgs": [],
   "cluster_id": "cadec9090c7a475d",
-  "cluster_size": 28,
-  "cluster_sources": 28,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 3
  },
  {
@@ -40726,8 +41142,8 @@
   ],
   "orgs": [],
   "cluster_id": "cadec9090c7a475d",
-  "cluster_size": 28,
-  "cluster_sources": 28,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 3
  },
  {
@@ -43431,8 +43847,8 @@
   ],
   "orgs": [],
   "cluster_id": "cadec9090c7a475d",
-  "cluster_size": 28,
-  "cluster_sources": 28,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 3
  },
  {
@@ -44284,8 +44700,8 @@
   "orgs": [],
   "score_v2": 3,
   "cluster_id": "5953339db18203d0",
-  "cluster_size": 6,
-  "cluster_sources": 6
+  "cluster_size": 7,
+  "cluster_sources": 7
  },
  {
   "id": "056cc913f87f9b23",
@@ -44550,8 +44966,8 @@
   ],
   "orgs": [],
   "cluster_id": "dcce66da8f963be6",
-  "cluster_size": 19,
-  "cluster_sources": 19,
+  "cluster_size": 21,
+  "cluster_sources": 21,
   "score_v2": 4
  },
  {
@@ -44907,8 +45323,8 @@
   ],
   "orgs": [],
   "cluster_id": "cadec9090c7a475d",
-  "cluster_size": 28,
-  "cluster_sources": 28,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 3
  },
  {
@@ -45394,8 +45810,8 @@
   "orgs": [],
   "score_v2": 3,
   "cluster_id": "5953339db18203d0",
-  "cluster_size": 6,
-  "cluster_sources": 6
+  "cluster_size": 7,
+  "cluster_sources": 7
  },
  {
   "id": "6fc0f51b0e69d159",
@@ -46047,8 +46463,8 @@
   ],
   "orgs": [],
   "cluster_id": "cadec9090c7a475d",
-  "cluster_size": 28,
-  "cluster_sources": 28,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 3
  },
  {
@@ -47576,8 +47992,8 @@
   ],
   "orgs": [],
   "cluster_id": "cadec9090c7a475d",
-  "cluster_size": 28,
-  "cluster_sources": 28,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 3
  },
  {
@@ -48056,8 +48472,8 @@
   ],
   "orgs": [],
   "cluster_id": "cadec9090c7a475d",
-  "cluster_size": 28,
-  "cluster_sources": 28,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 3
  },
  {
@@ -48129,8 +48545,8 @@
   ],
   "orgs": [],
   "cluster_id": "cadec9090c7a475d",
-  "cluster_size": 28,
-  "cluster_sources": 28,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 3
  },
  {
@@ -48555,8 +48971,8 @@
   "orgs": [],
   "score_v2": 3,
   "cluster_id": "5953339db18203d0",
-  "cluster_size": 6,
-  "cluster_sources": 6
+  "cluster_size": 7,
+  "cluster_sources": 7
  },
  {
   "id": "5ca9fda5b4507b58",
@@ -49104,8 +49520,8 @@
   ],
   "orgs": [],
   "cluster_id": "cadec9090c7a475d",
-  "cluster_size": 28,
-  "cluster_sources": 28,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 3
  },
  {
@@ -50950,8 +51366,8 @@
   ],
   "orgs": [],
   "cluster_id": "cadec9090c7a475d",
-  "cluster_size": 28,
-  "cluster_sources": 28,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 3
  },
  {
@@ -50977,8 +51393,8 @@
   ],
   "orgs": [],
   "cluster_id": "cadec9090c7a475d",
-  "cluster_size": 28,
-  "cluster_sources": 28,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 3
  },
  {
@@ -51027,8 +51443,8 @@
   ],
   "orgs": [],
   "cluster_id": "cadec9090c7a475d",
-  "cluster_size": 28,
-  "cluster_sources": 28,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 3
  },
  {
@@ -54690,8 +55106,8 @@
   "orgs": [],
   "score_v2": 4,
   "cluster_id": "dcce66da8f963be6",
-  "cluster_size": 19,
-  "cluster_sources": 19
+  "cluster_size": 21,
+  "cluster_sources": 21
  },
  {
   "id": "59f3ec7fed162ad2",
@@ -55067,8 +55483,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "d874e33a6c624acc",
-  "cluster_size": 5,
-  "cluster_sources": 5,
+  "cluster_size": 6,
+  "cluster_sources": 6,
   "score_v2": 3
  },
  {
@@ -56541,8 +56957,8 @@
   ],
   "orgs": [],
   "cluster_id": "cadec9090c7a475d",
-  "cluster_size": 28,
-  "cluster_sources": 28,
+  "cluster_size": 29,
+  "cluster_sources": 29,
   "score_v2": 3
  },
  {
@@ -56812,7 +57228,10 @@
    "메리츠화재"
   ],
   "orgs": [],
-  "score_v2": 3
+  "score_v2": 3,
+  "cluster_id": "5953339db18203d0",
+  "cluster_size": 7,
+  "cluster_sources": 7
  },
  {
   "id": "62458b3bbf5f3af8",
@@ -57870,8 +58289,8 @@
   ],
   "orgs": [],
   "cluster_id": "3d68196e7f103a8a",
-  "cluster_size": 5,
-  "cluster_sources": 5,
+  "cluster_size": 6,
+  "cluster_sources": 6,
   "score_v2": 2
  },
  {
@@ -59442,8 +59861,8 @@
   ],
   "orgs": [],
   "cluster_id": "5953339db18203d0",
-  "cluster_size": 6,
-  "cluster_sources": 6,
+  "cluster_size": 7,
+  "cluster_sources": 7,
   "score_v2": 3,
   "cluster_lead": true
  },
@@ -64330,8 +64749,8 @@
   "orgs": [],
   "score_v2": 3,
   "cluster_id": "d874e33a6c624acc",
-  "cluster_size": 5,
-  "cluster_sources": 5
+  "cluster_size": 6,
+  "cluster_sources": 6
  },
  {
   "id": "1ccefed6e3687455",
@@ -64742,8 +65161,8 @@
   "orgs": [],
   "score_v2": 4,
   "cluster_id": "dcce66da8f963be6",
-  "cluster_size": 19,
-  "cluster_sources": 19
+  "cluster_size": 21,
+  "cluster_sources": 21
  },
  {
   "id": "0d6b90a1551b5ed8",
@@ -70575,8 +70994,8 @@
   ],
   "orgs": [],
   "cluster_id": "3d68196e7f103a8a",
-  "cluster_size": 5,
-  "cluster_sources": 5,
+  "cluster_size": 6,
+  "cluster_sources": 6,
   "score_v2": 2
  },
  {
@@ -70829,8 +71248,8 @@
   ],
   "orgs": [],
   "cluster_id": "dcce66da8f963be6",
-  "cluster_size": 19,
-  "cluster_sources": 19,
+  "cluster_size": 21,
+  "cluster_sources": 21,
   "score_v2": 4
  },
  {
@@ -71258,8 +71677,8 @@
   ],
   "orgs": [],
   "cluster_id": "3d68196e7f103a8a",
-  "cluster_size": 5,
-  "cluster_sources": 5,
+  "cluster_size": 6,
+  "cluster_sources": 6,
   "score_v2": 2
  },
  {
@@ -71883,8 +72302,8 @@
   "orgs": [],
   "score_v2": 3,
   "cluster_id": "1463be2b59583a00",
-  "cluster_size": 2,
-  "cluster_sources": 2
+  "cluster_size": 3,
+  "cluster_sources": 3
  },
  {
   "id": "d9ffe2c70b3dd37b",
@@ -72056,8 +72475,8 @@
   "orgs": [],
   "score_v2": 2,
   "cluster_id": "cadec9090c7a475d",
-  "cluster_size": 28,
-  "cluster_sources": 28
+  "cluster_size": 29,
+  "cluster_sources": 29
  },
  {
   "id": "5e9989d4bb582013",
@@ -72462,8 +72881,8 @@
   ],
   "orgs": [],
   "cluster_id": "dcce66da8f963be6",
-  "cluster_size": 19,
-  "cluster_sources": 19,
+  "cluster_size": 21,
+  "cluster_sources": 21,
   "score_v2": 4
  },
  {
@@ -73185,8 +73604,8 @@
   "orgs": [],
   "score_v2": 4,
   "cluster_id": "dcce66da8f963be6",
-  "cluster_size": 19,
-  "cluster_sources": 19
+  "cluster_size": 21,
+  "cluster_sources": 21
  },
  {
   "id": "c2473131109ca41b",
@@ -73764,8 +74183,8 @@
   ],
   "orgs": [],
   "cluster_id": "3d68196e7f103a8a",
-  "cluster_size": 5,
-  "cluster_sources": 5,
+  "cluster_size": 6,
+  "cluster_sources": 6,
   "score_v2": 2
  },
  {
@@ -75723,8 +76142,8 @@
   "orgs": [],
   "score_v2": 4,
   "cluster_id": "dcce66da8f963be6",
-  "cluster_size": 19,
-  "cluster_sources": 19
+  "cluster_size": 21,
+  "cluster_sources": 21
  },
  {
   "id": "f2a3a672b9ded870",
@@ -75910,8 +76329,8 @@
   ],
   "orgs": [],
   "cluster_id": "3d68196e7f103a8a",
-  "cluster_size": 5,
-  "cluster_sources": 5,
+  "cluster_size": 6,
+  "cluster_sources": 6,
   "score_v2": 2,
   "cluster_lead": true
  },
@@ -76340,8 +76759,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "d874e33a6c624acc",
-  "cluster_size": 5,
-  "cluster_sources": 5,
+  "cluster_size": 6,
+  "cluster_sources": 6,
   "score_v2": 3,
   "cluster_lead": true
  },
@@ -83846,8 +84265,8 @@
   "orgs": [],
   "score_v2": 3,
   "cluster_id": "d874e33a6c624acc",
-  "cluster_size": 5,
-  "cluster_sources": 5
+  "cluster_size": 6,
+  "cluster_sources": 6
  },
  {
   "id": "dd3286c100fc4e8f",
