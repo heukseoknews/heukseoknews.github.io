@@ -1,9 +1,9 @@
 {
  "last_run": {
-  "started_at": "2026-12-04T03:37:05.959103+00:00",
-  "finished_at": "2026-12-04T03:37:08.988622+00:00",
-  "candidates": 308,
-  "added": 28,
+  "started_at": "2026-12-04T19:28:07.148154+00:00",
+  "finished_at": "2026-12-04T19:28:10.643447+00:00",
+  "candidates": 305,
+  "added": 34,
   "failed": [],
   "noted": [],
   "blocked": {}
@@ -11,20 +11,20 @@
  "sources": {
   "OpenAI News": {
    "ok": true,
-   "last_run_at": "2026-12-04T03:37:05.959103+00:00",
-   "last_success_at": "2026-12-04T03:37:05.959103+00:00",
+   "last_run_at": "2026-12-04T19:28:07.148154+00:00",
+   "last_success_at": "2026-12-04T19:28:07.148154+00:00",
    "consecutive_failures": 0,
-   "entries": 1444,
-   "kept": 88,
+   "entries": 1445,
+   "kept": 86,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "too_old": 12
+    "too_old": 14
    },
    "filtered": [],
-   "oldest": "2026-11-02T00:00:00+00:00",
-   "newest": "2026-12-03T14:00:00+00:00",
+   "oldest": "2026-11-02T09:00:00+00:00",
+   "newest": "2026-12-04T16:00:00+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -33,8 +33,8 @@
   },
   "Google DeepMind": {
    "ok": true,
-   "last_run_at": "2026-12-04T03:37:05.959103+00:00",
-   "last_success_at": "2026-12-04T03:37:05.959103+00:00",
+   "last_run_at": "2026-12-04T19:28:07.148154+00:00",
+   "last_success_at": "2026-12-04T19:28:07.148154+00:00",
    "consecutive_failures": 0,
    "entries": 100,
    "kept": 14,
@@ -55,10 +55,10 @@
   },
   "Hugging Face Blog": {
    "ok": true,
-   "last_run_at": "2026-12-04T03:37:05.959103+00:00",
-   "last_success_at": "2026-12-04T03:37:05.959103+00:00",
+   "last_run_at": "2026-12-04T19:28:07.148154+00:00",
+   "last_success_at": "2026-12-04T19:28:07.148154+00:00",
    "consecutive_failures": 0,
-   "entries": 927,
+   "entries": 928,
    "kept": 33,
    "skipped": {
     "no_link": 0,
@@ -67,8 +67,8 @@
     "too_old": 67
    },
    "filtered": [],
-   "oldest": "2026-07-21T00:00:00+00:00",
-   "newest": "2026-12-04T00:00:00+00:00",
+   "oldest": "2026-07-23T00:00:00+00:00",
+   "newest": "2026-12-04T15:30:06+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -77,8 +77,8 @@
   },
   "NVIDIA Blog": {
    "ok": true,
-   "last_run_at": "2026-12-04T03:37:05.959103+00:00",
-   "last_success_at": "2026-12-04T03:37:05.959103+00:00",
+   "last_run_at": "2026-12-04T19:28:07.148154+00:00",
+   "last_success_at": "2026-12-04T19:28:07.148154+00:00",
    "consecutive_failures": 0,
    "entries": 18,
    "kept": 18,
@@ -109,17 +109,18 @@
   },
   "TechCrunch AI": {
    "ok": true,
-   "last_run_at": "2026-12-04T03:37:05.959103+00:00",
-   "last_success_at": "2026-12-04T03:37:05.959103+00:00",
+   "last_run_at": "2026-12-04T19:28:07.148154+00:00",
+   "last_success_at": "2026-12-04T19:28:07.148154+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 9
+    "low_relevance": 10
    },
    "filtered": [
+    "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
     "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
     "Jensen Huang lied to Congress and should be prosecuted, Warren says",
     "Vibe-coding startups look to advertising for growth, but spam risks loom",
@@ -130,8 +131,8 @@
     "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
     "Nvidia CEO Jensen Huang’s hearing in a word: Yikes"
    ],
-   "oldest": "2026-12-02T13:01:50+00:00",
-   "newest": "2026-12-04T00:35:52+00:00",
+   "oldest": "2026-12-02T14:35:00+00:00",
+   "newest": "2026-12-04T18:52:15+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -140,8 +141,8 @@
   },
   "Ars Technica AI": {
    "ok": true,
-   "last_run_at": "2026-12-04T03:37:05.959103+00:00",
-   "last_success_at": "2026-12-04T03:37:05.959103+00:00",
+   "last_run_at": "2026-12-04T19:28:07.148154+00:00",
+   "last_success_at": "2026-12-04T19:28:07.148154+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
@@ -168,30 +169,30 @@
   },
   "AI타임스": {
    "ok": true,
-   "last_run_at": "2026-12-04T03:37:05.959103+00:00",
-   "last_success_at": "2026-12-04T03:37:05.959103+00:00",
+   "last_run_at": "2026-12-04T19:28:07.148154+00:00",
+   "last_success_at": "2026-12-04T19:28:07.148154+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 12
+    "low_relevance": 16
    },
    "filtered": [
-    "젠슨 황, 상원서 여야 집중 추궁...\"수출 관리, 게임용 칩 기업 수준\"",
-    "엔비디아 B300 서버 중국 암시장서 대당 40억원...미국의 최대 4배",
-    "텐센트·알리바바·바이트댄스, 엔비디아 칩 예산 중국산으로 전환",
-    "전 구글 수석 과학자 제프 딘, RSI 스타트업으로 시드 투자 1.6조 유치",
-    "테슬라, 메모리 대역폭 문제로 'AI4.5' 폐기...자율주행 전략 차질",
-    "경북대 AICOSS, 산학협력 5년의 성과…\"학생·기업 협력 산업현장 해법 선도\"",
-    "영국 옥상 태양광 설치 27만건 돌파…내년 신축 주택 설치 기준 강화",
-    "콜롬비아 태양광발전소에 '폭탄 테러'…한 달 새 3곳 피습·직원 납치까지",
-    "젠슨 황, 엔비디아 칩 중국 유출 인정...핵심 질문엔 '모르쇠'",
-    "엔비디아 사태에 엇갈린 미 정부 메시지...국무부 조사 요구·국방부 옹호"
+    "MS, 1시간 음성을 6초 만에 텍스트로...'MAI 트랜스크라이브 2.5' 공개",
+    "구글, 의료 업무 지원 모델 '메드젬마 2' 공개...스마트폰서도 구동",
+    "\"트랜스포머 대체 목표\"...400만 토큰 추론 모델 '서브Q 서번트' 공개",
+    "'데빈' 개발사 코그니션, 기업가치 102조...3개월 만에 63% 상승",
+    "테슬라 이사회 \"스페이스X와 합병 협상 진전...아직 합의 못 해\"",
+    "머스크도 주목한 1인 개발 게임 '슬롯바운드'의 개발 노하우 공개",
+    "노타, 아마존 '에르고' 공개 사흘 만에 최적화…\"필요 GPU 절반으로\"",
+    "딥노이드, '뉴립스'에 병리영상 생성 등 논문 3편 채택",
+    "아일랜드, 내년 6월 콘센트형 태양광 도입 추진…잉여전력 판매도",
+    "독일 올해 태양광 발전량 첫 100TWh 돌파…석탄화력 추월"
    ],
-   "oldest": "2026-12-02T08:13:38+00:00",
-   "newest": "2026-12-04T02:58:56+00:00",
+   "oldest": "2026-12-03T05:59:58+00:00",
+   "newest": "2026-12-04T08:49:43+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -200,23 +201,22 @@
   },
   "인공지능신문": {
    "ok": true,
-   "last_run_at": "2026-12-04T03:37:05.959103+00:00",
-   "last_success_at": "2026-12-04T03:37:05.959103+00:00",
+   "last_run_at": "2026-12-04T19:28:07.148154+00:00",
+   "last_success_at": "2026-12-04T19:28:07.148154+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 3
+    "low_relevance": 2
    },
    "filtered": [
-    "엔비디아 이안 벅 부사장, “미국 초지능 인프라, 자국 내 구축 넘어 우주로 확장”",
-    "웨이모, AMD와 손잡고 완전 자율주행 확산 가속…차량 내 실시간 컴퓨팅 역량 강화",
-    "농진청, 농산물소득조사 50년…데이터 기반 농업경영 혁신 추진"
+    "KT, 2027년 조직개편 및 임원인사 단행...통신 본업 경쟁력 강화·AX 성과 창출에 역량 집중",
+    "엔비디아 이안 벅 부사장, “미국 초지능 인프라, 자국 내 구축 넘어 우주로 확장”"
    ],
-   "oldest": "2026-12-02T07:40:06+00:00",
-   "newest": "2026-12-04T02:30:08+00:00",
+   "oldest": "2026-12-02T10:43:24+00:00",
+   "newest": "2026-12-04T11:00:17+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -225,25 +225,26 @@
   },
   "Anthropic 공식(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-04T03:37:05.959103+00:00",
-   "last_success_at": "2026-12-04T03:37:05.959103+00:00",
+   "last_run_at": "2026-12-04T19:28:07.148154+00:00",
+   "last_success_at": "2026-12-04T19:28:07.148154+00:00",
    "consecutive_failures": 0,
-   "entries": 12,
-   "kept": 8,
+   "entries": 14,
+   "kept": 9,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "junk_title": 4
+    "junk_title": 5
    },
    "filtered": [
+    "[노이즈 제목] - Anthropic",
     "[노이즈 제목] - Anthropic",
     "[노이즈 제목] - Anthropic",
     "[노이즈 제목] - Anthropic",
     "[노이즈 제목] - Anthropic"
    ],
    "oldest": "2026-11-30T08:00:00+00:00",
-   "newest": "2026-12-04T01:27:34+00:00",
+   "newest": "2026-12-04T16:34:41+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -252,19 +253,19 @@
   },
   "Meta AI(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-04T03:37:05.959103+00:00",
-   "last_success_at": "2026-12-04T03:37:05.959103+00:00",
+   "last_run_at": "2026-12-04T19:28:07.148154+00:00",
+   "last_success_at": "2026-12-04T19:28:07.148154+00:00",
    "consecutive_failures": 0,
-   "entries": 7,
-   "kept": 7,
+   "entries": 5,
+   "kept": 5,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0
    },
    "filtered": [],
-   "oldest": "2026-12-01T06:36:00+00:00",
-   "newest": "2026-12-03T02:28:17+00:00",
+   "oldest": "2026-12-01T23:03:00+00:00",
+   "newest": "2026-12-03T11:30:05+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
