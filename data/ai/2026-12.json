@@ -1,5 +1,91 @@
 [
  {
+  "id": "a1f1ba25014fd4f5",
+  "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+  "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-05T18:51:03+00:00",
+  "collected_at": "2026-12-05T18:58:23.711194+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "63db6d760405de18",
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5",
+  "source": "Anthropic",
+  "source_type": "press",
+  "published_at": "2026-12-05T17:26:01+00:00",
+  "collected_at": "2026-12-05T18:58:23.711194+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [
+   "Anthropic",
+   "OpenAI"
+  ],
+  "orgs": [],
+  "cluster_id": "4f74d0be62886077",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 3
+ },
+ {
+  "id": "6006ed602d69be6e",
+  "title": "Jensen Huang does not recall",
+  "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-05T16:45:11+00:00",
+  "collected_at": "2026-12-05T18:58:23.711194+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "e75027054505545b",
+  "title": "AI 코딩 에이전트 사용량부터 리셋 시점까지 한눈에…트라피스트, 로컬 기반 무료 모니터링 도구 ‘에이전트캣’ 공개",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43056",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-05T11:39:05+00:00",
+  "collected_at": "2026-12-05T18:58:23.711194+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "공개",
+   "코딩",
+   "도구"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
   "id": "a5349a454a199d3f",
   "title": "유럽중앙은행 부이치치 부총재, “AI 기술 주권 확보와 신속한 도입 병행해야”…누가 AI 모델과 연산 인프라를 통제하는가",
   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43055",
@@ -66,6 +152,31 @@
   ],
   "orgs": [],
   "score_v2": 4
+ },
+ {
+  "id": "4f74d0be62886077",
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-05T09:00:00+00:00",
+  "collected_at": "2026-12-05T18:58:23.711194+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [
+   "OpenAI",
+   "Anthropic"
+  ],
+  "orgs": [],
+  "cluster_id": "4f74d0be62886077",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 3,
+  "cluster_lead": true
  },
  {
   "id": "d490140f099ba32e",
