@@ -1,5 +1,87 @@
 [
  {
+  "id": "46c4d4bea1c50549",
+  "title": "중국 연계 해커, AI 활용해 미 CIA·FBI 등 정부기관 해킹 의혹",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218147",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-05T23:50:27+00:00",
+  "collected_at": "2026-12-06T00:36:28.954286+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "정부"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "1e2801dfbed5e3f6",
+  "title": "오픈AI·앤트로픽, 암호화 취약점 인정...\"즉각적 위협 없다\" 불안 진화",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218146",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-05T23:06:58+00:00",
+  "collected_at": "2026-12-06T00:36:28.954286+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI",
+   "Anthropic"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "493afc5958616d5b",
+  "title": "젠슨 황 의회 조사 녹취록 공개...\"모른다·기억 안 난다\" 260회",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218145",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-05T22:36:16+00:00",
+  "collected_at": "2026-12-06T00:36:28.954286+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "공개"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "c8965f9fc3a845c3",
+  "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+  "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-05T20:22:40+00:00",
+  "collected_at": "2026-12-06T00:36:28.954286+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "OpenAI",
+   "Anthropic"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
   "id": "a1f1ba25014fd4f5",
   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
