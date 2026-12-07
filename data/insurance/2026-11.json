@@ -1162,8 +1162,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -1232,8 +1232,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -1348,8 +1348,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -1436,8 +1436,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 33,
-  "cluster_sources": 33,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 1
  },
  {
@@ -1611,8 +1611,8 @@
    "금융위원회"
   ],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 33,
-  "cluster_sources": 33,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 2
  },
  {
@@ -1748,7 +1748,10 @@
    "ABL생명"
   ],
   "orgs": [],
-  "score_v2": 3
+  "score_v2": 3,
+  "cluster_id": "57cfaa9852cf86c0",
+  "cluster_size": 32,
+  "cluster_sources": 32
  },
  {
   "id": "a836ff871e3a836a",
@@ -1771,8 +1774,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -1846,8 +1849,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -1910,8 +1913,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 33,
-  "cluster_sources": 33,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 1
  },
  {
@@ -2160,7 +2163,10 @@
    "ABL생명"
   ],
   "orgs": [],
-  "score_v2": 3
+  "score_v2": 2,
+  "cluster_id": "ab44b7e44f9ebedd",
+  "cluster_size": 5,
+  "cluster_sources": 5
  },
  {
   "id": "d7112d9167906204",
@@ -2465,6 +2471,34 @@
   "score_v2": 2
  },
  {
+  "id": "ef05a3de533321d5",
+  "title": "흥국생명, 로빈과 ‘AI OCR’ 상용화 보험금 접수 자동화 시스템 상용화",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TSVJmR25RbGF0dWxFVVB3bXJYX0dEeDZVSGVsb3Q0czlPWTUxcWVJMDZkTDRCVlVrZDJKX0IzYzFDY0ZkOVg2Rjd0QUxEMFNONmZ0UHlSRV8yalNQOW1YUUpxa3pwUWs?oc=5",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-11-30T08:00:00+00:00",
+  "collected_at": "2026-12-07T00:41:57.228298+00:00",
+  "category": "생명보험",
+  "sub_categories": [
+   "사회·인구·기술 변화"
+  ],
+  "tags": [
+   "AI"
+  ],
+  "score": 2,
+  "feed_name": "손보사·중소·인터넷",
+  "relevant": true,
+  "companies": [
+   "흥국생명"
+  ],
+  "orgs": [],
+  "cluster_id": "ef05a3de533321d5",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 3,
+  "cluster_lead": true
+ },
+ {
   "id": "e00aa4fc5cda89da",
   "title": "증안펀드 자금 납입 30일 개시…금융권 규모 확대 추진",
   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02dzBUbDZMZUJvUzQ4SDVmVWdrdjBQZjloc05sd2hxVEs0dFFfME5qZzdrZmt5cGROdUE0ZGx6RmFnbkNLT0tOOTdicXBTQWxyamNsUDZvQWE2SnNvTDRXQ0hoZFlaZEF3dVZlSHBB?oc=5",
@@ -2481,8 +2515,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 33,
-  "cluster_sources": 33,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 1
  },
  {
@@ -2578,8 +2612,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 33,
-  "cluster_sources": 33,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 1
  },
  {
@@ -2719,8 +2753,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -2813,8 +2847,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -2861,8 +2895,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 33,
-  "cluster_sources": 33,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 1
  },
  {
@@ -2934,8 +2968,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 2
  },
  {
@@ -3004,6 +3038,31 @@
   "cluster_size": 34,
   "cluster_sources": 34,
   "score_v2": 4
+ },
+ {
+  "id": "fa928f5641d497fa",
+  "title": "현대해상 이석현 대표, ‘사람 살리는 금융’ 릴레이 캠페인 동참",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yNDUxeDk2T2dKQWMwQ0pfa0lwQU5DWkJ0MmpuZDFyOXpjTFM3clgxc0ZsTTdvSTE5NWdJUWtVWDFFdDhaT05HUnlmeVVxNV9WaGUyUlhMTGNLQXlDRnR6Rk1aOWY0bV9mQkZ2ZGFn?oc=5",
+  "source": "S저널",
+  "source_type": "media",
+  "published_at": "2026-11-30T07:08:39+00:00",
+  "collected_at": "2026-12-07T00:41:57.228298+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "손보사·현대해상",
+  "relevant": false,
+  "companies": [
+   "현대해상"
+  ],
+  "orgs": [],
+  "cluster_id": "0b47a8be0d913aff",
+  "cluster_size": 60,
+  "cluster_sources": 60,
+  "score_v2": 1
  },
  {
   "id": "7443e39b1c89ee08",
@@ -3118,8 +3177,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 33,
-  "cluster_sources": 33,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 2
  },
  {
@@ -3198,8 +3257,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 33,
-  "cluster_sources": 33,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 1
  },
  {
@@ -3223,8 +3282,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -3590,8 +3649,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 33,
-  "cluster_sources": 33,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 1
  },
  {
@@ -3731,8 +3790,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -4177,8 +4236,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 33,
-  "cluster_sources": 33,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 2
  },
  {
@@ -4202,8 +4261,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -4350,8 +4409,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -4396,8 +4455,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 33,
-  "cluster_sources": 33,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 2
  },
  {
@@ -4421,8 +4480,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -4470,8 +4529,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -4495,8 +4554,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -4543,8 +4602,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 2
  },
  {
@@ -4626,8 +4685,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -4675,8 +4734,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 33,
-  "cluster_sources": 33,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 1
  },
  {
@@ -4997,8 +5056,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 33,
-  "cluster_sources": 33,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 2
  },
  {
@@ -5401,8 +5460,8 @@
    "금융위원회"
   ],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 33,
-  "cluster_sources": 33,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 2
  },
  {
@@ -5425,8 +5484,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 33,
-  "cluster_sources": 33,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 2
  },
  {
@@ -5446,8 +5505,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 33,
-  "cluster_sources": 33,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 1
  },
  {
@@ -5520,8 +5579,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -5548,6 +5607,24 @@
   "cluster_size": 46,
   "cluster_sources": 46,
   "score_v2": 5
+ },
+ {
+  "id": "fece85995d6c7b16",
+  "title": "[포토] 고속도로휴게소 노동자들 ‘고용대책 마련 촉구’",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jNjlmQnNiUkVZZzhqaU5IdGgxeXhjV3M0TWZjOV9HUTdLaTlZNFRXNHV1MDVHMnM1Smt2YTBxOGRyWVp6cWM5cWhpOUZ1N3lGUnNDZ05PZ1c4OGNrVGlUQTFSRFY?oc=5",
+  "source": "일요시사",
+  "source_type": "media",
+  "published_at": "2026-11-30T03:40:03+00:00",
+  "collected_at": "2026-12-07T00:41:57.228298+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·메리츠·한화",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
  },
  {
   "id": "9fffb002d0ac2980",
@@ -5662,8 +5739,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 33,
-  "cluster_sources": 33,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 2
  },
  {
@@ -5709,8 +5786,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 33,
-  "cluster_sources": 33,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 1
  },
  {
@@ -5730,8 +5807,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 33,
-  "cluster_sources": 33,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 1
  },
  {
@@ -5753,8 +5830,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 2
  },
  {
@@ -5801,8 +5878,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -6547,8 +6624,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 33,
-  "cluster_sources": 33,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 1
  },
  {
@@ -6568,8 +6645,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 33,
-  "cluster_sources": 33,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 1
  },
  {
@@ -6667,8 +6744,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -6752,8 +6829,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -6873,8 +6950,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 33,
-  "cluster_sources": 33,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 2
  },
  {
@@ -6898,8 +6975,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -6941,8 +7018,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 33,
-  "cluster_sources": 33,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 2
  },
  {
@@ -7012,6 +7089,27 @@
   "score_v2": 5
  },
  {
+  "id": "6259e2dfaae7d5c7",
+  "title": "증안펀드, 오늘부터 자금 납입…규모도 추가 확대키로 [종합]",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JWFBDTmI5ZXdhMFR4ZjA5S1dEVWJzbHpKMnZSeDdBV1ZpbXVzUTI4SDltRDZzdXJkRTEwS0dlbl9TaktHYlBKZ3I4NjZQQ1UzMnNNbjZ6dHAyQQ?oc=5",
+  "source": "한국경제",
+  "source_type": "media",
+  "published_at": "2026-11-30T02:24:40+00:00",
+  "collected_at": "2026-12-07T00:41:57.228298+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "기관·생명보험협회",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "b032de3bf2107118",
+  "cluster_size": 34,
+  "cluster_sources": 34,
+  "score_v2": 1
+ },
+ {
   "id": "f0cec635e9edeac1",
   "title": "유튜브서 보험 상담 유도…보험대리점·설계사 무더기 제재",
   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpMnJKNnRDbzZuWW1laWt1MHZQZEhObWFsYnVEVWUwZklOZ2dxV25zdDFhSVkzY3JMWTgyc1lvWldibXF6ZkFxVl9yaUticjNPdmVF0gFYQVVfeXFMTUVzaEhEMl9CWUl4ZG9UZmZqNjFGREViQ2VROTNCQk44UGdxQTJLLWFlOFJ0QUwwdWh3TnQ2TUNFalUxTFdkRGNLdExHZDBNa2ZzQWY5cThnRA?oc=5",
@@ -7055,8 +7153,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 33,
-  "cluster_sources": 33,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 1
  },
  {
@@ -7078,8 +7176,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 33,
-  "cluster_sources": 33,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 2
  },
  {
@@ -7157,8 +7255,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 2
  },
  {
@@ -7182,8 +7280,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -7229,6 +7327,24 @@
   "score_v2": 2
  },
  {
+  "id": "0f2be735defc79ed",
+  "title": "역주행 1위 60년 전으로...",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2eW9qUTNuTk5NaGxJTzZrMkMtN2g4YXl3Tzh1V2Q2dC1tMmRZYnA4TFJkTUVwa1hDNWpUcVpraXAtTDlGR0ZzQml4RFk1YW5PZjBQR201Wi1kNFJCWHJYc1RzQkE?oc=5",
+  "source": "일요시사",
+  "source_type": "media",
+  "published_at": "2026-11-30T02:17:50+00:00",
+  "collected_at": "2026-12-07T00:41:57.228298+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·메리츠·한화",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
   "id": "abd4a0fd1df0b9cc",
   "title": "이석현 현대해상 대표, ‘사람 살리는 금융’ 캠페인 동참",
   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GdFJFVG1Sb0lBOW9LQkVLUU5yRVdibjg3b1ZQczZJUVdVUHdIc1JLLXFqRFlpUmdCSFB2ZUZ5SFVoRHhhZVB0NU1jWmdvNXNBVWZVSnE5V2lGQ0JhNmpVWjN6TXBTX3ZnclZwS29jb19OVVU?oc=5",
@@ -7249,8 +7365,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -7300,8 +7416,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 2
  },
  {
@@ -7756,8 +7872,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -7850,8 +7966,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -7875,8 +7991,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -7969,8 +8085,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -8172,8 +8288,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -8331,8 +8447,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -8496,8 +8612,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -8539,8 +8655,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -8590,8 +8706,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 2
  },
  {
@@ -8638,8 +8754,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -8709,8 +8825,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -8754,8 +8870,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -8845,8 +8961,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -9013,8 +9129,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 2
  },
  {
@@ -9188,8 +9304,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -9348,8 +9464,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -9653,8 +9769,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -10257,8 +10373,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -10329,8 +10445,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -10354,8 +10470,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -10425,8 +10541,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -10450,8 +10566,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -10519,8 +10635,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 2
  },
  {
@@ -10544,8 +10660,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -10664,8 +10780,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -10737,8 +10853,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -10787,8 +10903,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 2
  },
  {
@@ -10862,8 +10978,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -10885,8 +11001,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 2,
   "cluster_lead": true
  },
@@ -10911,8 +11027,8 @@
   ],
   "orgs": [],
   "cluster_id": "0b47a8be0d913aff",
-  "cluster_size": 59,
-  "cluster_sources": 59,
+  "cluster_size": 60,
+  "cluster_sources": 60,
   "score_v2": 1
  },
  {
@@ -11040,8 +11156,8 @@
   ],
   "orgs": [],
   "cluster_id": "628e85727421db7a",
-  "cluster_size": 16,
-  "cluster_sources": 16,
+  "cluster_size": 18,
+  "cluster_sources": 18,
   "score_v2": 4
  },
  {
@@ -11760,8 +11876,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "b032de3bf2107118",
-  "cluster_size": 33,
-  "cluster_sources": 33,
+  "cluster_size": 34,
+  "cluster_sources": 34,
   "score_v2": 1
  },
  {
@@ -14685,8 +14801,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "ab44b7e44f9ebedd",
-  "cluster_size": 4,
-  "cluster_sources": 4,
+  "cluster_size": 5,
+  "cluster_sources": 5,
   "score_v2": 2,
   "cluster_lead": true
  },
@@ -15009,8 +15125,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "ab44b7e44f9ebedd",
-  "cluster_size": 4,
-  "cluster_sources": 4,
+  "cluster_size": 5,
+  "cluster_sources": 5,
   "score_v2": 2
  },
  {
@@ -15032,8 +15148,8 @@
   "companies": [],
   "orgs": [],
   "cluster_id": "ab44b7e44f9ebedd",
-  "cluster_size": 4,
-  "cluster_sources": 4,
+  "cluster_size": 5,
+  "cluster_sources": 5,
   "score_v2": 2
  },
  {
@@ -15116,8 +15232,8 @@
   ],
   "orgs": [],
   "cluster_id": "628e85727421db7a",
-  "cluster_size": 16,
-  "cluster_sources": 16,
+  "cluster_size": 18,
+  "cluster_sources": 18,
   "score_v2": 4
  },
  {
@@ -20123,8 +20239,8 @@
   "orgs": [],
   "score_v2": 3,
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31
+  "cluster_size": 32,
+  "cluster_sources": 32
  },
  {
   "id": "8cece09f7e7baaeb",
@@ -21782,8 +21898,8 @@
   "orgs": [],
   "score_v2": 3,
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31
+  "cluster_size": 32,
+  "cluster_sources": 32
  },
  {
   "id": "158c572142309ae0",
@@ -26908,8 +27024,8 @@
   ],
   "orgs": [],
   "cluster_id": "628e85727421db7a",
-  "cluster_size": 16,
-  "cluster_sources": 16,
+  "cluster_size": 18,
+  "cluster_sources": 18,
   "score_v2": 4
  },
  {
@@ -31202,8 +31318,8 @@
   ],
   "orgs": [],
   "cluster_id": "628e85727421db7a",
-  "cluster_size": 16,
-  "cluster_sources": 16,
+  "cluster_size": 18,
+  "cluster_sources": 18,
   "score_v2": 2
  },
  {
@@ -31840,8 +31956,8 @@
   ],
   "orgs": [],
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31,
+  "cluster_size": 32,
+  "cluster_sources": 32,
   "score_v2": 3
  },
  {
@@ -32741,8 +32857,8 @@
   ],
   "orgs": [],
   "cluster_id": "628e85727421db7a",
-  "cluster_size": 16,
-  "cluster_sources": 16,
+  "cluster_size": 18,
+  "cluster_sources": 18,
   "score_v2": 4
  },
  {
@@ -33094,8 +33210,8 @@
   ],
   "orgs": [],
   "cluster_id": "628e85727421db7a",
-  "cluster_size": 16,
-  "cluster_sources": 16,
+  "cluster_size": 18,
+  "cluster_sources": 18,
   "score_v2": 4
  },
  {
@@ -33252,8 +33368,8 @@
   "orgs": [],
   "score_v2": 2,
   "cluster_id": "ab44b7e44f9ebedd",
-  "cluster_size": 4,
-  "cluster_sources": 4
+  "cluster_size": 5,
+  "cluster_sources": 5
  },
  {
   "id": "0cbc87f3324cd6eb",
@@ -34487,8 +34603,8 @@
   ],
   "orgs": [],
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31,
+  "cluster_size": 32,
+  "cluster_sources": 32,
   "score_v2": 3
  },
  {
@@ -34765,8 +34881,8 @@
   ],
   "orgs": [],
   "cluster_id": "628e85727421db7a",
-  "cluster_size": 16,
-  "cluster_sources": 16,
+  "cluster_size": 18,
+  "cluster_sources": 18,
   "score_v2": 4
  },
  {
@@ -35209,8 +35325,8 @@
   ],
   "orgs": [],
   "cluster_id": "628e85727421db7a",
-  "cluster_size": 16,
-  "cluster_sources": 16,
+  "cluster_size": 18,
+  "cluster_sources": 18,
   "score_v2": 4
  },
  {
@@ -35433,8 +35549,8 @@
   ],
   "orgs": [],
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31,
+  "cluster_size": 32,
+  "cluster_sources": 32,
   "score_v2": 3
  },
  {
@@ -36028,8 +36144,8 @@
   ],
   "orgs": [],
   "cluster_id": "628e85727421db7a",
-  "cluster_size": 16,
-  "cluster_sources": 16,
+  "cluster_size": 18,
+  "cluster_sources": 18,
   "score_v2": 4
  },
  {
@@ -38205,8 +38321,8 @@
   ],
   "orgs": [],
   "cluster_id": "628e85727421db7a",
-  "cluster_size": 16,
-  "cluster_sources": 16,
+  "cluster_size": 18,
+  "cluster_sources": 18,
   "score_v2": 4
  },
  {
@@ -38962,8 +39078,8 @@
   ],
   "orgs": [],
   "cluster_id": "628e85727421db7a",
-  "cluster_size": 16,
-  "cluster_sources": 16,
+  "cluster_size": 18,
+  "cluster_sources": 18,
   "score_v2": 4
  },
  {
@@ -39464,8 +39580,8 @@
   ],
   "orgs": [],
   "cluster_id": "628e85727421db7a",
-  "cluster_size": 16,
-  "cluster_sources": 16,
+  "cluster_size": 18,
+  "cluster_sources": 18,
   "score_v2": 4
  },
  {
@@ -39624,8 +39740,8 @@
   ],
   "orgs": [],
   "cluster_id": "628e85727421db7a",
-  "cluster_size": 16,
-  "cluster_sources": 16,
+  "cluster_size": 18,
+  "cluster_sources": 18,
   "score_v2": 4
  },
  {
@@ -39783,8 +39899,8 @@
   ],
   "orgs": [],
   "cluster_id": "628e85727421db7a",
-  "cluster_size": 16,
-  "cluster_sources": 16,
+  "cluster_size": 18,
+  "cluster_sources": 18,
   "score_v2": 4
  },
  {
@@ -40049,8 +40165,8 @@
   ],
   "orgs": [],
   "cluster_id": "628e85727421db7a",
-  "cluster_size": 16,
-  "cluster_sources": 16,
+  "cluster_size": 18,
+  "cluster_sources": 18,
   "score_v2": 4
  },
  {
@@ -40319,8 +40435,8 @@
   ],
   "orgs": [],
   "cluster_id": "628e85727421db7a",
-  "cluster_size": 16,
-  "cluster_sources": 16,
+  "cluster_size": 18,
+  "cluster_sources": 18,
   "score_v2": 4,
   "cluster_lead": true
  },
@@ -43203,8 +43319,8 @@
   ],
   "orgs": [],
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31,
+  "cluster_size": 32,
+  "cluster_sources": 32,
   "score_v2": 3
  },
  {
@@ -44771,8 +44887,8 @@
   ],
   "orgs": [],
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31,
+  "cluster_size": 32,
+  "cluster_sources": 32,
   "score_v2": 3
  },
  {
@@ -47731,8 +47847,8 @@
   ],
   "orgs": [],
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31,
+  "cluster_size": 32,
+  "cluster_sources": 32,
   "score_v2": 3
  },
  {
@@ -47903,8 +48019,8 @@
   ],
   "orgs": [],
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31,
+  "cluster_size": 32,
+  "cluster_sources": 32,
   "score_v2": 3
  },
  {
@@ -48635,8 +48751,8 @@
   ],
   "orgs": [],
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31,
+  "cluster_size": 32,
+  "cluster_sources": 32,
   "score_v2": 3
  },
  {
@@ -49065,8 +49181,8 @@
   ],
   "orgs": [],
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31,
+  "cluster_size": 32,
+  "cluster_sources": 32,
   "score_v2": 3
  },
  {
@@ -49267,8 +49383,8 @@
   ],
   "orgs": [],
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31,
+  "cluster_size": 32,
+  "cluster_sources": 32,
   "score_v2": 3
  },
  {
@@ -49404,8 +49520,8 @@
   ],
   "orgs": [],
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31,
+  "cluster_size": 32,
+  "cluster_sources": 32,
   "score_v2": 3
  },
  {
@@ -49720,8 +49836,8 @@
   ],
   "orgs": [],
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31,
+  "cluster_size": 32,
+  "cluster_sources": 32,
   "score_v2": 3
  },
  {
@@ -49926,8 +50042,8 @@
   ],
   "orgs": [],
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31,
+  "cluster_size": 32,
+  "cluster_sources": 32,
   "score_v2": 3
  },
  {
@@ -50452,8 +50568,8 @@
   ],
   "orgs": [],
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31,
+  "cluster_size": 32,
+  "cluster_sources": 32,
   "score_v2": 3
  },
  {
@@ -51501,8 +51617,8 @@
   ],
   "orgs": [],
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31,
+  "cluster_size": 32,
+  "cluster_sources": 32,
   "score_v2": 3
  },
  {
@@ -51675,8 +51791,8 @@
   ],
   "orgs": [],
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31,
+  "cluster_size": 32,
+  "cluster_sources": 32,
   "score_v2": 3
  },
  {
@@ -52438,8 +52554,8 @@
   ],
   "orgs": [],
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31,
+  "cluster_size": 32,
+  "cluster_sources": 32,
   "score_v2": 2
  },
  {
@@ -52491,8 +52607,8 @@
   ],
   "orgs": [],
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31,
+  "cluster_size": 32,
+  "cluster_sources": 32,
   "score_v2": 3
  },
  {
@@ -53134,8 +53250,8 @@
   ],
   "orgs": [],
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31,
+  "cluster_size": 32,
+  "cluster_sources": 32,
   "score_v2": 3
  },
  {
@@ -53254,8 +53370,8 @@
   ],
   "orgs": [],
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31,
+  "cluster_size": 32,
+  "cluster_sources": 32,
   "score_v2": 3
  },
  {
@@ -53490,8 +53606,8 @@
   ],
   "orgs": [],
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31,
+  "cluster_size": 32,
+  "cluster_sources": 32,
   "score_v2": 3
  },
  {
@@ -53773,8 +53889,8 @@
   ],
   "orgs": [],
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31,
+  "cluster_size": 32,
+  "cluster_sources": 32,
   "score_v2": 3
  },
  {
@@ -54167,8 +54283,8 @@
   ],
   "orgs": [],
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31,
+  "cluster_size": 32,
+  "cluster_sources": 32,
   "score_v2": 3
  },
  {
@@ -54243,8 +54359,8 @@
   ],
   "orgs": [],
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31,
+  "cluster_size": 32,
+  "cluster_sources": 32,
   "score_v2": 3
  },
  {
@@ -54542,8 +54658,8 @@
   ],
   "orgs": [],
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31,
+  "cluster_size": 32,
+  "cluster_sources": 32,
   "score_v2": 3
  },
  {
@@ -55061,8 +55177,8 @@
   ],
   "orgs": [],
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31,
+  "cluster_size": 32,
+  "cluster_sources": 32,
   "score_v2": 1
  },
  {
@@ -55135,8 +55251,8 @@
   ],
   "orgs": [],
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31,
+  "cluster_size": 32,
+  "cluster_sources": 32,
   "score_v2": 3,
   "cluster_lead": true
  },
@@ -55563,8 +55679,8 @@
   ],
   "orgs": [],
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31,
+  "cluster_size": 32,
+  "cluster_sources": 32,
   "score_v2": 3
  },
  {
@@ -81623,8 +81739,8 @@
   "orgs": [],
   "score_v2": 3,
   "cluster_id": "57cfaa9852cf86c0",
-  "cluster_size": 31,
-  "cluster_sources": 31
+  "cluster_size": 32,
+  "cluster_sources": 32
  },
  {
   "id": "5f3f37377110ec16",
