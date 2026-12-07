@@ -1,5 +1,114 @@
 [
  {
+  "id": "e204c36c4c965639",
+  "title": "[AI리더의 서가] 이것이 멀티 에이전트다",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218087",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-07T00:00:00+00:00",
+  "collected_at": "2026-12-07T00:41:56.398963+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "6a2c95c7e0a38cf9",
+  "title": "레이저로 반도체에 뇌의 기억 기능 새긴다…KAIST, 뉴런·시냅스 통합 AI 반도체 기술 개발",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43062",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-06T23:19:32+00:00",
+  "collected_at": "2026-12-07T00:41:56.398963+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "업계·투자 동향"
+  ],
+  "tags": [
+   "반도체",
+   "기능"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "ada9c56cad5a09a2",
+  "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+  "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-06T21:42:49+00:00",
+  "collected_at": "2026-12-07T00:41:56.398963+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [
+   "모델·제품 출시",
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "valuation",
+   "startup",
+   "coding",
+   "app"
+  ],
+  "score": 3,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "a8642312561aa063",
+  "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+  "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-06T21:03:40+00:00",
+  "collected_at": "2026-12-07T00:41:56.398963+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "senate"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "506897dade422ccd",
+  "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+  "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-06T20:29:22+00:00",
+  "collected_at": "2026-12-07T00:41:56.398963+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
   "id": "4a2e47593504bf01",
   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
