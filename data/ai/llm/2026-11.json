@@ -8051,6 +8051,18 @@
    "scored_at": "2026-12-01T04:34:25Z"
   }
  ],
+ "edaed740a3692733": [
+  {
+   "model": "exaone3.5:7.8b",
+   "model_digest": "c7c4e3d1ca22fe9225f18b35eb719f67e2ca96a42e7fd17294a45b83ba8fbf03",
+   "ollama_version": "0.40.16",
+   "prompt_version": "v1-e2ev",
+   "provisional": false,
+   "score_ev": 3.996,
+   "score_int": 4,
+   "scored_at": "2026-12-07T03:38:58Z"
+  }
+ ],
  "ee0830f2a07c509b": [
   {
    "model": "exaone3.5:7.8b",
