@@ -1487,6 +1487,18 @@
    "scored_at": "2026-11-27T03:18:38Z"
   }
  ],
+ "07e2aced82fc57ee": [
+  {
+   "model": "exaone3.5:7.8b",
+   "model_digest": "c7c4e3d1ca22fe9225f18b35eb719f67e2ca96a42e7fd17294a45b83ba8fbf03",
+   "ollama_version": "0.40.16",
+   "prompt_version": "v1-e2ev",
+   "provisional": false,
+   "score_ev": 2.987,
+   "score_int": 3,
+   "scored_at": "2026-12-07T08:39:38Z"
+  }
+ ],
  "07e5b1e87a792110": [
   {
    "model": "exaone3.5:7.8b",
@@ -1713,6 +1725,18 @@
    "score_ev": 4.019,
    "score_int": 4,
    "scored_at": "2026-11-17T07:54:02Z"
+  }
+ ],
+ "08c34f39750cbde2": [
+  {
+   "model": "exaone3.5:7.8b",
+   "model_digest": "c7c4e3d1ca22fe9225f18b35eb719f67e2ca96a42e7fd17294a45b83ba8fbf03",
+   "ollama_version": "0.40.16",
+   "prompt_version": "v1-e2ev",
+   "provisional": false,
+   "score_ev": 2.136,
+   "score_int": 2,
+   "scored_at": "2026-12-07T08:39:44Z"
   }
  ],
  "08c9df67fb0e8fa3": [
@@ -2229,6 +2253,18 @@
    "score_ev": 3.999,
    "score_int": 4,
    "scored_at": "2026-11-27T03:19:00Z"
+  }
+ ],
+ "0b12e507092d6681": [
+  {
+   "model": "exaone3.5:7.8b",
+   "model_digest": "c7c4e3d1ca22fe9225f18b35eb719f67e2ca96a42e7fd17294a45b83ba8fbf03",
+   "ollama_version": "0.40.16",
+   "prompt_version": "v1-e2ev",
+   "provisional": false,
+   "score_ev": 1.88,
+   "score_int": 2,
+   "scored_at": "2026-12-07T08:39:56Z"
   }
  ],
  "0b13eb28cb1f17b3": [
@@ -5121,6 +5157,18 @@
    "score_ev": 2.954,
    "score_int": 3,
    "scored_at": "2026-11-26T06:05:56Z"
+  }
+ ],
+ "19547f3c571b1404": [
+  {
+   "model": "exaone3.5:7.8b",
+   "model_digest": "c7c4e3d1ca22fe9225f18b35eb719f67e2ca96a42e7fd17294a45b83ba8fbf03",
+   "ollama_version": "0.40.16",
+   "prompt_version": "v1-e2ev",
+   "provisional": false,
+   "score_ev": 3.043,
+   "score_int": 3,
+   "scored_at": "2026-12-07T08:40:52Z"
   }
  ],
  "195c91d7abbafe7f": [
@@ -13307,6 +13355,18 @@
    "scored_at": "2026-11-25T02:59:13Z"
   }
  ],
+ "451b9136d4bc94f6": [
+  {
+   "model": "exaone3.5:7.8b",
+   "model_digest": "c7c4e3d1ca22fe9225f18b35eb719f67e2ca96a42e7fd17294a45b83ba8fbf03",
+   "ollama_version": "0.40.16",
+   "prompt_version": "v1-e2ev",
+   "provisional": false,
+   "score_ev": 3.572,
+   "score_int": 4,
+   "scored_at": "2026-12-07T08:43:19Z"
+  }
+ ],
  "452b1cb4f7ca44bd": [
   {
    "model": "exaone3.5:7.8b",
@@ -16269,6 +16329,18 @@
    "score_ev": 3.676,
    "score_int": 4,
    "scored_at": "2026-11-19T05:11:03Z"
+  }
+ ],
+ "53e2b6cd1fb894f8": [
+  {
+   "model": "exaone3.5:7.8b",
+   "model_digest": "c7c4e3d1ca22fe9225f18b35eb719f67e2ca96a42e7fd17294a45b83ba8fbf03",
+   "ollama_version": "0.40.16",
+   "prompt_version": "v1-e2ev",
+   "provisional": false,
+   "score_ev": 3.448,
+   "score_int": 3,
+   "scored_at": "2026-12-07T08:44:32Z"
   }
  ],
  "5403bc293990fffa": [
@@ -21227,6 +21299,18 @@
    "scored_at": "2026-11-27T03:26:15Z"
   }
  ],
+ "6f02278456b0742b": [
+  {
+   "model": "exaone3.5:7.8b",
+   "model_digest": "c7c4e3d1ca22fe9225f18b35eb719f67e2ca96a42e7fd17294a45b83ba8fbf03",
+   "ollama_version": "0.40.16",
+   "prompt_version": "v1-e2ev",
+   "provisional": false,
+   "score_ev": 2.879,
+   "score_int": 3,
+   "scored_at": "2026-12-07T08:46:34Z"
+  }
+ ],
  "6f1db68ec2b88ffb": [
   {
    "model": "exaone3.5:7.8b",
@@ -21717,6 +21801,18 @@
    "score_ev": 2.741,
    "score_int": 3,
    "scored_at": "2026-11-17T08:01:44Z"
+  }
+ ],
+ "720fdbedf3bbb5d9": [
+  {
+   "model": "exaone3.5:7.8b",
+   "model_digest": "c7c4e3d1ca22fe9225f18b35eb719f67e2ca96a42e7fd17294a45b83ba8fbf03",
+   "ollama_version": "0.40.16",
+   "prompt_version": "v1-e2ev",
+   "provisional": false,
+   "score_ev": 3.998,
+   "score_int": 4,
+   "scored_at": "2026-12-07T08:46:49Z"
   }
  ],
  "7219d94e0725b3d3": [
