@@ -1,9 +1,9 @@
 {
  "last_run": {
-  "started_at": "2026-12-07T12:10:25.671565+00:00",
-  "finished_at": "2026-12-07T12:10:28.949447+00:00",
-  "candidates": 294,
-  "added": 43,
+  "started_at": "2026-12-08T00:04:01.537308+00:00",
+  "finished_at": "2026-12-08T00:04:04.895333+00:00",
+  "candidates": 302,
+  "added": 26,
   "failed": [],
   "noted": [],
   "blocked": {}
@@ -11,8 +11,8 @@
  "sources": {
   "OpenAI News": {
    "ok": true,
-   "last_run_at": "2026-12-07T12:10:25.671565+00:00",
-   "last_success_at": "2026-12-07T12:10:25.671565+00:00",
+   "last_run_at": "2026-12-08T00:04:01.537308+00:00",
+   "last_success_at": "2026-12-08T00:04:01.537308+00:00",
    "consecutive_failures": 0,
    "entries": 1447,
    "kept": 79,
@@ -33,8 +33,8 @@
   },
   "Google DeepMind": {
    "ok": true,
-   "last_run_at": "2026-12-07T12:10:25.671565+00:00",
-   "last_success_at": "2026-12-07T12:10:25.671565+00:00",
+   "last_run_at": "2026-12-08T00:04:01.537308+00:00",
+   "last_success_at": "2026-12-08T00:04:01.537308+00:00",
    "consecutive_failures": 0,
    "entries": 100,
    "kept": 13,
@@ -55,20 +55,20 @@
   },
   "Hugging Face Blog": {
    "ok": true,
-   "last_run_at": "2026-12-07T12:10:25.671565+00:00",
-   "last_success_at": "2026-12-07T12:10:25.671565+00:00",
+   "last_run_at": "2026-12-08T00:04:01.537308+00:00",
+   "last_success_at": "2026-12-08T00:04:01.537308+00:00",
    "consecutive_failures": 0,
-   "entries": 928,
-   "kept": 31,
+   "entries": 929,
+   "kept": 32,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "too_old": 69
+    "too_old": 68
    },
    "filtered": [],
-   "oldest": "2026-07-23T00:00:00+00:00",
-   "newest": "2026-12-04T15:30:06+00:00",
+   "oldest": "2026-07-27T00:00:00+00:00",
+   "newest": "2026-12-07T00:00:00+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -77,17 +77,18 @@
   },
   "NVIDIA Blog": {
    "ok": true,
-   "last_run_at": "2026-12-07T12:10:25.671565+00:00",
-   "last_success_at": "2026-12-07T12:10:25.671565+00:00",
+   "last_run_at": "2026-12-08T00:04:01.537308+00:00",
+   "last_success_at": "2026-12-08T00:04:01.537308+00:00",
    "consecutive_failures": 0,
    "entries": 18,
    "kept": 18,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 11
+    "low_relevance": 10
    },
    "filtered": [
+    "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
     "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
     "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
     "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
@@ -96,11 +97,10 @@
     "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
     "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
     "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-    "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
-    "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks"
+    "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers"
    ],
-   "oldest": "2026-12-01T10:00:02+00:00",
-   "newest": "2026-12-03T23:53:06+00:00",
+   "oldest": "2026-12-01T10:00:05+00:00",
+   "newest": "2026-12-07T23:05:46+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -109,30 +109,29 @@
   },
   "TechCrunch AI": {
    "ok": true,
-   "last_run_at": "2026-12-07T12:10:25.671565+00:00",
-   "last_success_at": "2026-12-07T12:10:25.671565+00:00",
+   "last_run_at": "2026-12-08T00:04:01.537308+00:00",
+   "last_success_at": "2026-12-08T00:04:01.537308+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 12
+    "low_relevance": 9
    },
    "filtered": [
-    "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+    "Tesla, SpaceX call off merger over disagreements on valuation",
+    "Cohere updates its open source transcription model, launches a nano version",
+    "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+    "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
     "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
     "Jensen Huang does not recall",
     "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
     "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-    "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-    "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-    "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-    "Vibe-coding startups look to advertising for growth, but spam risks loom",
-    "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling"
+    "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger"
    ],
-   "oldest": "2026-12-03T16:40:08+00:00",
-   "newest": "2026-12-06T21:42:49+00:00",
+   "oldest": "2026-12-04T13:00:00+00:00",
+   "newest": "2026-12-07T23:21:34+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -141,8 +140,8 @@
   },
   "Ars Technica AI": {
    "ok": true,
-   "last_run_at": "2026-12-07T12:10:25.671565+00:00",
-   "last_success_at": "2026-12-07T12:10:25.671565+00:00",
+   "last_run_at": "2026-12-08T00:04:01.537308+00:00",
+   "last_success_at": "2026-12-08T00:04:01.537308+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
@@ -152,16 +151,16 @@
     "low_relevance": 7
    },
    "filtered": [
+    "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
     "Robo-soldier startup imploding after co-founder firing, missed payrolls",
     "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
     "Ars Live recap: Don’t expect military attacks on data centers to stop",
     "What's going on with the Riemann hypothesis?",
     "Amazon drone crashes on garage after delivering shampoo, draws FAA probe",
-    "How Trump and Silicon Valley forced Nvidia to take Jensen Huang back",
-    "Jensen Huang reinstated as Nvidia CEO, board chair"
+    "How Trump and Silicon Valley forced Nvidia to take Jensen Huang back"
    ],
-   "oldest": "2026-11-23T15:46:18+00:00",
-   "newest": "2026-12-04T20:37:49+00:00",
+   "oldest": "2026-11-24T14:56:50+00:00",
+   "newest": "2026-12-07T19:02:43+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -170,30 +169,30 @@
   },
   "AI타임스": {
    "ok": true,
-   "last_run_at": "2026-12-07T12:10:25.671565+00:00",
-   "last_success_at": "2026-12-07T12:10:25.671565+00:00",
+   "last_run_at": "2026-12-08T00:04:01.537308+00:00",
+   "last_success_at": "2026-12-08T00:04:01.537308+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 11
+    "low_relevance": 10
    },
    "filtered": [
     "아마존 ‘크로노스-3’ 공개…휴일·개점 일정도 수요 예측에 반영",
     "LG엔솔, 랜섬웨어 의심 공격에 글로벌 생산 차질…LG CNS 비상",
+    "광양경자청, 일본 투자유치 활동 전개",
     "SK하이닉스·TSMC, 엔비디아 의존도 낮춘다…매출 20% 집중 부담",
     "크래프톤, ‘뉴립스 2026’서 구두발표 포함 9편 논문 선정",
     "비드래프트, 모델 재학습 없이 한국어 평가 점수 4~6배 높여",
     "브라질 수상태양광 부유체 5년 사용 후 내구성 저하…침수 시설서 내부 균열 발견",
     "덴마크 대규모 태양광단지 지정 추진…연간 최대 757GWh 발전 전망",
     "KT, 임원 25% 줄이고 AX 조직 재편…\"젊은 리더·실행 중심 확실 성장\"",
-    "EU 인버터 규제에 태양광·ESS 시스템 비용 최대 10% 상승 전망",
-    "젠슨 황 의회 조사 녹취록 공개...\"모른다·기억 안 난다\" 260회"
+    "EU 인버터 규제에 태양광·ESS 시스템 비용 최대 10% 상승 전망"
    ],
-   "oldest": "2026-12-05T08:49:01+00:00",
-   "newest": "2026-12-07T08:55:00+00:00",
+   "oldest": "2026-12-05T23:06:58+00:00",
+   "newest": "2026-12-07T22:11:03+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -202,8 +201,8 @@
   },
   "인공지능신문": {
    "ok": true,
-   "last_run_at": "2026-12-07T12:10:25.671565+00:00",
-   "last_success_at": "2026-12-07T12:10:25.671565+00:00",
+   "last_run_at": "2026-12-08T00:04:01.537308+00:00",
+   "last_success_at": "2026-12-08T00:04:01.537308+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
@@ -216,8 +215,8 @@
     "사회적가치연구원, 텐센트 서밋서 한국형 사회적 가치 보상 모델 공유",
     "KT, 2027년 조직개편 및 임원인사 단행...통신 본업 경쟁력 강화·AX 성과 창출에 역량 집중"
    ],
-   "oldest": "2026-12-03T07:47:19+00:00",
-   "newest": "2026-12-07T09:17:40+00:00",
+   "oldest": "2026-12-03T08:43:14+00:00",
+   "newest": "2026-12-07T23:54:38+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -226,11 +225,11 @@
   },
   "Anthropic 공식(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-07T12:10:25.671565+00:00",
-   "last_success_at": "2026-12-07T12:10:25.671565+00:00",
+   "last_run_at": "2026-12-08T00:04:01.537308+00:00",
+   "last_success_at": "2026-12-08T00:04:01.537308+00:00",
    "consecutive_failures": 0,
-   "entries": 14,
-   "kept": 10,
+   "entries": 15,
+   "kept": 11,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
@@ -243,8 +242,8 @@
     "[노이즈 제목] - Anthropic",
     "[노이즈 제목] - Anthropic"
    ],
-   "oldest": "2026-11-30T17:22:46+00:00",
-   "newest": "2026-12-07T08:28:37+00:00",
+   "oldest": "2026-12-02T08:00:00+00:00",
+   "newest": "2026-12-07T22:12:38+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -253,21 +252,22 @@
   },
   "Meta AI(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-07T12:10:25.671565+00:00",
-   "last_success_at": "2026-12-07T12:10:25.671565+00:00",
+   "last_run_at": "2026-12-08T00:04:01.537308+00:00",
+   "last_success_at": "2026-12-08T00:04:01.537308+00:00",
    "consecutive_failures": 0,
-   "entries": 3,
-   "kept": 3,
+   "entries": 9,
+   "kept": 9,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 1
+    "low_relevance": 2
    },
    "filtered": [
+    "Mini-Frontier-Lab Benchmark: What the Results Mean",
     "What's worth building now?"
    ],
    "oldest": "2026-12-05T04:22:27+00:00",
-   "newest": "2026-12-07T07:57:52+00:00",
+   "newest": "2026-12-07T21:48:33+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
