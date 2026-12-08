@@ -1,5 +1,591 @@
 [
  {
+  "id": "7ab88a8d0f36c017",
+  "title": "메타, 소형 모델 '뮤즈 엠버 1.1' 출시…성능 높이고 작업 비용 절반으로",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218236",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-08T21:24:59+00:00",
+  "collected_at": "2026-12-08T22:05:30.348384+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "출시",
+   "모델"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "d13c0aadbe3a3327",
+  "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5",
+  "source": "Anthropic",
+  "source_type": "press",
+  "published_at": "2026-12-08T21:20:34+00:00",
+  "collected_at": "2026-12-08T22:05:30.348384+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "0117b1e458d63f7e",
+  "title": "구글, '나노 바나나 3' 출시…이미지 생성 넘어 전문 편집 도구로",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218235",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-08T20:52:41+00:00",
+  "collected_at": "2026-12-08T22:05:30.348384+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "출시",
+   "도구"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [
+   "비전·멀티모달"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "972c10c1a4856207",
+  "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+  "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-08T20:32:13+00:00",
+  "collected_at": "2026-12-08T22:05:30.348384+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "raises",
+   "agent"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "6e5f5cf940c51ae0",
+  "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+  "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-08T20:08:46+00:00",
+  "collected_at": "2026-12-08T22:05:30.348384+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "4816f202c85eefc0",
+  "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+  "url": "https://huggingface.co/blog/allenai/specter3",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-08T20:06:21+00:00",
+  "collected_at": "2026-12-08T22:05:30.348384+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "6d2fb7b49fb16a6c",
+  "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+  "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-12-08T19:53:50+00:00",
+  "collected_at": "2026-12-08T22:05:30.348384+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "rolls out"
+  ],
+  "score": 3,
+  "feed_name": "Ars Technica AI",
+  "relevant": true,
+  "companies": [
+   "Amazon"
+  ],
+  "orgs": [
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "1f4933641ace3e28",
+  "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+  "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-08T19:45:07+00:00",
+  "collected_at": "2026-12-08T22:05:30.348384+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [
+   "모델·제품 출시"
+  ],
+  "tags": [
+   "ban"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "c5d2b7d69242908a",
+  "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+  "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-12-08T19:44:47+00:00",
+  "collected_at": "2026-12-08T22:05:30.348384+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "model"
+  ],
+  "score": 2,
+  "feed_name": "Ars Technica AI",
+  "relevant": true,
+  "companies": [
+   "Microsoft"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "350212382b110585",
+  "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+  "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-12-08T19:22:29+00:00",
+  "collected_at": "2026-12-08T22:05:30.348384+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Ars Technica AI",
+  "relevant": true,
+  "companies": [
+   "xAI"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "cluster_id": "a80bc6c7fcfcdcd3",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 3
+ },
+ {
+  "id": "920b7f42356a0321",
+  "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+  "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-08T18:04:02+00:00",
+  "collected_at": "2026-12-08T22:05:30.348384+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "debut"
+  ],
+  "score": 3,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "9ceb0ac837bc6bb3",
+  "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+  "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-08T18:00:00+00:00",
+  "collected_at": "2026-12-08T22:05:30.348384+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "업계·투자 동향"
+  ],
+  "tags": [
+   "launch",
+   "layoff"
+  ],
+  "score": 3,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "ed1489c8631c87b3",
+  "title": "Scaling a coordinated response to critical vulnerabilities",
+  "url": "https://openai.com/index/vulnerability-response-with-ai",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-08T18:00:00+00:00",
+  "collected_at": "2026-12-08T22:05:30.348384+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "4361fb655c38d6d4",
+  "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+  "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-12-08T17:53:05+00:00",
+  "collected_at": "2026-12-08T22:05:30.348384+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "data center",
+   "chip"
+  ],
+  "score": 3,
+  "feed_name": "Ars Technica AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "198abb103a4672ff",
+  "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+  "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-12-08T17:14:00+00:00",
+  "collected_at": "2026-12-08T22:05:30.348384+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "unveil",
+   "model"
+  ],
+  "score": 2,
+  "feed_name": "Ars Technica AI",
+  "relevant": false,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [
+   "비전·멀티모달"
+  ],
+  "cluster_id": "d8b919d25b6982d0",
+  "cluster_size": 3,
+  "cluster_sources": 3,
+  "score_v2": 2
+ },
+ {
+  "id": "448eab6e5f947d44",
+  "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+  "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-08T17:00:38+00:00",
+  "collected_at": "2026-12-08T22:05:30.348384+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "gpu"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "aa74a54ff51ab7fc",
+  "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+  "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-08T17:00:00+00:00",
+  "collected_at": "2026-12-08T22:05:30.348384+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [
+   "비전·멀티모달"
+  ],
+  "cluster_id": "d8b919d25b6982d0",
+  "cluster_size": 3,
+  "cluster_sources": 3,
+  "score_v2": 1
+ },
+ {
+  "id": "895565304a08c0c2",
+  "title": "Meta Muse Opens to EU Adults With Shopping and Travel Tasks",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9aRGw2VUlxdDFzUFNHeTBrdFNqNFVBNF9uS2xQVTRURnFjQnd3QzNGNnZILUQwUEdhQ1BQYkc5SWhTcHhtV29RdUNQOHNoYkZETkhrME1RSl9XazdvaGxEdk1hY3R2dUFvNEpRbjF6SjJzeVBf?oc=5",
+  "source": "Technobezz",
+  "source_type": "media",
+  "published_at": "2026-12-08T16:58:30+00:00",
+  "collected_at": "2026-12-08T22:05:30.348384+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "eu"
+  ],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": false,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [],
+  "cluster_id": "8c125fd5dd1edbce",
+  "cluster_size": 4,
+  "cluster_sources": 4,
+  "score_v2": 2
+ },
+ {
+  "id": "6cad49a270ff9675",
+  "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+  "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+  "source": "NVIDIA",
+  "source_type": "press",
+  "published_at": "2026-12-08T16:12:03+00:00",
+  "collected_at": "2026-12-08T22:05:30.348384+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "NVIDIA Blog",
+  "relevant": false,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "1fe9f17f84b2db69",
+  "title": "Nori launches an AI agent to help families manage their everyday lives",
+  "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-08T16:00:00+00:00",
+  "collected_at": "2026-12-08T22:05:30.348384+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "launch",
+   "agent"
+  ],
+  "score": 3,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "593219b5a85f49d9",
+  "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+  "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-08T16:00:00+00:00",
+  "collected_at": "2026-12-08T22:05:30.348384+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "7291451a83b38309",
+  "title": "Nvidia keeps finding out about chip diversion from journalists",
+  "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-08T15:47:40+00:00",
+  "collected_at": "2026-12-08T22:05:30.348384+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "chip"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "6ed8cb6042ba8e31",
+  "title": "Roblox brings its AI game creation tool Build to the US",
+  "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-08T15:41:08+00:00",
+  "collected_at": "2026-12-08T22:05:30.348384+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "tool"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "a80bc6c7fcfcdcd3",
+  "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+  "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-08T15:01:22+00:00",
+  "collected_at": "2026-12-08T22:05:30.348384+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "xAI"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "cluster_id": "a80bc6c7fcfcdcd3",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 3,
+  "cluster_lead": true
+ },
+ {
+  "id": "d8b919d25b6982d0",
+  "title": "Nano Banana 3 brings precise creative control to your images",
+  "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+  "source": "Google DeepMind",
+  "source_type": "press",
+  "published_at": "2026-12-08T14:20:38+00:00",
+  "collected_at": "2026-12-08T22:05:30.348384+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Google DeepMind",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "d8b919d25b6982d0",
+  "cluster_size": 3,
+  "cluster_sources": 3,
+  "score_v2": 2,
+  "cluster_lead": true
+ },
+ {
+  "id": "7d54199e0085df0e",
+  "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+  "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-08T14:00:00+00:00",
+  "collected_at": "2026-12-08T22:05:30.348384+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "raises",
+   "startup"
+  ],
+  "score": 3,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
   "id": "8a9157af38f536c2",
   "title": "연세대, 엔비디아와 6G·AI-RAN 오픈 허브 구축...전 세계 두 대학만 선정",
   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43099",
@@ -184,6 +770,26 @@
   "relevant": true,
   "companies": [],
   "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "6e720a665ec56d08",
+  "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+  "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-08T08:00:00+00:00",
+  "collected_at": "2026-12-08T22:05:30.348384+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
   "score_v2": 2
  },
  {
@@ -1634,9 +2240,9 @@
    "LLM·NLP"
   ],
   "cluster_id": "8c125fd5dd1edbce",
-  "cluster_size": 3,
-  "cluster_sources": 3,
-  "score_v2": 4
+  "cluster_size": 4,
+  "cluster_sources": 4,
+  "score_v2": 5
  },
  {
   "id": "d19cd485ffd29125",
@@ -1716,9 +2322,9 @@
    "LLM·NLP"
   ],
   "cluster_id": "8c125fd5dd1edbce",
-  "cluster_size": 3,
-  "cluster_sources": 3,
-  "score_v2": 4
+  "cluster_size": 4,
+  "cluster_sources": 4,
+  "score_v2": 5
  },
  {
   "id": "f39f160e0a7e374c",
@@ -1783,9 +2389,9 @@
    "LLM·NLP"
   ],
   "cluster_id": "8c125fd5dd1edbce",
-  "cluster_size": 3,
-  "cluster_sources": 3,
-  "score_v2": 4,
+  "cluster_size": 4,
+  "cluster_sources": 4,
+  "score_v2": 5,
   "cluster_lead": true
  },
  {
