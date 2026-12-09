@@ -1,5 +1,721 @@
 [
  {
+  "id": "27effc56dbe5387d",
+  "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+  "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-09T15:25:26+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "raises",
+   "agent"
+  ],
+  "score": 3,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "bebdd84b1ca09ade",
+  "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+  "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-09T14:30:00+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "launch"
+  ],
+  "score": 4,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 4
+ },
+ {
+  "id": "54f50de4e9616761",
+  "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+  "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-09T14:00:00+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [
+   "Amazon"
+  ],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "27439c66a271f665",
+  "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+  "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-09T12:00:00+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "model"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "c0996b276b0a023e",
+  "title": "육·해·공 무인체계를 하나의 AI로 연결한다…NC AI·현대로템·HD현대중공업·대한항공 맞손",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43122",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-09T09:32:26+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "c5d47d1d5c1d5bd4",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 2
+ },
+ {
+  "id": "baaff155f9ba4cfd",
+  "title": "AI 코딩 에이전트, 작업 1%에서 전체 오류 비용의 20% 발생",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218250",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-09T09:21:58+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "코딩"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "fc2e231f42f23277",
+  "title": "글로벌 스타트업 축제 ‘컴업 2026’ 개막...세계 55개국·463개 기업·기관 참여",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43121",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-09T09:21:19+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "스타트업"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "5bd767e3c635ab06",
+  "title": "오픈웨이트 '키미 K3.1 프로', 사이버 공격 능력서 '미소스 5'와 대등",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218247",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-09T09:13:14+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "c2de61a1a2b754d3",
+  "title": "AI 토큰 사용량 1년 새 25배 증가...에이전트가 79% 차지",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218259",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-09T09:05:25+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "98908b0fc13f8b2b",
+  "title": "셍슈 AI, 실시간 AI 아바타·영상 편집 모델 '비두 S3' 공개",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218268",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-09T08:43:59+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "공개",
+   "모델"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "c656167df3f2225f",
+  "title": "구글, AI 에이전트 집단 자율 관리 실험...스스로 부정행위 감시·퇴출",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218256",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-09T08:15:47+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "0ba1c3f09a804359",
+  "title": "중국 AI 칩 밀수 경로, 동남아서 유럽으로 이동",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218272",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-09T08:15:00+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "7f1ca40e039b4f54",
+  "title": "EU, 클라우드에도 빅테크 규제 첫 적용...MS·아마존 '게이트키퍼' 지정",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218266",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-09T07:59:49+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "규제",
+   "eu",
+   "적용"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [
+   "Amazon"
+  ],
+  "orgs": [],
+  "cluster_id": "8a8804b23e7ec372",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 2
+ },
+ {
+  "id": "3b1c676b4e95ac25",
+  "title": "이순신 장군의 정신을 새기다… 사천 선진리 수변공원 역사문화 공간 조성",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218271",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-09T07:52:33+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "bd3926e8f0c906e1",
+  "title": "파수AI, PQC 전환 일정 앞당긴다…FED 업그레이드 팩 출시",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218267",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-09T07:47:04+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "출시"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "35df707b3f675c1d",
+  "title": "앤트로픽 연구원, 클로드로 수학 난제 'abc 추측' 증명 주장",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218269",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-09T07:45:34+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "6120de8195b5c6f7",
+  "title": "한국 AI 반도체, “선수는 있지만 팀이 없다”…최종현학술원, 칩 넘어 시스템 경쟁력 확보해야",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43120",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-09T07:34:09+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "반도체"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "ab8e9b09fda351a0",
+  "title": "오픈AI, '코덱스'로 위험도 9.8점 보안 취약점 발견·대응 지원",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218265",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-09T07:21:14+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "위험"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "cluster_id": "5db5e5311ff511a5",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 4
+ },
+ {
+  "id": "8fb46a61568af993",
+  "title": "무안공항서 새 떼 이동경로 예측 AI 개발 추진…\"10초 뒤 위치 예측 정확도 90% 목표\"",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218264",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-09T07:15:55+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "8de22f93c7d83be4",
+  "title": "AI 챗봇, 설득력서 전문 토론가·모금 전문가 앞서",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218262",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-09T07:15:18+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "1963dd35c67c98aa",
+  "title": "네이버클라우드 \"군 전용 AIDC 가동 전까지 민간 인프라 병행 활용해야\"",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218263",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-09T07:02:33+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [
+   "네이버"
+  ],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "4988403f2d92e6b3",
+  "title": "AI발 메모리 공급난 자동차로 번져...내년 신차 제조비 300달러 증가 전망",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218258",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-09T06:57:40+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "1de8f64f98146baf",
+  "title": "MS \"정부에 위험한 AI 출시 중단 권한 부여해야\"",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218242",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-09T06:51:08+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [
+   "모델·제품 출시"
+  ],
+  "tags": [
+   "출시",
+   "정부",
+   "위험"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "9f10b849fa997aa0",
+  "title": "엔비디아 칩 밀수 추가 기소...메가스피드 중국 정보기관 연계 의혹",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218245",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-09T06:45:24+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "b59729d8318b493b",
+  "title": "미 국가안보국 \"외국 정보기관, 미국 주요 AI 기업 노려\"",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218261",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-09T06:40:03+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "5fd6bdeb1c4faa76",
+  "title": "미 AI 태스크포스, 금융·전력 기업 CEO 소집...보안 대책 논의",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218249",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-09T06:34:57+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "ceo"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "e4476b6c535af0be",
+  "title": "업스테이지 '솔라 미니 4.5', 150B 이하 모델 중 최상위 성능 구현",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218260",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-09T06:21:23+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "모델"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [
+   "업스테이지"
+  ],
+  "orgs": [],
+  "cluster_id": "292d44eddfe5ebc0",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 2
+ },
+ {
+  "id": "6edcf560dc26dfb0",
+  "title": "SKT, '6G 비전 페스트 2026'서 하이퍼 AI 네트워크 공개",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218257",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-09T06:19:50+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "공개"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "SK텔레콤"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "44b60e00007ab740",
+  "title": "구글 '올해의 검색어' 1위 제미나이…AI·반도체·월드컵 강세",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218255",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-09T06:10:57+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "업계·투자 동향"
+  ],
+  "tags": [
+   "반도체"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "6cc9520c5d684ff4",
+  "title": "오픈AI, 한국대표에 정기현 전 LG전자 부사장 선임",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218253",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-09T05:33:52+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "대표"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "c5d47d1d5c1d5bd4",
+  "title": "NC AI·현대로템·HD현대중공업·대한항공, '소버린 국방 AI 동맹' 출범",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218252",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-09T05:30:31+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "c5d47d1d5c1d5bd4",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 2,
+  "cluster_lead": true
+ },
+ {
+  "id": "8a8804b23e7ec372",
+  "title": "EU, 아마존·MS 클라우드에 빅테크 독점 규제 적용…AI 인프라 시장 경쟁구조 바뀌나",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43119",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-09T04:49:19+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [
+   "업계·투자 동향"
+  ],
+  "tags": [
+   "규제",
+   "eu",
+   "적용",
+   "시장"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "Amazon"
+  ],
+  "orgs": [],
+  "cluster_id": "8a8804b23e7ec372",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 4,
+  "cluster_lead": true
+ },
+ {
+  "id": "fe0216ff96cbbc13",
+  "title": "오픈AI, 미래 AI 학습 위해 스스로 부정행위 피하는 모델 발견",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218251",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-09T03:55:31+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "모델"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "cluster_id": "8670a9bfa8438546",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 3
+ },
+ {
   "id": "597d6a40b72954eb",
   "title": "캘리포니아, AI 자기개선 '속도 제한' 법안 발의...아모데이도 긍정 평가",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=218248",
@@ -78,7 +794,11 @@
    "OpenAI"
   ],
   "orgs": [],
-  "score_v2": 4
+  "score_v2": 4,
+  "cluster_id": "5db5e5311ff511a5",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "cluster_lead": true
  },
  {
   "id": "bbf020aadc37d386",
@@ -187,6 +907,26 @@
   "companies": [],
   "orgs": [],
   "score_v2": 3
+ },
+ {
+  "id": "c484d8bb56332f9c",
+  "title": "독일, 주택용 태양광 고정가격 매입 2030년까지 유지 추진…10일 법안 표결",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218270",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-09T02:10:00+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "법안"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
  },
  {
   "id": "629a821f6b2897c4",
@@ -427,7 +1167,11 @@
    "업스테이지"
   ],
   "orgs": [],
-  "score_v2": 3
+  "score_v2": 3,
+  "cluster_id": "292d44eddfe5ebc0",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "cluster_lead": true
  },
  {
   "id": "cafdabe7639741bf",
@@ -486,6 +1230,29 @@
    "LLM·NLP"
   ],
   "score_v2": 2
+ },
+ {
+  "id": "39b148bd8d8c4167",
+  "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+  "url": "https://huggingface.co/blog/recall-eval",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-09T00:00:00+00:00",
+  "collected_at": "2026-12-09T15:33:42.104180+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "introducing",
+   "agent"
+  ],
+  "score": 4,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 4
  },
  {
   "id": "47d08e69c9442ae7",
@@ -1976,7 +2743,11 @@
   "relevant": true,
   "companies": [],
   "orgs": [],
-  "score_v2": 2
+  "score_v2": 3,
+  "cluster_id": "8670a9bfa8438546",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "cluster_lead": true
  },
  {
   "id": "5f59fc1ca2027627",
