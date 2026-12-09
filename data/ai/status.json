@@ -1,9 +1,9 @@
 {
  "last_run": {
-  "started_at": "2026-12-08T22:05:30.348384+00:00",
-  "finished_at": "2026-12-08T22:05:33.348702+00:00",
+  "started_at": "2026-12-09T03:56:19.162125+00:00",
+  "finished_at": "2026-12-09T03:56:22.129173+00:00",
   "candidates": 308,
-  "added": 27,
+  "added": 32,
   "failed": [],
   "noted": [],
   "blocked": {}
@@ -11,16 +11,16 @@
  "sources": {
   "OpenAI News": {
    "ok": true,
-   "last_run_at": "2026-12-08T22:05:30.348384+00:00",
-   "last_success_at": "2026-12-08T22:05:30.348384+00:00",
+   "last_run_at": "2026-12-09T03:56:19.162125+00:00",
+   "last_success_at": "2026-12-09T03:56:19.162125+00:00",
    "consecutive_failures": 0,
    "entries": 1450,
-   "kept": 82,
+   "kept": 81,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "too_old": 18
+    "too_old": 19
    },
    "filtered": [],
    "oldest": "2026-11-03T00:00:00+00:00",
@@ -33,8 +33,8 @@
   },
   "Google DeepMind": {
    "ok": true,
-   "last_run_at": "2026-12-08T22:05:30.348384+00:00",
-   "last_success_at": "2026-12-08T22:05:30.348384+00:00",
+   "last_run_at": "2026-12-09T03:56:19.162125+00:00",
+   "last_success_at": "2026-12-09T03:56:19.162125+00:00",
    "consecutive_failures": 0,
    "entries": 100,
    "kept": 14,
@@ -55,8 +55,8 @@
   },
   "Hugging Face Blog": {
    "ok": true,
-   "last_run_at": "2026-12-08T22:05:30.348384+00:00",
-   "last_success_at": "2026-12-08T22:05:30.348384+00:00",
+   "last_run_at": "2026-12-09T03:56:19.162125+00:00",
+   "last_success_at": "2026-12-09T03:56:19.162125+00:00",
    "consecutive_failures": 0,
    "entries": 930,
    "kept": 33,
@@ -77,8 +77,8 @@
   },
   "NVIDIA Blog": {
    "ok": true,
-   "last_run_at": "2026-12-08T22:05:30.348384+00:00",
-   "last_success_at": "2026-12-08T22:05:30.348384+00:00",
+   "last_run_at": "2026-12-09T03:56:19.162125+00:00",
+   "last_success_at": "2026-12-09T03:56:19.162125+00:00",
    "consecutive_failures": 0,
    "entries": 18,
    "kept": 18,
@@ -109,26 +109,25 @@
   },
   "TechCrunch AI": {
    "ok": true,
-   "last_run_at": "2026-12-08T22:05:30.348384+00:00",
-   "last_success_at": "2026-12-08T22:05:30.348384+00:00",
+   "last_run_at": "2026-12-09T03:56:19.162125+00:00",
+   "last_success_at": "2026-12-09T03:56:19.162125+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 6
+    "low_relevance": 5
    },
    "filtered": [
+    "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
     "Interesting fact: Nvidia took Enron’s place on the S&P 500",
     "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
     "Google’s Nano Banana 3 adds layers to take on pro image editing",
-    "Nvidia keeps finding out about chip diversion from journalists",
-    "Tesla, SpaceX call off merger over disagreements on valuation",
-    "Cohere updates its open source transcription model, launches a nano version"
+    "Nvidia keeps finding out about chip diversion from journalists"
    ],
-   "oldest": "2026-12-07T14:00:00+00:00",
-   "newest": "2026-12-08T20:32:13+00:00",
+   "oldest": "2026-12-07T15:47:33+00:00",
+   "newest": "2026-12-08T23:54:44+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -137,8 +136,8 @@
   },
   "Ars Technica AI": {
    "ok": true,
-   "last_run_at": "2026-12-08T22:05:30.348384+00:00",
-   "last_success_at": "2026-12-08T22:05:30.348384+00:00",
+   "last_run_at": "2026-12-09T03:56:19.162125+00:00",
+   "last_success_at": "2026-12-09T03:56:19.162125+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
@@ -164,8 +163,8 @@
   },
   "AI타임스": {
    "ok": true,
-   "last_run_at": "2026-12-08T22:05:30.348384+00:00",
-   "last_success_at": "2026-12-08T22:05:30.348384+00:00",
+   "last_run_at": "2026-12-09T03:56:19.162125+00:00",
+   "last_success_at": "2026-12-09T03:56:19.162125+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
@@ -175,6 +174,7 @@
     "low_relevance": 11
    },
    "filtered": [
+    "전남대, 23.2억 규모 GPU 클러스터 추진…서남권 대학에 연산자원 원격 배분",
     "메타, 소형 모델 '뮤즈 엠버 1.1' 출시…성능 높이고 작업 비용 절반으로",
     "구글, '나노 바나나 3' 출시…이미지 생성 넘어 전문 편집 도구로",
     "뉴욕타임스, 스페이스X 저작권 침해로 제소…수십억달러 배상 요구",
@@ -183,11 +183,10 @@
     "오퍼스 5.5, 기업 업무 지시 42.8% 임의 변경…타사 모델 평균의 7배",
     "알리바바, 한 번에 45초 영상 생성하는 '해피완' 공개",
     "코오롱베니트, 제조 AX 매칭 플랫폼 '엑시드' 출시",
-    "EU 전기요금 감세 논의 난항…유럽 전력업계, 부가가치세 인하 촉구",
-    "인도 태양광 신규 설치 19.5% 증가…주택용 태양광 700만가구 돌파"
+    "EU 전기요금 감세 논의 난항…유럽 전력업계, 부가가치세 인하 촉구"
    ],
-   "oldest": "2026-12-07T07:16:57+00:00",
-   "newest": "2026-12-08T21:24:59+00:00",
+   "oldest": "2026-12-07T22:00:00+00:00",
+   "newest": "2026-12-09T03:32:00+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -196,24 +195,23 @@
   },
   "인공지능신문": {
    "ok": true,
-   "last_run_at": "2026-12-08T22:05:30.348384+00:00",
-   "last_success_at": "2026-12-08T22:05:30.348384+00:00",
+   "last_run_at": "2026-12-09T03:56:19.162125+00:00",
+   "last_success_at": "2026-12-09T03:56:19.162125+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 4
+    "low_relevance": 3
    },
    "filtered": [
     "정부, 무인 자율주행 상용화 속도 낸다…실증도시 확대·서비스 사업자 제도화 추진",
     "\"로보택시 넘어 개인 소유형 고도 자율주행차 시대 연다\"…美 텐서, 레벨4 자율주행차 양산 개시",
-    "한컴, ‘에이전틱 OS’ 베타 출시…해경 평정 업무 30일에서 60분으로 단축",
-    "사회적가치연구원, 텐센트 서밋서 한국형 사회적 가치 보상 모델 공유"
+    "한컴, ‘에이전틱 OS’ 베타 출시…해경 평정 업무 30일에서 60분으로 단축"
    ],
-   "oldest": "2026-12-04T06:53:03+00:00",
-   "newest": "2026-12-08T11:06:17+00:00",
+   "oldest": "2026-12-07T01:02:56+00:00",
+   "newest": "2026-12-09T02:55:05+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -222,11 +220,11 @@
   },
   "Anthropic 공식(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-08T22:05:30.348384+00:00",
-   "last_success_at": "2026-12-08T22:05:30.348384+00:00",
+   "last_run_at": "2026-12-09T03:56:19.162125+00:00",
+   "last_success_at": "2026-12-09T03:56:19.162125+00:00",
    "consecutive_failures": 0,
-   "entries": 17,
-   "kept": 12,
+   "entries": 18,
+   "kept": 13,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
@@ -241,7 +239,7 @@
     "[노이즈 제목] - Anthropic"
    ],
    "oldest": "2026-12-02T08:00:00+00:00",
-   "newest": "2026-12-08T21:20:34+00:00",
+   "newest": "2026-12-09T01:25:56+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -250,8 +248,8 @@
   },
   "Meta AI(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-08T22:05:30.348384+00:00",
-   "last_success_at": "2026-12-08T22:05:30.348384+00:00",
+   "last_run_at": "2026-12-09T03:56:19.162125+00:00",
+   "last_success_at": "2026-12-09T03:56:19.162125+00:00",
    "consecutive_failures": 0,
    "entries": 9,
    "kept": 9,
@@ -266,7 +264,7 @@
     "Meta Muse Opens to EU Adults With Shopping and Travel Tasks"
    ],
    "oldest": "2026-12-07T07:57:52+00:00",
-   "newest": "2026-12-08T16:58:30+00:00",
+   "newest": "2026-12-08T17:09:37+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
