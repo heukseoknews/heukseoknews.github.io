@@ -1,5 +1,697 @@
 [
  {
+  "id": "a7de7aca930defd3",
+  "title": "美 국방부, 1년 만에 AI 에이전트 60만개 구축…제미나이 활성 이용자 170만명·누적 질의 3억건",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43128",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-10T01:01:51+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "72fa8e456f0ae71e",
+  "title": "메타, 개인 AI 에이전트 '뮤즈' 한국 출시...국내 시장 경쟁 본격화",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218278",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-10T00:56:02+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구",
+   "업계·투자 동향"
+  ],
+  "tags": [
+   "출시",
+   "시장"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "cluster_id": "86ca77e151ab7e18",
+  "cluster_size": 3,
+  "cluster_sources": 2,
+  "score_v2": 4
+ },
+ {
+  "id": "89f3a849866f862a",
+  "title": "Nvidia just issued a slew of new warnings about problems with its business",
+  "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-10T00:38:14+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "a8036e7d048c0c7c",
+  "title": "IBM·AWS, 에이전틱 AI와 양자 보안 결합…기업 AI 전환 위한 공동 혁신 조직 출범",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43127",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-10T00:37:58+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "Amazon"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "ab949313215a47f8",
+  "title": "[기고] AI가 학과는 추천해 줘도, 길까지 정해 줄 수 있을까?",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218275",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-10T00:32:32+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "5e183cf8019a7218",
+  "title": "순다르 피차이 CEO, “제미나이가 아는 것에서 행동하는 것으로 요구 변화”...기업용 제미나이 에이전트 전 세계로 확대",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43126",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-10T00:31:03+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구",
+   "업계·투자 동향"
+  ],
+  "tags": [
+   "ceo"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "e9a13bb5fde07112",
+  "title": "네이버클라우드·사이버작전사령부, 군 실전 경험 담은 소버린 보안 AI 개발",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43125",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-10T00:09:49+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "네이버"
+  ],
+  "orgs": [],
+  "cluster_id": "1963dd35c67c98aa",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 2,
+  "cluster_lead": true
+ },
+ {
+  "id": "f51118c3892c5d6b",
+  "title": "AI 댓글에 독자 3명 중 1명 의견 바뀌었다… ‘AI 작성’ 경고만으로 여론조작 대응 한계",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43124",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-10T00:03:52+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "bd3d4e641eae8411",
+  "title": "[AI리더의 서가] LangChain과 LangGraph로 만드는 LLM 애플리케이션 2판",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218091",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-10T00:00:00+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "langchain"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Apple"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "33f4653d5f03f30e",
+  "title": "위성이 보지 못하는 구름 아래 지표면 온도, AI가 알아낸다…UNIST, ‘헬리오스넷’ 개발",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43123",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-09T23:45:21+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "f48466bfe411d04b",
+  "title": "Former product chief at X launches trust infrastructure startup called Foil",
+  "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-09T22:26:39+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "launch",
+   "startup"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "98e9787837f4dbf7",
+  "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+  "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-09T22:19:32+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "valuation",
+   "startup"
+  ],
+  "score": 3,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "bcb098e7b65a510d",
+  "title": "[12월9일] AI의 새로운 학습 대상은 'AI' 그 자체…가중치까지 읽고 쓴다",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218243",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-09T22:00:00+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "bb12f834999737dc",
+  "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+  "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-09T21:48:56+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "ceo"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "609f9e5f02005efe",
+  "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+  "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-09T21:17:22+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "launch"
+  ],
+  "score": 3,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "2eb3239f92fac6db",
+  "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+  "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-12-09T21:15:28+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "chip"
+  ],
+  "score": 2,
+  "feed_name": "Ars Technica AI",
+  "relevant": false,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "29ba6b35de3cc7d4",
+  "title": "구글, '제미나이 에이전트' 출시...클로드·GPT·MS 365까지 품었다",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218273",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-09T21:01:45+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "출시"
+  ],
+  "score": 5,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind",
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 4
+ },
+ {
+  "id": "3feca6c9463e9828",
+  "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+  "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-09T20:53:13+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "introduce",
+   "data center",
+   "bill"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "0de491219cfa48d4",
+  "title": "AI’s Jevons paradox may be losing steam",
+  "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-09T20:04:30+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "fac5b341b8c63ab6",
+  "title": "Pretraining Data Can Play a Large Role in Misalignment",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UTHN4dlctdGYtYUtXWWU1WlMyUml3Mkl3QWtaY2dhdXhsTlVmTVJpdFJWdDZ3blRNbGpMZ1hWVUs2S3pxSlR0YVBpVW13VGpUZlpvRnhFMmo1R0czelpQMU84QWViN2pMX3lxT3dDOA?oc=5",
+  "source": "Anthropic Alignment Science Blog",
+  "source_type": "press",
+  "published_at": "2026-12-09T19:59:22+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "misalignment"
+  ],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "aee14a8a8a2b24de",
+  "title": "World Mechanics launches with $30M a16z-led pre-seed to decode physical-world AI models",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc2lLUGUtR3BzYUVRelN6VURMX0x3NG52TlJud3ZpQ3pvS0QzUmVOSlhnZ0JJQUVTVHc1bnVNeUYyLXFnbndJeGcwY09NWnRlVTBjUXhNSmxRU0VlZHpacTJuTnB5U2YwYmpzdERBOFdkcWRlOEl1Y2xyNTVmOVNud0FKNDVfN2dYQ1BuNFdTYTFLbkxXZVNhWlNRWGhTZGlFbi02OWstU0V4dkU?oc=5",
+  "source": "MLQ.ai",
+  "source_type": "media",
+  "published_at": "2026-12-09T19:20:37+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "launch",
+   "model"
+  ],
+  "score": 3,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "28093f77227eb7cb",
+  "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+  "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-09T19:14:53+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "model"
+  ],
+  "score": 3,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "30f88ba2883c0dd4",
+  "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+  "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-09T19:00:00+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "153f84318bdac4d1",
+  "title": "The political economy of multi-agent governance",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JX3JoVm00elE2V2JOd1gwYjBGeVM0cnkyc0E3UmpVZFVkVWhmZ3dQVV85UkZ4dUZVN1ZQMTdHNlJWUWppVTRUcEhTa0k2T1ZqNnFEMWY4OXk3T3l4enk0ZUhCQ2lXTnVl?oc=5",
+  "source": "Anthropic",
+  "source_type": "press",
+  "published_at": "2026-12-09T18:28:01+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "governance",
+   "agent"
+  ],
+  "score": 4,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "9aaa3714ce73d712",
+  "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+  "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-09T18:00:00+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "업계·투자 동향"
+  ],
+  "tags": [
+   "introduce",
+   "partner"
+  ],
+  "score": 4,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
+  "id": "1e8021788ceb06ab",
+  "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+  "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-09T17:50:19+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "launch",
+   "agent"
+  ],
+  "score": 3,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind",
+   "Meta"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "cluster_id": "8c125fd5dd1edbce",
+  "cluster_size": 5,
+  "cluster_sources": 5,
+  "score_v2": 5,
+  "cluster_lead": true
+ },
+ {
+  "id": "a6b2de52473f39c3",
+  "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+  "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-09T17:47:47+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "app"
+  ],
+  "score": 3,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "OpenAI",
+   "Apple"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "43db9794c5546acd",
+  "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+  "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-09T17:04:49+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "agent"
+  ],
+  "score": 3,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "51b09aa52f2b38ee",
+  "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+  "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-09T17:00:00+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "raises",
+   "coding"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [
+   "Amazon"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "f7f304ddc43b4d55",
+  "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+  "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-09T16:30:00+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "data center"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "8e6b1c07d0ac437b",
+  "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+  "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-09T16:00:00+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
   "id": "27effc56dbe5387d",
   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
   "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
@@ -192,6 +884,24 @@
   "score_v2": 2
  },
  {
+  "id": "d07834eb3d561c92",
+  "title": "How much water and electricity does AI use?",
+  "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-09T09:00:00+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
   "id": "98908b0fc13f8b2b",
   "title": "셍슈 AI, 실시간 AI 아바타·영상 편집 모델 '비두 S3' 공개",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=218268",
@@ -248,6 +958,26 @@
   "score": 2,
   "feed_name": "AI타임스",
   "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "8051a76e448b177e",
+  "title": "Exploring Visual Representations for World-Action Models",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pMFo2X0dhZVY3QXdMbDBPZk50WEg0ZjUtdnhlSXlleTJ3M3RlcTV4YVZMX1FFMkpVU2dhNGZtMld2UFJxUE1DQkJHWDlFOVhk?oc=5",
+  "source": "alphaXiv",
+  "source_type": "media",
+  "published_at": "2026-12-09T08:02:44+00:00",
+  "collected_at": "2026-12-10T01:07:53.068245+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "model"
+  ],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": false,
   "companies": [],
   "orgs": [],
   "score_v2": 2
@@ -440,7 +1170,10 @@
    "네이버"
   ],
   "orgs": [],
-  "score_v2": 1
+  "score_v2": 1,
+  "cluster_id": "1963dd35c67c98aa",
+  "cluster_size": 2,
+  "cluster_sources": 2
  },
  {
   "id": "4988403f2d92e6b3",
@@ -1840,8 +2573,8 @@
   ],
   "orgs": [],
   "cluster_id": "8c125fd5dd1edbce",
-  "cluster_size": 4,
-  "cluster_sources": 4,
+  "cluster_size": 5,
+  "cluster_sources": 5,
   "score_v2": 2
  },
  {
@@ -2417,7 +3150,7 @@
    "LLM·NLP"
   ],
   "cluster_id": "86ca77e151ab7e18",
-  "cluster_size": 2,
+  "cluster_size": 3,
   "cluster_sources": 2,
   "score_v2": 4
  },
@@ -3182,7 +3915,7 @@
   ],
   "score_v2": 4,
   "cluster_id": "86ca77e151ab7e18",
-  "cluster_size": 2,
+  "cluster_size": 3,
   "cluster_sources": 2,
   "cluster_lead": true
  },
@@ -3677,8 +4410,8 @@
    "LLM·NLP"
   ],
   "cluster_id": "8c125fd5dd1edbce",
-  "cluster_size": 4,
-  "cluster_sources": 4,
+  "cluster_size": 5,
+  "cluster_sources": 5,
   "score_v2": 5
  },
  {
@@ -3759,8 +4492,8 @@
    "LLM·NLP"
   ],
   "cluster_id": "8c125fd5dd1edbce",
-  "cluster_size": 4,
-  "cluster_sources": 4,
+  "cluster_size": 5,
+  "cluster_sources": 5,
   "score_v2": 5
  },
  {
@@ -3826,10 +4559,9 @@
    "LLM·NLP"
   ],
   "cluster_id": "8c125fd5dd1edbce",
-  "cluster_size": 4,
-  "cluster_sources": 4,
-  "score_v2": 5,
-  "cluster_lead": true
+  "cluster_size": 5,
+  "cluster_sources": 5,
+  "score_v2": 5
  },
  {
   "id": "6f52ac64f0c728ac",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T15:33:45.203232+00:00",
+ "generated_at": "2026-12-10T01:07:56.292849+00:00",
  "keywords": [
   "GPT",
   "Gemini",
@@ -117,15 +117,15 @@
   {
    "week_start": "2026-12-07",
    "counts": {
-    "GPT": 2,
-    "Gemini": 4,
-    "Claude": 6,
+    "GPT": 4,
+    "Gemini": 7,
+    "Claude": 8,
     "Llama": 0,
     "오픈소스": 1,
     "규제": 3,
     "월드모델": 7
    },
-   "total": 180
+   "total": 206
   }
  ]
 }
