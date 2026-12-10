@@ -1,5 +1,515 @@
 [
  {
+  "id": "a66c1182f9780ed0",
+  "title": "Accurate, robust transcription for real-world audio",
+  "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+  "source": "Google DeepMind",
+  "source_type": "press",
+  "published_at": "2026-12-10T17:06:40+00:00",
+  "collected_at": "2026-12-10T17:20:14.124627+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Google DeepMind",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "음성·오디오"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "944250dbde8e6032",
+  "title": "Instinct brings its AI agent to Google Messages with RCS support",
+  "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-10T16:39:55+00:00",
+  "collected_at": "2026-12-10T17:20:14.124627+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "agent"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "3ddf36b44b35d0a5",
+  "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+  "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-10T16:00:00+00:00",
+  "collected_at": "2026-12-10T17:20:14.124627+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "ae9b4a814837c993",
+  "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+  "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-10T15:20:13+00:00",
+  "collected_at": "2026-12-10T17:20:14.124627+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "app"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "33270ab39ee3c0db",
+  "title": "Training the next Olmo with Google Cloud TPUs",
+  "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-10T15:05:52+00:00",
+  "collected_at": "2026-12-10T17:20:14.124627+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "41662e5aecd5b067",
+  "title": "Investing in San Francisco",
+  "url": "https://openai.com/index/investing-in-san-francisco-housing",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-10T15:00:00+00:00",
+  "collected_at": "2026-12-10T17:20:14.124627+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "b5f58e271363ceb1",
+  "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+  "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-10T14:58:02+00:00",
+  "collected_at": "2026-12-10T17:20:14.124627+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "data center"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "Anthropic",
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "cf030aa2cfc26279",
+  "title": "Honoring human rights defenders",
+  "url": "https://openai.com/index/honoring-human-rights-defenders",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-10T14:00:00+00:00",
+  "collected_at": "2026-12-10T17:20:14.124627+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "f3b98ebd5cc3efb0",
+  "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+  "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+  "source": "Google DeepMind",
+  "source_type": "press",
+  "published_at": "2026-12-10T13:59:25+00:00",
+  "collected_at": "2026-12-10T17:20:14.124627+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Google DeepMind",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "338c4c1d8c84edad",
+  "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+  "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-10T13:00:00+00:00",
+  "collected_at": "2026-12-10T17:20:14.124627+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "valuation",
+   "coding",
+   "tool"
+  ],
+  "score": 3,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "a6bd52e0c68232a9",
+  "title": "Meta Universal Brain Model: AI for Brain Activity Analysis",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcklneWR1MnF4SDQ2ODF5NnhTZDFEbmdLYVJfQ2tlU1lsc0lpMDJ3bl93ZllRNS1SdHlaRWFvVVR6UXhLYnFOVDJTejUtbGR3LVU3R2ZnazljX0tHdzVZWnZZbmlsLU9uV1JkZGx6bDBQU3Zrclo2UVZaSUpyaHVSQ0Q3bUhDanFnWWZMR3dPdkhlOE5TeXQ2aHk1WkxGVFBjOWNYdjdHVnpwajI2ZVN1Wk1nVjM2VUxtQ3BONWZ3?oc=5",
+  "source": "KarloBag.eu",
+  "source_type": "media",
+  "published_at": "2026-12-10T10:11:01+00:00",
+  "collected_at": "2026-12-10T17:20:14.124627+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "model"
+  ],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [],
+  "cluster_id": "f16fd536ac09874e",
+  "cluster_size": 4,
+  "cluster_sources": 4,
+  "score_v2": 4
+ },
+ {
+  "id": "f496c9ca0b1ab599",
+  "title": "오픈AI, ‘닷츠’로 사용자 대신 전화 테스트…AI 통화 대행 경쟁 합류",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218311",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-10T09:44:34+00:00",
+  "collected_at": "2026-12-10T17:20:14.124627+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "905179fb1ff390b7",
+  "title": "앤트로픽, 클로드에 업무 도구 공유 기능…동료가 만든 앱 수정·재사용",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218312",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-10T09:28:33+00:00",
+  "collected_at": "2026-12-10T17:20:14.124627+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "도구",
+   "기능"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "766ccc70924c92c2",
+  "title": "뉴럴링크 참가자, 생각으로 로봇 팔 조종해 스스로 식사…“9년 만의 추수감사절”",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218307",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-10T09:22:19+00:00",
+  "collected_at": "2026-12-10T17:20:14.124627+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "39db4b28f56a0e5e",
+  "title": "Meta Trains Universal Brain Model on 113,100 Hours",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObFAySmxULTVHLUJzWEZKZ21oeTZaWEwxbjNYWGZuOExwOEpPTUxJZDd2dUlTNnpwUlBTOE0zZ2hrWFJvVUhZa2EwX3diTGdxSl9LZWpWUnNNbGd5TEZNWlB5OVVkVGEtc2hlbmNrWVhXQjY0VnRvTmszaFByYWkya2d5TGE4Yk4yamcwcA?oc=5",
+  "source": "Brief IA",
+  "source_type": "media",
+  "published_at": "2026-12-10T09:21:34+00:00",
+  "collected_at": "2026-12-10T17:20:14.124627+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "model"
+  ],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": false,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [],
+  "cluster_id": "f16fd536ac09874e",
+  "cluster_size": 4,
+  "cluster_sources": 4,
+  "score_v2": 2
+ },
+ {
+  "id": "83f53d7fcbd43b0d",
+  "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+  "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-10T09:18:08+00:00",
+  "collected_at": "2026-12-10T17:20:14.124627+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "gpu"
+  ],
+  "score": 3,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "음성·오디오"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "b15782203adfd349",
+  "title": "오픈AI, AI 에이전트 16개로 자동차 설계 개선…공기저항 9.3% 감소",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218296",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-10T09:12:02+00:00",
+  "collected_at": "2026-12-10T17:20:14.124627+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "f56cf5faa671a947",
+  "title": "Meta launches personal AI agent Muse in the UAE, partners with Careem, noon and other local brands",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTGRnSE01b2Y0dUFhVG9LTlZWLVA4SHpSdTJGbk0yaWFWVFZOZmFsYVFWSXk1RndPbEIyY3dXd1loVWxTd0JhY29YakUtYnJTRlNfS1M0MWV1WUt0NXo1R0psV1ZWTjRtQ0dzbW5vT2FQV280V1lHdWtoZ1ZGNVlWSXhqZFBRcUpnNVBnU1NVOVo3VEhBelFrNUtYb05aWUVGWkhiOW9vSVBVa2RUT01Zcm51YzMtQWpRRUczMjFuZXIycjlxWjg1cnhKc3ZQd3Jn?oc=5",
+  "source": "Gulf Business",
+  "source_type": "media",
+  "published_at": "2026-12-10T09:08:41+00:00",
+  "collected_at": "2026-12-10T17:20:14.124627+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "업계·투자 동향",
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "launch",
+   "partner",
+   "agent"
+  ],
+  "score": 3,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 4
+ },
+ {
+  "id": "2a55a6d480fbbf9c",
+  "title": "코딩 에이전트, 성공률 비슷한데 비용은 5.1배…실행 도구 효율 따져야",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218314",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-10T08:45:59+00:00",
+  "collected_at": "2026-12-10T17:20:14.124627+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "코딩",
+   "도구"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "084aed8f72e846d5",
+  "title": "Meta brings the foundation model approach behind modern AI to brain research",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRm1sWURIaFFFcjQ3SjdEWi1aSk9RbFNUYm1saFpVMW5WcF96Ukd6T2NTUHpkQzdWM2FUNDJYUVJndzhtREhLZmxpdGN0dGRmcGZIUWFXZ2VpenotS0kwZFVBQW1XekpBM1MtanVHU0xOZ3hGOFQwZUtsUXZGazBoZXZPLWs5RFNDZnkzcVNzU084ZERvWDl3WmpPcE14dU4xazVZ?oc=5",
+  "source": "The Decoder",
+  "source_type": "media",
+  "published_at": "2026-12-10T08:32:45+00:00",
+  "collected_at": "2026-12-10T17:20:14.124627+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "model"
+  ],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "cluster_id": "f16fd536ac09874e",
+  "cluster_size": 4,
+  "cluster_sources": 4,
+  "score_v2": 4,
+  "cluster_lead": true
+ },
+ {
+  "id": "15f71d71a7d4df72",
+  "title": "암호학자들, 클로드 암호 해독 제한에 반발…“정당한 연구도 차단”",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218316",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-10T08:26:48+00:00",
+  "collected_at": "2026-12-10T17:20:14.124627+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "c607b110dfa3c0ee",
+  "title": "앤트로픽 “AI 안전 훈련만으로 부족…사전학습 데이터부터 관리해야”",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218298",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-10T08:18:03+00:00",
+  "collected_at": "2026-12-10T17:20:14.124627+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "안전"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "2d7f189a3fe660ea",
+  "title": "오픈AI, 기기 펌웨어 보안 취약점 탐지 서비스 출시 추진",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218313",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-10T07:58:26+00:00",
+  "collected_at": "2026-12-10T17:20:14.124627+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "출시"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
   "id": "4356128d4ab5a7f1",
   "title": "오픈AI, 개인 에이전트 '닷츠'에 이메일 주소 부여…메일로 업무 위임",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=218310",
@@ -379,7 +889,10 @@
    "Meta"
   ],
   "orgs": [],
-  "score_v2": 2
+  "score_v2": 2,
+  "cluster_id": "f16fd536ac09874e",
+  "cluster_size": 4,
+  "cluster_sources": 4
  },
  {
   "id": "0e309f9ef20c8134",
@@ -1006,6 +1519,69 @@
    "LLM·NLP"
   ],
   "score_v2": 2
+ },
+ {
+  "id": "cfa192dac0f252fe",
+  "title": "Phonon TTS now speaks 15 languages",
+  "url": "https://huggingface.co/blog/phonon-15-languages",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-10T00:00:00+00:00",
+  "collected_at": "2026-12-10T17:20:14.124627+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "음성·오디오"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "e139230d88f71be2",
+  "title": "Accelerating Color’s beta development with open models",
+  "url": "https://huggingface.co/blog/color-speech",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-10T00:00:00+00:00",
+  "collected_at": "2026-12-10T17:20:14.124627+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [
+   "모델·제품 출시"
+  ],
+  "tags": [
+   "open models",
+   "model"
+  ],
+  "score": 4,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "361e2de483d07cc4",
+  "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+  "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-10T00:00:00+00:00",
+  "collected_at": "2026-12-10T17:20:14.124627+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "eu"
+  ],
+  "score": 3,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
  },
  {
   "id": "33f4653d5f03f30e",
@@ -3769,6 +4345,24 @@
   "orgs": [
    "LLM·NLP"
   ],
+  "score_v2": 2
+ },
+ {
+  "id": "e45bf09adc5df035",
+  "title": "Neuralese Meaning: How Latent AI Communication Works | AgentsPulse",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZRzNFcDFfQ0RjYTc0UkpXek9yY3B3ZzFaV1Q0UGZZdzJTNFZSaERUM25PdFhtQ0x1cVM4X1NrZWJ6eHoyNHRRbmJ1TlM4SmpLNWpDUHVKT3pHRTFXdDMw?oc=5",
+  "source": "GitHub",
+  "source_type": "media",
+  "published_at": "2026-12-08T08:00:00+00:00",
+  "collected_at": "2026-12-10T17:20:14.124627+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
   "score_v2": 2
  },
  {

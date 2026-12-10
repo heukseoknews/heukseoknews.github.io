@@ -1,9 +1,9 @@
 {
  "last_run": {
-  "started_at": "2026-12-10T07:56:40.120800+00:00",
-  "finished_at": "2026-12-10T07:56:43.876351+00:00",
+  "started_at": "2026-12-10T17:20:14.124627+00:00",
+  "finished_at": "2026-12-10T17:20:17.408774+00:00",
   "candidates": 307,
-  "added": 38,
+  "added": 27,
   "failed": [],
   "noted": [],
   "blocked": {}
@@ -11,20 +11,20 @@
  "sources": {
   "OpenAI News": {
    "ok": true,
-   "last_run_at": "2026-12-10T07:56:40.120800+00:00",
-   "last_success_at": "2026-12-10T07:56:40.120800+00:00",
+   "last_run_at": "2026-12-10T17:20:14.124627+00:00",
+   "last_success_at": "2026-12-10T17:20:14.124627+00:00",
    "consecutive_failures": 0,
-   "entries": 1453,
-   "kept": 78,
+   "entries": 1455,
+   "kept": 76,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "too_old": 22
+    "too_old": 24
    },
    "filtered": [],
-   "oldest": "2026-11-03T12:00:00+00:00",
-   "newest": "2026-12-09T18:00:00+00:00",
+   "oldest": "2026-11-04T00:00:00+00:00",
+   "newest": "2026-12-10T15:00:00+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -33,20 +33,20 @@
   },
   "Google DeepMind": {
    "ok": true,
-   "last_run_at": "2026-12-10T07:56:40.120800+00:00",
-   "last_success_at": "2026-12-10T07:56:40.120800+00:00",
+   "last_run_at": "2026-12-10T17:20:14.124627+00:00",
+   "last_success_at": "2026-12-10T17:20:14.124627+00:00",
    "consecutive_failures": 0,
    "entries": 100,
-   "kept": 13,
+   "kept": 12,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "too_old": 87
+    "too_old": 88
    },
    "filtered": [],
-   "oldest": "2026-02-09T16:12:06+00:00",
-   "newest": "2026-12-08T14:20:38+00:00",
+   "oldest": "2026-02-17T13:42:20+00:00",
+   "newest": "2026-12-10T17:06:40+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -55,20 +55,20 @@
   },
   "Hugging Face Blog": {
    "ok": true,
-   "last_run_at": "2026-12-10T07:56:40.120800+00:00",
-   "last_success_at": "2026-12-10T07:56:40.120800+00:00",
+   "last_run_at": "2026-12-10T17:20:14.124627+00:00",
+   "last_success_at": "2026-12-10T17:20:14.124627+00:00",
    "consecutive_failures": 0,
-   "entries": 932,
-   "kept": 32,
+   "entries": 935,
+   "kept": 35,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "too_old": 68
+    "too_old": 65
    },
    "filtered": [],
-   "oldest": "2026-08-06T00:00:00+00:00",
-   "newest": "2026-12-09T19:14:53+00:00",
+   "oldest": "2026-08-10T16:25:36+00:00",
+   "newest": "2026-12-10T15:05:52+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -77,8 +77,8 @@
   },
   "NVIDIA Blog": {
    "ok": true,
-   "last_run_at": "2026-12-10T07:56:40.120800+00:00",
-   "last_success_at": "2026-12-10T07:56:40.120800+00:00",
+   "last_run_at": "2026-12-10T17:20:14.124627+00:00",
+   "last_success_at": "2026-12-10T17:20:14.124627+00:00",
    "consecutive_failures": 0,
    "entries": 18,
    "kept": 18,
@@ -99,8 +99,8 @@
     "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
     "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research"
    ],
-   "oldest": "2026-12-01T10:00:08+00:00",
-   "newest": "2026-12-08T16:12:03+00:00",
+   "oldest": "2026-12-01T10:00:26+00:00",
+   "newest": "2026-12-10T17:00:35+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -109,27 +109,26 @@
   },
   "TechCrunch AI": {
    "ok": true,
-   "last_run_at": "2026-12-10T07:56:40.120800+00:00",
-   "last_success_at": "2026-12-10T07:56:40.120800+00:00",
+   "last_run_at": "2026-12-10T17:20:14.124627+00:00",
+   "last_success_at": "2026-12-10T17:20:14.124627+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 7
+    "low_relevance": 6
    },
    "filtered": [
+    "Muse now integrates with Adobe, HubSpot, and more business platforms",
     "Nvidia just issued a slew of new warnings about problems with its business",
     "Former product chief at X launches trust infrastructure startup called Foil",
     "Nvidia has reduced CEO Jensen Huang’s salary to $1",
     "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-    "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-    "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too",
-    "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up"
+    "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses"
    ],
-   "oldest": "2026-12-08T20:32:13+00:00",
-   "newest": "2026-12-10T02:00:00+00:00",
+   "oldest": "2026-12-09T14:30:00+00:00",
+   "newest": "2026-12-10T16:39:55+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -138,8 +137,8 @@
   },
   "Ars Technica AI": {
    "ok": true,
-   "last_run_at": "2026-12-10T07:56:40.120800+00:00",
-   "last_success_at": "2026-12-10T07:56:40.120800+00:00",
+   "last_run_at": "2026-12-10T17:20:14.124627+00:00",
+   "last_success_at": "2026-12-10T17:20:14.124627+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
@@ -165,15 +164,15 @@
   },
   "AI타임스": {
    "ok": true,
-   "last_run_at": "2026-12-10T07:56:40.120800+00:00",
-   "last_success_at": "2026-12-10T07:56:40.120800+00:00",
+   "last_run_at": "2026-12-10T17:20:14.124627+00:00",
+   "last_success_at": "2026-12-10T17:20:14.124627+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 11
+    "low_relevance": 9
    },
    "filtered": [
     "이재명 정부, 정부 합동 '국가 사이버안보 전략' 발표",
@@ -184,11 +183,10 @@
     "오픈웨이트 '키미 K3.1 프로', 사이버 공격 능력서 '미소스 5'와 대등",
     "EU, 클라우드에도 빅테크 규제 첫 적용...MS·아마존 '게이트키퍼' 지정",
     "이순신 장군의 정신을 새기다… 사천 선진리 수변공원 역사문화 공간 조성",
-    "네이버클라우드 \"군 전용 AIDC 가동 전까지 민간 인프라 병행 활용해야\"",
-    "엔비디아 칩 밀수 추가 기소...메가스피드 중국 정보기관 연계 의혹"
+    "네이버클라우드 \"군 전용 AIDC 가동 전까지 민간 인프라 병행 활용해야\""
    ],
-   "oldest": "2026-12-09T05:30:31+00:00",
-   "newest": "2026-12-10T07:50:03+00:00",
+   "oldest": "2026-12-09T06:51:08+00:00",
+   "newest": "2026-12-10T09:44:34+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -197,8 +195,8 @@
   },
   "인공지능신문": {
    "ok": true,
-   "last_run_at": "2026-12-10T07:56:40.120800+00:00",
-   "last_success_at": "2026-12-10T07:56:40.120800+00:00",
+   "last_run_at": "2026-12-10T17:20:14.124627+00:00",
+   "last_success_at": "2026-12-10T17:20:14.124627+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
@@ -221,8 +219,8 @@
   },
   "Anthropic 공식(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-10T07:56:40.120800+00:00",
-   "last_success_at": "2026-12-10T07:56:40.120800+00:00",
+   "last_run_at": "2026-12-10T17:20:14.124627+00:00",
+   "last_success_at": "2026-12-10T17:20:14.124627+00:00",
    "consecutive_failures": 0,
    "entries": 16,
    "kept": 11,
@@ -240,7 +238,7 @@
     "[노이즈 제목] - Anthropic"
    ],
    "oldest": "2026-12-03T22:45:34+00:00",
-   "newest": "2026-12-10T06:01:01+00:00",
+   "newest": "2026-12-10T15:03:07+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -249,25 +247,26 @@
   },
   "Meta AI(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-10T07:56:40.120800+00:00",
-   "last_success_at": "2026-12-10T07:56:40.120800+00:00",
+   "last_run_at": "2026-12-10T17:20:14.124627+00:00",
+   "last_success_at": "2026-12-10T17:20:14.124627+00:00",
    "consecutive_failures": 0,
    "entries": 15,
    "kept": 15,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 5
+    "low_relevance": 6
    },
    "filtered": [
     "Exploring Visual Representations for World-Action Models",
+    "Meta Trains Universal Brain Model on 113,100 Hours",
     "LeVJEPA 1.5 Large introduced as a step in scaling its method",
     "Meta Opens Universal Brain Model, One Encoder for Five Modalities",
     "What the Mini-Frontier-Lab benchmark measures, and why it names no clear winner",
     "Meta Muse Opens to EU Adults With Shopping and Travel Tasks"
    ],
-   "oldest": "2026-12-07T07:57:52+00:00",
-   "newest": "2026-12-10T04:55:45+00:00",
+   "oldest": "2026-12-07T18:39:25+00:00",
+   "newest": "2026-12-10T10:11:01+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
