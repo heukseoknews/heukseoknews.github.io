@@ -1,9 +1,9 @@
 {
  "last_run": {
-  "started_at": "2026-12-10T01:07:53.068245+00:00",
-  "finished_at": "2026-12-10T01:07:56.282970+00:00",
-  "candidates": 304,
-  "added": 33,
+  "started_at": "2026-12-10T07:56:40.120800+00:00",
+  "finished_at": "2026-12-10T07:56:43.876351+00:00",
+  "candidates": 307,
+  "added": 38,
   "failed": [],
   "noted": [],
   "blocked": {}
@@ -11,16 +11,16 @@
  "sources": {
   "OpenAI News": {
    "ok": true,
-   "last_run_at": "2026-12-10T01:07:53.068245+00:00",
-   "last_success_at": "2026-12-10T01:07:53.068245+00:00",
+   "last_run_at": "2026-12-10T07:56:40.120800+00:00",
+   "last_success_at": "2026-12-10T07:56:40.120800+00:00",
    "consecutive_failures": 0,
    "entries": 1453,
-   "kept": 79,
+   "kept": 78,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "too_old": 21
+    "too_old": 22
    },
    "filtered": [],
    "oldest": "2026-11-03T12:00:00+00:00",
@@ -33,8 +33,8 @@
   },
   "Google DeepMind": {
    "ok": true,
-   "last_run_at": "2026-12-10T01:07:53.068245+00:00",
-   "last_success_at": "2026-12-10T01:07:53.068245+00:00",
+   "last_run_at": "2026-12-10T07:56:40.120800+00:00",
+   "last_success_at": "2026-12-10T07:56:40.120800+00:00",
    "consecutive_failures": 0,
    "entries": 100,
    "kept": 13,
@@ -55,8 +55,8 @@
   },
   "Hugging Face Blog": {
    "ok": true,
-   "last_run_at": "2026-12-10T01:07:53.068245+00:00",
-   "last_success_at": "2026-12-10T01:07:53.068245+00:00",
+   "last_run_at": "2026-12-10T07:56:40.120800+00:00",
+   "last_success_at": "2026-12-10T07:56:40.120800+00:00",
    "consecutive_failures": 0,
    "entries": 932,
    "kept": 32,
@@ -77,8 +77,8 @@
   },
   "NVIDIA Blog": {
    "ok": true,
-   "last_run_at": "2026-12-10T01:07:53.068245+00:00",
-   "last_success_at": "2026-12-10T01:07:53.068245+00:00",
+   "last_run_at": "2026-12-10T07:56:40.120800+00:00",
+   "last_success_at": "2026-12-10T07:56:40.120800+00:00",
    "consecutive_failures": 0,
    "entries": 18,
    "kept": 18,
@@ -109,15 +109,15 @@
   },
   "TechCrunch AI": {
    "ok": true,
-   "last_run_at": "2026-12-10T01:07:53.068245+00:00",
-   "last_success_at": "2026-12-10T01:07:53.068245+00:00",
+   "last_run_at": "2026-12-10T07:56:40.120800+00:00",
+   "last_success_at": "2026-12-10T07:56:40.120800+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 8
+    "low_relevance": 7
    },
    "filtered": [
     "Nvidia just issued a slew of new warnings about problems with its business",
@@ -125,12 +125,11 @@
     "Nvidia has reduced CEO Jensen Huang’s salary to $1",
     "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
     "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-    "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
-    "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-    "Interesting fact: Nvidia took Enron’s place on the S&P 500"
+    "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too",
+    "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up"
    ],
-   "oldest": "2026-12-08T20:08:46+00:00",
-   "newest": "2026-12-10T00:38:14+00:00",
+   "oldest": "2026-12-08T20:32:13+00:00",
+   "newest": "2026-12-10T02:00:00+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -139,8 +138,8 @@
   },
   "Ars Technica AI": {
    "ok": true,
-   "last_run_at": "2026-12-10T01:07:53.068245+00:00",
-   "last_success_at": "2026-12-10T01:07:53.068245+00:00",
+   "last_run_at": "2026-12-10T07:56:40.120800+00:00",
+   "last_success_at": "2026-12-10T07:56:40.120800+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
@@ -166,30 +165,30 @@
   },
   "AI타임스": {
    "ok": true,
-   "last_run_at": "2026-12-10T01:07:53.068245+00:00",
-   "last_success_at": "2026-12-10T01:07:53.068245+00:00",
+   "last_run_at": "2026-12-10T07:56:40.120800+00:00",
+   "last_success_at": "2026-12-10T07:56:40.120800+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 10
+    "low_relevance": 11
    },
    "filtered": [
+    "이재명 정부, 정부 합동 '국가 사이버안보 전략' 발표",
+    "영국, 메타 반독점 조사 착수...'뮤즈'에 유리한 왓츠앱 정책 겨냥",
+    "구글, 비트코인 개인 키 해독 시간 '21초'로 줄이는 양자 알고리즘 공개",
+    "메가스피드, 엔비디아 칩 중국 밀반출 관여 의혹 부인",
+    "에이티넘, 1조 규모 초대형 벤처펀드 결성",
     "오픈웨이트 '키미 K3.1 프로', 사이버 공격 능력서 '미소스 5'와 대등",
     "EU, 클라우드에도 빅테크 규제 첫 적용...MS·아마존 '게이트키퍼' 지정",
     "이순신 장군의 정신을 새기다… 사천 선진리 수변공원 역사문화 공간 조성",
     "네이버클라우드 \"군 전용 AIDC 가동 전까지 민간 인프라 병행 활용해야\"",
-    "엔비디아 칩 밀수 추가 기소...메가스피드 중국 정보기관 연계 의혹",
-    "업스테이지 '솔라 미니 4.5', 150B 이하 모델 중 최상위 성능 구현",
-    "전남대, 23.2억 규모 GPU 클러스터 추진…서남권 대학에 연산자원 원격 배분",
-    "독일, 주택용 태양광 고정가격 매입 2030년까지 유지 추진…10일 법안 표결",
-    "메타, 소형 모델 '뮤즈 엠버 1.1' 출시…성능 높이고 작업 비용 절반으로",
-    "구글, '나노 바나나 3' 출시…이미지 생성 넘어 전문 편집 도구로"
+    "엔비디아 칩 밀수 추가 기소...메가스피드 중국 정보기관 연계 의혹"
    ],
-   "oldest": "2026-12-08T07:50:07+00:00",
-   "newest": "2026-12-10T00:56:02+00:00",
+   "oldest": "2026-12-09T05:30:31+00:00",
+   "newest": "2026-12-10T07:50:03+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -198,24 +197,22 @@
   },
   "인공지능신문": {
    "ok": true,
-   "last_run_at": "2026-12-10T01:07:53.068245+00:00",
-   "last_success_at": "2026-12-10T01:07:53.068245+00:00",
+   "last_run_at": "2026-12-10T07:56:40.120800+00:00",
+   "last_success_at": "2026-12-10T07:56:40.120800+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 4
+    "low_relevance": 2
    },
    "filtered": [
     "글로벌 스타트업 축제 ‘컴업 2026’ 개막...세계 55개국·463개 기업·기관 참여",
-    "정부, 무인 자율주행 상용화 속도 낸다…실증도시 확대·서비스 사업자 제도화 추진",
-    "\"로보택시 넘어 개인 소유형 고도 자율주행차 시대 연다\"…美 텐서, 레벨4 자율주행차 양산 개시",
-    "한컴, ‘에이전틱 OS’ 베타 출시…해경 평정 업무 30일에서 60분으로 단축"
+    "정부, 무인 자율주행 상용화 속도 낸다…실증도시 확대·서비스 사업자 제도화 추진"
    ],
-   "oldest": "2026-12-08T00:13:13+00:00",
-   "newest": "2026-12-10T01:01:51+00:00",
+   "oldest": "2026-12-08T03:44:20+00:00",
+   "newest": "2026-12-10T07:02:47+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -224,11 +221,11 @@
   },
   "Anthropic 공식(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-10T01:07:53.068245+00:00",
-   "last_success_at": "2026-12-10T01:07:53.068245+00:00",
+   "last_run_at": "2026-12-10T07:56:40.120800+00:00",
+   "last_success_at": "2026-12-10T07:56:40.120800+00:00",
    "consecutive_failures": 0,
-   "entries": 17,
-   "kept": 12,
+   "entries": 16,
+   "kept": 11,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
@@ -242,8 +239,8 @@
     "[노이즈 제목] - Anthropic",
     "[노이즈 제목] - Anthropic"
    ],
-   "oldest": "2026-12-03T03:24:45+00:00",
-   "newest": "2026-12-09T22:36:12+00:00",
+   "oldest": "2026-12-03T22:45:34+00:00",
+   "newest": "2026-12-10T06:01:01+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -252,23 +249,25 @@
   },
   "Meta AI(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-10T01:07:53.068245+00:00",
-   "last_success_at": "2026-12-10T01:07:53.068245+00:00",
+   "last_run_at": "2026-12-10T07:56:40.120800+00:00",
+   "last_success_at": "2026-12-10T07:56:40.120800+00:00",
    "consecutive_failures": 0,
-   "entries": 10,
-   "kept": 10,
+   "entries": 15,
+   "kept": 15,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 3
+    "low_relevance": 5
    },
    "filtered": [
     "Exploring Visual Representations for World-Action Models",
-    "Mini-Frontier-Lab Benchmark: What the Results Mean",
+    "LeVJEPA 1.5 Large introduced as a step in scaling its method",
+    "Meta Opens Universal Brain Model, One Encoder for Five Modalities",
+    "What the Mini-Frontier-Lab benchmark measures, and why it names no clear winner",
     "Meta Muse Opens to EU Adults With Shopping and Travel Tasks"
    ],
    "oldest": "2026-12-07T07:57:52+00:00",
-   "newest": "2026-12-09T19:20:37+00:00",
+   "newest": "2026-12-10T04:55:45+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
