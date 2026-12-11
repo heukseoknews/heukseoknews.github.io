@@ -1,5 +1,178 @@
 [
  {
+  "id": "e07f65f3a4356402",
+  "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+  "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-11T16:10:27+00:00",
+  "collected_at": "2026-12-11T18:43:24.536762+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "raises",
+   "startup",
+   "data center"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "9dbc0fd0b014748e",
+  "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+  "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-11T16:05:06+00:00",
+  "collected_at": "2026-12-11T18:43:24.536762+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "8f9b0b042c589703",
+  "title": "Jensen Huang had another bad day in Congress",
+  "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-11T15:59:27+00:00",
+  "collected_at": "2026-12-11T18:43:24.536762+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "congress"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "7ca95df875c0ffa1",
+  "title": "Easing power grid congestion",
+  "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+  "source": "Google DeepMind",
+  "source_type": "press",
+  "published_at": "2026-12-11T14:59:34+00:00",
+  "collected_at": "2026-12-11T18:43:24.536762+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Google DeepMind",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "940b8173a5a1a259",
+  "title": "Meta's Universal Brain Model Reads 5 Brain Signals",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaFdKM0hkOVF1VTdscDN3eWUwdzFVSGNRZ09aTU81Zy1YS0xTLW1aenV6dk9iLWw3S3ZpSE01YU1pUXNacTFqX1pnOTVybU44amVfQktITFJtTTE5azdnekJLWGZRcjR1QVJaOXNEMlRQTnN0cWZkQlVXRUpuSV9iQnFNLUM4d3hyZ0Mzc3pmbXVFM2c?oc=5",
+  "source": "Technology Org",
+  "source_type": "media",
+  "published_at": "2026-12-11T14:35:00+00:00",
+  "collected_at": "2026-12-11T18:43:24.536762+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "model"
+  ],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": false,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [],
+  "cluster_id": "f16fd536ac09874e",
+  "cluster_size": 6,
+  "cluster_sources": 6,
+  "score_v2": 2
+ },
+ {
+  "id": "acf8ac5a4d7eebcf",
+  "title": "Inside Anthropic \\ Episode 1",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nM2lWZGJrSkhNdTh2MlVoc0pFZElGZmpxN2hGY3hqQjFpWGVjdk1pdFViMVhuSFRVeEw4c0E4Um1salBoWG9SS1NJMGdHWUtqWDJ5a2JYZ1JwdE5IUUJLS1Z5Nkk?oc=5",
+  "source": "Anthropic",
+  "source_type": "press",
+  "published_at": "2026-12-11T14:04:16+00:00",
+  "collected_at": "2026-12-11T18:43:24.536762+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [],
+  "cluster_id": "f6230e06f7a4c77e",
+  "cluster_size": 3,
+  "cluster_sources": 1,
+  "score_v2": 3
+ },
+ {
+  "id": "02f14e1291a85552",
+  "title": "Inside Anthropic \\ Episode 2",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VT0NBUjYtMm8yZXhDcDJKT25wTHdwUDZMODhBRUxnTDJpRGRqa0xZWWI0ZmJpamV5RjF2ZGRYdDk3V0tmTUxUXzBhNzM4ZWVpeFVZWmlmRDhjc0FqZldlS2FHZXJ4XzhLRDgtRVpYT09oUQ?oc=5",
+  "source": "Anthropic",
+  "source_type": "press",
+  "published_at": "2026-12-11T14:04:15+00:00",
+  "collected_at": "2026-12-11T18:43:24.536762+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [],
+  "cluster_id": "f6230e06f7a4c77e",
+  "cluster_size": 3,
+  "cluster_sources": 1,
+  "score_v2": 3
+ },
+ {
+  "id": "f6230e06f7a4c77e",
+  "title": "Inside Anthropic",
+  "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5xMWIyUWxOU050WjNLeXFEZ1VqMS1sSjVzV3FYdEszRGQ3c2ltMThpbktoVlBCTHVwbFVPWmNEV1lndTVwaGlKOA?oc=5",
+  "source": "Anthropic",
+  "source_type": "press",
+  "published_at": "2026-12-11T13:58:45+00:00",
+  "collected_at": "2026-12-11T18:43:24.536762+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [],
+  "cluster_id": "f6230e06f7a4c77e",
+  "cluster_size": 3,
+  "cluster_sources": 1,
+  "score_v2": 3,
+  "cluster_lead": true
+ },
+ {
   "id": "6ad86394c122d2a4",
   "title": "가트너, 내년 글로벌 스마트 로봇 매출 71조원 전망…2029년 다기능 로봇이 시장 주도",
   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43193",
@@ -1144,6 +1317,65 @@
   "score_v2": 2
  },
  {
+  "id": "3b891474f1ec041d",
+  "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+  "url": "https://huggingface.co/blog/training-swarms-part-2",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-11T00:00:00+00:00",
+  "collected_at": "2026-12-11T18:43:24.536762+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "5232e4b68b587092",
+  "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+  "url": "https://huggingface.co/blog/hf-s3ream",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-11T00:00:00+00:00",
+  "collected_at": "2026-12-11T18:43:24.536762+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [],
+  "score": 4,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [
+   "Amazon",
+   "Hugging Face"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "e81222d1930030d5",
+  "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+  "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-11T00:00:00+00:00",
+  "collected_at": "2026-12-11T18:43:24.536762+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 2
+ },
+ {
   "id": "bf80aee41de286e7",
   "title": "Recursive Self-Improvement and the Pace of AI Progress",
   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rVWF0cTZXOWViN2dSTUs5MVlnMkw0OFc1ZFpFN1dfOWJRQU1pbFJUVWI2MFo2cFVjM3p2d3YtbE5Jdmkzd0V6aFZoLWwzS3NyYURPanZXVGVTZUVhMU9GTUFqeURtbXFx?oc=5",
@@ -1692,8 +1924,8 @@
   ],
   "orgs": [],
   "cluster_id": "f16fd536ac09874e",
-  "cluster_size": 4,
-  "cluster_sources": 4,
+  "cluster_size": 6,
+  "cluster_sources": 6,
   "score_v2": 4
  },
  {
@@ -1784,8 +2016,8 @@
   ],
   "orgs": [],
   "cluster_id": "f16fd536ac09874e",
-  "cluster_size": 4,
-  "cluster_sources": 4,
+  "cluster_size": 6,
+  "cluster_sources": 6,
   "score_v2": 2
  },
  {
@@ -1907,8 +2139,35 @@
    "LLM·NLP"
   ],
   "cluster_id": "f16fd536ac09874e",
-  "cluster_size": 4,
-  "cluster_sources": 4,
+  "cluster_size": 6,
+  "cluster_sources": 6,
+  "score_v2": 4
+ },
+ {
+  "id": "ba6e817af6681169",
+  "title": "Meta brings the foundation model approach behind modern AI to brain research",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5GWV9BRi1ZZGFCOFhzNDN5MUNLdGNiWFkwMy04bWM2YlB5di1sRktERUJ0dEZMUGZYeGNsRERpVUJ1MXdMNEVJ?oc=5",
+  "source": "the-decoder.com",
+  "source_type": "media",
+  "published_at": "2026-12-10T08:32:45+00:00",
+  "collected_at": "2026-12-11T18:43:24.536762+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "model"
+  ],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "cluster_id": "f16fd536ac09874e",
+  "cluster_size": 6,
+  "cluster_sources": 6,
   "score_v2": 4,
   "cluster_lead": true
  },
@@ -2378,8 +2637,8 @@
   "orgs": [],
   "score_v2": 2,
   "cluster_id": "f16fd536ac09874e",
-  "cluster_size": 4,
-  "cluster_sources": 4
+  "cluster_size": 6,
+  "cluster_sources": 6
  },
  {
   "id": "0e309f9ef20c8134",

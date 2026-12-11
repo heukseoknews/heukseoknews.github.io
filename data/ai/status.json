@@ -1,9 +1,9 @@
 {
  "last_run": {
-  "started_at": "2026-12-11T09:27:29.300620+00:00",
-  "finished_at": "2026-12-11T09:27:32.821947+00:00",
-  "candidates": 309,
-  "added": 33,
+  "started_at": "2026-12-11T18:43:24.536762+00:00",
+  "finished_at": "2026-12-11T18:43:28.290838+00:00",
+  "candidates": 316,
+  "added": 12,
   "failed": [],
   "noted": [],
   "blocked": {}
@@ -11,20 +11,20 @@
  "sources": {
   "OpenAI News": {
    "ok": true,
-   "last_run_at": "2026-12-11T09:27:29.300620+00:00",
-   "last_success_at": "2026-12-11T09:27:29.300620+00:00",
+   "last_run_at": "2026-12-11T18:43:24.536762+00:00",
+   "last_success_at": "2026-12-11T18:43:24.536762+00:00",
    "consecutive_failures": 0,
-   "entries": 1457,
-   "kept": 76,
+   "entries": 1458,
+   "kept": 77,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "too_old": 24
+    "too_old": 23
    },
    "filtered": [],
-   "oldest": "2026-11-04T07:00:00+00:00",
-   "newest": "2026-12-10T15:00:00+00:00",
+   "oldest": "2026-11-04T14:30:00+00:00",
+   "newest": "2026-12-11T00:00:00+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -33,8 +33,8 @@
   },
   "Google DeepMind": {
    "ok": true,
-   "last_run_at": "2026-12-11T09:27:29.300620+00:00",
-   "last_success_at": "2026-12-11T09:27:29.300620+00:00",
+   "last_run_at": "2026-12-11T18:43:24.536762+00:00",
+   "last_success_at": "2026-12-11T18:43:24.536762+00:00",
    "consecutive_failures": 0,
    "entries": 100,
    "kept": 12,
@@ -45,8 +45,8 @@
     "too_old": 88
    },
    "filtered": [],
-   "oldest": "2026-02-17T13:42:20+00:00",
-   "newest": "2026-12-10T17:06:40+00:00",
+   "oldest": "2026-02-18T16:01:38+00:00",
+   "newest": "2026-12-11T14:59:34+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -55,20 +55,20 @@
   },
   "Hugging Face Blog": {
    "ok": true,
-   "last_run_at": "2026-12-11T09:27:29.300620+00:00",
-   "last_success_at": "2026-12-11T09:27:29.300620+00:00",
+   "last_run_at": "2026-12-11T18:43:24.536762+00:00",
+   "last_success_at": "2026-12-11T18:43:24.536762+00:00",
    "consecutive_failures": 0,
-   "entries": 935,
-   "kept": 33,
+   "entries": 937,
+   "kept": 35,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "too_old": 67
+    "too_old": 65
    },
    "filtered": [],
-   "oldest": "2026-08-10T16:25:36+00:00",
-   "newest": "2026-12-10T19:15:09+00:00",
+   "oldest": "2026-08-12T16:14:36+00:00",
+   "newest": "2026-12-11T00:00:00+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -77,8 +77,8 @@
   },
   "NVIDIA Blog": {
    "ok": true,
-   "last_run_at": "2026-12-11T09:27:29.300620+00:00",
-   "last_success_at": "2026-12-11T09:27:29.300620+00:00",
+   "last_run_at": "2026-12-11T18:43:24.536762+00:00",
+   "last_success_at": "2026-12-11T18:43:24.536762+00:00",
    "consecutive_failures": 0,
    "entries": 18,
    "kept": 18,
@@ -109,17 +109,19 @@
   },
   "TechCrunch AI": {
    "ok": true,
-   "last_run_at": "2026-12-11T09:27:29.300620+00:00",
-   "last_success_at": "2026-12-11T09:27:29.300620+00:00",
+   "last_run_at": "2026-12-11T18:43:24.536762+00:00",
+   "last_success_at": "2026-12-11T18:43:24.536762+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 7
+    "low_relevance": 9
    },
    "filtered": [
+    "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "Jensen Huang had another bad day in Congress",
     "Nvidia’s stock gives back its Huang bump entirely",
     "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
     "Muse now integrates with Adobe, HubSpot, and more business platforms",
@@ -128,8 +130,8 @@
     "Nvidia has reduced CEO Jensen Huang’s salary to $1",
     "Senator Hawley introduces a data center moratorium bill, the first from a Republican"
    ],
-   "oldest": "2026-12-09T17:50:19+00:00",
-   "newest": "2026-12-11T07:41:20+00:00",
+   "oldest": "2026-12-09T20:53:13+00:00",
+   "newest": "2026-12-11T16:10:27+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -138,8 +140,8 @@
   },
   "Ars Technica AI": {
    "ok": true,
-   "last_run_at": "2026-12-11T09:27:29.300620+00:00",
-   "last_success_at": "2026-12-11T09:27:29.300620+00:00",
+   "last_run_at": "2026-12-11T18:43:24.536762+00:00",
+   "last_success_at": "2026-12-11T18:43:24.536762+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
@@ -165,8 +167,8 @@
   },
   "AI타임스": {
    "ok": true,
-   "last_run_at": "2026-12-11T09:27:29.300620+00:00",
-   "last_success_at": "2026-12-11T09:27:29.300620+00:00",
+   "last_run_at": "2026-12-11T18:43:24.536762+00:00",
+   "last_success_at": "2026-12-11T18:43:24.536762+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
@@ -197,8 +199,8 @@
   },
   "인공지능신문": {
    "ok": true,
-   "last_run_at": "2026-12-11T09:27:29.300620+00:00",
-   "last_success_at": "2026-12-11T09:27:29.300620+00:00",
+   "last_run_at": "2026-12-11T18:43:24.536762+00:00",
+   "last_success_at": "2026-12-11T18:43:24.536762+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
@@ -221,11 +223,11 @@
   },
   "Anthropic 공식(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-11T09:27:29.300620+00:00",
-   "last_success_at": "2026-12-11T09:27:29.300620+00:00",
+   "last_run_at": "2026-12-11T18:43:24.536762+00:00",
+   "last_success_at": "2026-12-11T18:43:24.536762+00:00",
    "consecutive_failures": 0,
-   "entries": 20,
-   "kept": 15,
+   "entries": 23,
+   "kept": 18,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
@@ -240,7 +242,7 @@
     "[노이즈 제목] - Anthropic"
    ],
    "oldest": "2026-12-04T19:45:35+00:00",
-   "newest": "2026-12-11T08:36:43+00:00",
+   "newest": "2026-12-11T16:09:00+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -249,27 +251,27 @@
   },
   "Meta AI(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-11T09:27:29.300620+00:00",
-   "last_success_at": "2026-12-11T09:27:29.300620+00:00",
+   "last_run_at": "2026-12-11T18:43:24.536762+00:00",
+   "last_success_at": "2026-12-11T18:43:24.536762+00:00",
    "consecutive_failures": 0,
-   "entries": 16,
-   "kept": 16,
+   "entries": 17,
+   "kept": 17,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 7
    },
    "filtered": [
+    "Meta's Universal Brain Model Reads 5 Brain Signals",
     "Exploring Visual Representations for World-Action Models",
     "LeVJEPA 1.5 Large introduced as a step in scaling its method",
-    "Meta's Brain Decoder Unveiled: Reconstructing Video and Dialogue From 30 Seconds of Brain Signals",
     "Meta Trains Universal Brain Model on 113,100 Hours",
+    "Meta's Brain Decoder Unveiled: Reconstructing Video and Dialogue From 30 Seconds of Brain Signals",
     "Meta Opens Universal Brain Model, One Encoder for Five Modalities",
-    "Meta's Brain Perception Decoder Reconstructs Movies People Watched From Their fMRI Scans — Video, Sound And Dialogue Together",
-    "Meta Muse Opens to EU Adults With Shopping and Travel Tasks"
+    "Meta's Brain Perception Decoder Reconstructs Movies People Watched From Their fMRI Scans — Video, Sound And Dialogue Together"
    ],
-   "oldest": "2026-12-08T17:09:37+00:00",
-   "newest": "2026-12-11T06:58:37+00:00",
+   "oldest": "2026-12-09T08:02:44+00:00",
+   "newest": "2026-12-11T14:35:00+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
