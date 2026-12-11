@@ -1,5 +1,683 @@
 [
  {
+  "id": "6a7ff4ee34776d20",
+  "title": "아마존, 내년부터 '알렉사' 탑재 모바일 기기 잇달아 출시",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218335",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-11T03:46:01+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "출시"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [
+   "Amazon"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "6299b88e0aede959",
+  "title": "IBM·레드햇, AI로 미공개 오픈소스 보안 취약점 1000건 이상 찾아 해결…소프트웨어 공급망 보안 강화",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43174",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-11T03:31:18+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "공개",
+   "오픈소스"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "79b2e91000f8da92",
+  "title": "단백질 구조 넘어 생명현상의 작동 원리까지…구글 딥마인드, ‘알파폴드 키놈’ 공개",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43154",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-11T03:18:28+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "공개"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
+  "id": "2ef5a078855f567b",
+  "title": "엔비디아, 해외 사업 전면 개편 추진...\"AI 칩 판매 대신 임대\"",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218333",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-11T03:06:10+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "06adf04fae7cb22d",
+  "title": "구글, 차세대 음성인식 AI 모델 2종 공개…93개 언어·최대 8시간 음성 한 번에 텍스트로",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43153",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-11T03:02:45+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "공개",
+   "모델"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [
+   "음성·오디오"
+  ],
+  "score_v2": 4
+ },
+ {
+  "id": "695e22f2c7cccd1e",
+  "title": "정부, LG 계열사 사이버 침해사고 민관합동조사단 구성",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218330",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-11T02:57:45+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "정부"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "87c67d9757492eef",
+  "title": "World Mechanics Raises $30M in Pre-Seed Funding for Physical AI Interpretability",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZE9CdG54WjhIT2ZBcmxqVlRvNmxCQWh5SFp6cGttMEpfaWNGWmUwWEdHbURMb1NZc1hjVk9nNVl5VDNjRU1DeTdfa2lBNWVHd20xWUVwa3JFSFRRR3RkeXlvMVJoajJUV2pQSTJwTUQyM3hMSkEzRlNSUE9iWFRWQ1ZOVUtBUlMzVDhsQy0xeTF4Ym9CWFQ3NC1nQUVNdHdGWkg2cndRdnFMb2Y1VVF4Nkd5OUg0M3ZjZEY4dWNUYw?oc=5",
+  "source": "HPCwire",
+  "source_type": "media",
+  "published_at": "2026-12-11T02:57:30+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "raises",
+   "funding"
+  ],
+  "score": 4,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "월드모델·로보틱스"
+  ],
+  "cluster_id": "aee14a8a8a2b24de",
+  "cluster_size": 4,
+  "cluster_sources": 4,
+  "score_v2": 4
+ },
+ {
+  "id": "db8644973e52483c",
+  "title": "가트너 \"2027년 스마트 로봇 매출 71조...다기능 로봇이 주도\"",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218336",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-11T02:57:23+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [
+   "모델·제품 출시"
+  ],
+  "tags": [
+   "매출",
+   "기능"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "abe84ebf7546938c",
+  "title": "휴머노이드·자율주행 AI 시장 진입 가속…산업부, 선제적 규제혁신으로 전환",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43151",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-11T02:55:35+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [
+   "업계·투자 동향"
+  ],
+  "tags": [
+   "규제",
+   "시장"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 4
+ },
+ {
+  "id": "b6c6ab610d0db0ae",
+  "title": "\"다음 정차역은 '홍대입구(라이너 AI)역'\"...AI 기업 첫 지하철 역명 등장",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218331",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-11T02:53:29+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "96caa187b5987ad2",
+  "title": "\"텍스트·이미지·음성 하나로\"...카카오, 1.3B 초경량 옴니모달 모델 공개",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218324",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-11T02:50:15+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "공개",
+   "모델"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [
+   "카카오"
+  ],
+  "orgs": [
+   "음성·오디오"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "0e56a1ef7d9e896c",
+  "title": "500만 국민 참여한 전 국민 AI 경진대회…내년 AI 에이전트·피지컬 AI로 확대",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43150",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-11T02:38:18+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP",
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "7bba94291d20d9b5",
+  "title": "서울아산병원, 현장 직원이 주도하는 AI 의료 혁신…업무개선 아이디어 250건 발굴",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43142",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-11T02:29:42+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "35b4a63d3cc67052",
+  "title": "KB금융, 소비자생활협동조합 AI 전환에 10억원 지원…지역사회 디지털 격차 해소",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43141",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-11T01:49:02+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "5bdecc29ce311baa",
+  "title": "Nvidia’s stock gives back its Huang bump entirely",
+  "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-11T00:55:42+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "stock"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "8f04cf795bababb1",
+  "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
+  "source": "Anthropic",
+  "source_type": "press",
+  "published_at": "2026-12-11T00:35:13+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "alignment",
+   "risk"
+  ],
+  "score": 4,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "f42cda4fca01ea72",
+  "title": "Meta's Brain Decoder Unveiled: Reconstructing Video and Dialogue From 30 Seconds of Brain Signals",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiUDBjVTFWd2JCaXVJRFI3cFg1ejhXN3M0Ung1c3haRlcybGhmMnlYUE9oOTcteDZFc1Z3emhjMktEVldsdXU2LWNoMC1FSXVZNmtnUS1aWTVmMFc1blJrRFl0TlR3Q09ERjRmYkg4QTgxcW5MS0E?oc=5",
+  "source": "BigGo Finance",
+  "source_type": "media",
+  "published_at": "2026-12-11T00:05:00+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "unveiled"
+  ],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": false,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [],
+  "cluster_id": "4425b01c46eceaeb",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 2,
+  "cluster_lead": true
+ },
+ {
+  "id": "c272997b888ace00",
+  "title": "[AI리더의 서가] QA를 넘어 개발자도 알아야 할 AI 에이전트 품질 가이드",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218092",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-11T00:00:00+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "개발자"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "bf80aee41de286e7",
+  "title": "Recursive Self-Improvement and the Pace of AI Progress",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rVWF0cTZXOWViN2dSTUs5MVlnMkw0OFc1ZFpFN1dfOWJRQU1pbFJUVWI2MFo2cFVjM3p2d3YtbE5Jdmkzd0V6aFZoLWwzS3NyYURPanZXVGVTZUVhMU9GTUFqeURtbXFx?oc=5",
+  "source": "Anthropic",
+  "source_type": "press",
+  "published_at": "2026-12-10T22:13:54+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "81eb4cc3d9b6669f",
+  "title": "Understanding the acceleration in AI capabilities",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51QTRxWnJTTHRGM29tMWU3Q3BGX1p6S0JUNzVfSmRZa19WcTJqMjZ2U2Y0UnkybkExQk5CbVRNTHdUQWx0RC1qYlp0TFk5MU16b1lRUTdzT3pJeTlIeDQtekd6RWN6X09iaU1adUtLNHU0STFR?oc=5",
+  "source": "Anthropic",
+  "source_type": "press",
+  "published_at": "2026-12-10T22:05:24+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "bb8e2b060ada895d",
+  "title": "[12월10일] \"34년 치 수학 난제를 반년 만에\"…AI가 바꾸는 과학의 속도",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218294",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-10T22:00:00+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "7918e14c7f3aec75",
+  "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+  "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-10T21:20:03+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "chip"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "46bdec8276a7df42",
+  "title": "Google engineer resigns over ‘reckless pace of AI development’",
+  "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-10T21:14:59+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "4d92ee9ac6679e9c",
+  "title": "아모데이, 타임 ‘올해의 인물’…2년 연속 AI 주역 선정",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218318",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-10T20:20:47+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "a4ab80caa1af117a",
+  "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+  "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-12-10T19:48:22+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "release"
+  ],
+  "score": 3,
+  "feed_name": "Ars Technica AI",
+  "relevant": true,
+  "companies": [
+   "Amazon"
+  ],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
+  "id": "d815834b009cf8a9",
+  "title": "엔비디아, 지연된 분기보고서 제출…젠슨 황 기본급 1달러로 삭감",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218317",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-10T19:35:00+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "413991a54afca56a",
+  "title": "The Open Data Behind Nemotron Models",
+  "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-10T19:15:09+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "model"
+  ],
+  "score": 3,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "e8b10d63d39d46ec",
+  "title": "Gemini in Chrome can now automatically apply saved AI skills",
+  "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-10T18:49:39+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "4425b01c46eceaeb",
+  "title": "Meta's Brain Perception Decoder Reconstructs Movies People Watched From Their fMRI Scans — Video, Sound And Dialogue Together",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWktncU03VTVTMVNpMXN3VHpxdk0zUWIxUklvMG5Qck02Z1N2NVFXVi1lYmN0SEdqM0dtSFhoY1N0N1E0WXVzN25Qd2xGRHpaMDlNam5SblpET1hRalRyY2hpNWtsdndEZldOUHloeDVwcmpINWpuRktEZnBTU0d1U3NpV3MxeEpYcl9WM3FGTXBlVmRzOVJ5cmtuWEtCZXRtTDBTQWdXeWNxT29rTDhXMVRXcWIySnRCTF91WkktYW5JREdnWUNuYTAtWEtZdllmaWZQUG9PcFg5ZnNDbjRTXzJn?oc=5",
+  "source": "OfficeChai",
+  "source_type": "media",
+  "published_at": "2026-12-10T18:36:37+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": false,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [],
+  "cluster_id": "4425b01c46eceaeb",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 1
+ },
+ {
+  "id": "f87567f9e0432397",
+  "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+  "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-12-10T17:25:57+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Ars Technica AI",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "16efcc2507a08bf1",
+  "title": "Download the data — Your thoughts on AI",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JNlBHV3huZnlSaGx6ZVBwdERzWjkzcDMxUWd3X29EaUdWYW9kZC1UM1ZJZ3BVbEFXTzdBSVpXSlRTODhDSXVuTTg5aWlvWG9WbmZCZG1VX29uSkhaWkh5aGV6UVE2c21ZS0FhZ3dn?oc=5",
+  "source": "Anthropic",
+  "source_type": "press",
+  "published_at": "2026-12-10T17:08:12+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "dd9a0240add91cd1",
+  "title": "What half a million people want from AI — Your thoughts on AI",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wVUNCaDZfTERaaUFwUXlibEYxaXF0dVNpeV9IUmRvMmRidElGQ2VXemN6MDRuUllzdmFvYUJXdHhkM1ltTWZVTzdoNHJacGFuSkdvTDh5Ylhyd1RPMnd2RXhrcU1kc2tyVUhjUjBR?oc=5",
+  "source": "Anthropic",
+  "source_type": "press",
+  "published_at": "2026-12-10T17:08:11+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
   "id": "a66c1182f9780ed0",
   "title": "Accurate, robust transcription for real-world audio",
   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
@@ -199,6 +877,48 @@
   "feed_name": "TechCrunch AI",
   "relevant": true,
   "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "262bf506e3e1dae9",
+  "title": "Additional privacy information for Australian users",
+  "url": "https://openai.com/policies/au-privacy-information",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-10T12:00:00+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "privacy"
+  ],
+  "score": 3,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "03e5cc3d0914ff87",
+  "title": "Muse Glimmer: Meta's open AI model that runs on laptops",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfLU1PdjN5ZlZVQVZlbFVyaFF4R3ZzV290ZXk2X2VOM0x1RnJqRGpoOU9RbE1FdUd3cGkyUXBWSl9teDc4SjI5aGtFMmUwVTQ5T0VrOUppSHlyRUVXR2xKdndyWUE?oc=5",
+  "source": "Tbreak UAE",
+  "source_type": "media",
+  "published_at": "2026-12-10T11:09:43+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "model"
+  ],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
   "orgs": [],
   "score_v2": 3
  },
@@ -486,6 +1206,24 @@
   ],
   "orgs": [],
   "score_v2": 3
+ },
+ {
+  "id": "4009cd96dd729370",
+  "title": "Reconstructing molecular structures with AI",
+  "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-10T08:00:00+00:00",
+  "collected_at": "2026-12-11T03:53:57.880416+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
  },
  {
   "id": "2d7f189a3fe660ea",
@@ -865,9 +1603,9 @@
    "월드모델·로보틱스"
   ],
   "cluster_id": "aee14a8a8a2b24de",
-  "cluster_size": 3,
-  "cluster_sources": 3,
-  "score_v2": 3
+  "cluster_size": 4,
+  "cluster_sources": 4,
+  "score_v2": 4
  },
  {
   "id": "f16fd536ac09874e",
@@ -1703,10 +2441,10 @@
   "orgs": [
    "월드모델·로보틱스"
   ],
-  "score_v2": 3,
+  "score_v2": 4,
   "cluster_id": "aee14a8a8a2b24de",
-  "cluster_size": 3,
-  "cluster_sources": 3,
+  "cluster_size": 4,
+  "cluster_sources": 4,
   "cluster_lead": true
  },
  {
@@ -1837,10 +2575,10 @@
   "relevant": true,
   "companies": [],
   "orgs": [],
-  "score_v2": 3,
+  "score_v2": 4,
   "cluster_id": "aee14a8a8a2b24de",
-  "cluster_size": 3,
-  "cluster_sources": 3
+  "cluster_size": 4,
+  "cluster_sources": 4
  },
  {
   "id": "28093f77227eb7cb",
