@@ -1,5 +1,240 @@
 [
  {
+  "id": "69ecb443a8a6e7a6",
+  "title": "무역 통계 찾아오랬더니…오픈AI 에이전트, 외부 서버 무단 이용",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218376",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-12T09:37:19+00:00",
+  "collected_at": "2026-12-12T09:57:04.825162+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [
+   "통계·ML·시계열",
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "a4493a8d389de1af",
+  "title": "영국, AI 안전 주도권 확보에 총력…G20 앞두고 미·중 협약 중재 나서",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218375",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-12T09:04:20+00:00",
+  "collected_at": "2026-12-12T09:57:04.825162+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "안전"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "b5fc245f430f374c",
+  "title": "MS, 자체 코딩 AI로 오픈AI 맹추격…GPT-6.3과 2점 차",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218374",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-12T08:27:23+00:00",
+  "collected_at": "2026-12-12T09:57:04.825162+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "코딩"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "c86fee92dcb8ff57",
+  "title": "[기고] 원가 검산, 품질 판정도 AI에 맡기려면...제조 AX의 세 가지 역설",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218342",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-12T08:01:20+00:00",
+  "collected_at": "2026-12-12T09:57:04.825162+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "AX"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "8f19cfedf434a768",
+  "title": "GPT-6.2, 분자 구조 분석서 전문가 수준…프로그램도 직접 개발",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218367",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-12T07:27:20+00:00",
+  "collected_at": "2026-12-12T09:57:04.825162+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "dc484c8899209d43",
+  "title": "구글, '제미나이 4'로 수학 난제 해결…증명 코드만 17억8000만줄",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218371",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-12T07:14:35+00:00",
+  "collected_at": "2026-12-12T09:57:04.825162+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "ebb6ddb155902d65",
+  "title": "미니맥스, 암호 해독 능력에 ‘M4’ 기능 제한…중국 AI도 공개 수위 조절",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218365",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-12T06:51:58+00:00",
+  "collected_at": "2026-12-12T09:57:04.825162+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "공개",
+   "기능"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "a7d7f349ecdf0f15",
+  "title": "미국 17개 주 실업보험 시스템 사이버 공격…메릴랜드 비상사태 선포",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218370",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-12T06:25:05+00:00",
+  "collected_at": "2026-12-12T09:57:04.825162+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "9e80dc2ed3f7ec97",
+  "title": "머스크, 데이터센터 소음 막으려 20m 높이 방음벽 건설",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218373",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-12T06:10:05+00:00",
+  "collected_at": "2026-12-12T09:57:04.825162+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "데이터센터"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "7008d354a2018faf",
+  "title": "챗GPT, 컴퓨터 상담 중 뇌졸중 의심 증세 포착…응급실 권고",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218366",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-12T05:59:48+00:00",
+  "collected_at": "2026-12-12T09:57:04.825162+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "aa33a8aa05d8a2f7",
+  "title": "AI 통제권, 모델에서 컴퓨팅 인프라로…美 스팬버거 버지니아주 주지사, 위험 AI 연산 제한 입법 추진",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43198",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-12T03:47:23+00:00",
+  "collected_at": "2026-12-12T09:57:04.825162+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [
+   "모델·제품 출시"
+  ],
+  "tags": [
+   "모델",
+   "위험"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
   "id": "24df6d15a4022d2d",
   "title": "실명 예방 돕는 AI, 당뇨망막병증 검사 100만건 돌파…구글, 의료 AI 연구 10년 성과 공개",
   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43197",
@@ -448,6 +683,29 @@
   "cluster_lead": true
  },
  {
+  "id": "e733607ab4c30645",
+  "title": "Universal Brain Model Unifies Brain Scans",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcGRNZkROaTZXczFaeG5rTHFVVllZd3pfNW80LVFxYW9NclZtYUFrSTJ4dF80XzYtdjJqWThnYWNJeVZqeVQ3bFZqRFNaR1JfOFRnNXdZWnlkOEIzNVpWQ2xsME96SDBzak9kM0ZrX2thYnMwVVNKYVBrd3VTR3JWTg?oc=5",
+  "source": "App Developer Magazine",
+  "source_type": "media",
+  "published_at": "2026-12-11T18:00:23+00:00",
+  "collected_at": "2026-12-12T09:57:04.825162+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "model"
+  ],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "f16fd536ac09874e",
+  "cluster_size": 7,
+  "cluster_sources": 7,
+  "score_v2": 2
+ },
+ {
   "id": "1c4238c4c3722b3e",
   "title": "PSIVal: Measuring Personal Superintelligence Over Long Horizons",
   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ZQ1VRVWhwaU45U29aeElkeXd2THluSFUtVXIxVkMxMDgzVE96TkVaOGtDZ2NSZkxZU0hBazFWeVZmcHpsZlpHVldDMGo?oc=5",
@@ -567,8 +825,8 @@
   ],
   "orgs": [],
   "cluster_id": "f16fd536ac09874e",
-  "cluster_size": 6,
-  "cluster_sources": 6,
+  "cluster_size": 7,
+  "cluster_sources": 7,
   "score_v2": 2
  },
  {
@@ -2393,8 +2651,8 @@
   ],
   "orgs": [],
   "cluster_id": "f16fd536ac09874e",
-  "cluster_size": 6,
-  "cluster_sources": 6,
+  "cluster_size": 7,
+  "cluster_sources": 7,
   "score_v2": 4
  },
  {
@@ -2485,8 +2743,8 @@
   ],
   "orgs": [],
   "cluster_id": "f16fd536ac09874e",
-  "cluster_size": 6,
-  "cluster_sources": 6,
+  "cluster_size": 7,
+  "cluster_sources": 7,
   "score_v2": 2
  },
  {
@@ -2608,8 +2866,8 @@
    "LLM·NLP"
   ],
   "cluster_id": "f16fd536ac09874e",
-  "cluster_size": 6,
-  "cluster_sources": 6,
+  "cluster_size": 7,
+  "cluster_sources": 7,
   "score_v2": 4
  },
  {
@@ -2635,8 +2893,8 @@
    "LLM·NLP"
   ],
   "cluster_id": "f16fd536ac09874e",
-  "cluster_size": 6,
-  "cluster_sources": 6,
+  "cluster_size": 7,
+  "cluster_sources": 7,
   "score_v2": 4,
   "cluster_lead": true
  },
@@ -3106,8 +3364,8 @@
   "orgs": [],
   "score_v2": 2,
   "cluster_id": "f16fd536ac09874e",
-  "cluster_size": 6,
-  "cluster_sources": 6
+  "cluster_size": 7,
+  "cluster_sources": 7
  },
  {
   "id": "0e309f9ef20c8134",
