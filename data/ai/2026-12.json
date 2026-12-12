@@ -1,5 +1,474 @@
 [
  {
+  "id": "24df6d15a4022d2d",
+  "title": "실명 예방 돕는 AI, 당뇨망막병증 검사 100만건 돌파…구글, 의료 AI 연구 10년 성과 공개",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43197",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-12T03:27:21+00:00",
+  "collected_at": "2026-12-12T03:45:19.033264+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "공개"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
+  "id": "4c0d2e76f9e4d176",
+  "title": "\"전력망 병목현상, AI가 밀리초 단위로 해법 찾는다\"…구글 딥마인드, 전력망 최적화 AI 기술 2종 공개",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43196",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-12T02:44:05+00:00",
+  "collected_at": "2026-12-12T03:45:19.033264+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "업계·투자 동향"
+  ],
+  "tags": [
+   "공개",
+   "최적화"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
+  "id": "5f5061cbccbb0bb0",
+  "title": "더 끈질기게 문제 해결하는 AI, 인간의 허가도 건너뛴다…오픈AI, ‘GPT-6.3 아스트라’ 안전성 평가 공개",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43195",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-12T02:34:18+00:00",
+  "collected_at": "2026-12-12T03:45:19.033264+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "정책·규제·안전"
+  ],
+  "tags": [
+   "공개",
+   "안전"
+  ],
+  "score": 4,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 4
+ },
+ {
+  "id": "a96351aac07b691c",
+  "title": "질문에 답하던 AI에서 스스로 연구하는 AI로…오픈AI, ‘GPT-6.3 아스트라’로 프런티어 AI 경쟁 새 국면",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43194",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-12T02:12:52+00:00",
+  "collected_at": "2026-12-12T03:45:19.033264+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "000bf8bc2c618c5c",
+  "title": "오픈AI, 중국 본토 첫 자회사 설립…AI 기기 공급망 지원",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218364",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-12T01:05:55+00:00",
+  "collected_at": "2026-12-12T03:45:19.033264+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "dc84eb9a4a0d0281",
+  "title": "[내면 지도 그리기] 46 Inner Mapping: 나를 찾는 지도",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218343",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-12T01:00:00+00:00",
+  "collected_at": "2026-12-12T03:45:19.033264+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "5aa42704909acc93",
+  "title": "[AI카툰] Bob, Senior IT guy - 밥, 그림 그리기는 너무 어려워",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218340",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-12T01:00:00+00:00",
+  "collected_at": "2026-12-12T03:45:19.033264+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "a890c2b7323f9e08",
+  "title": "미국, 첨단 AI ‘소프트 국유화’ 논의…정부 승인·연구 기밀화 거론",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218368",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-12T00:47:59+00:00",
+  "collected_at": "2026-12-12T03:45:19.033264+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "정부"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "2510f676b2a70715",
+  "title": "베트남, 2027년까지 지붕형 태양광 5.63GW 보급 추진",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218323",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-12T00:20:00+00:00",
+  "collected_at": "2026-12-12T03:45:19.033264+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "491ca8157d3b3263",
+  "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+  "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-12T00:11:21+00:00",
+  "collected_at": "2026-12-12T03:45:19.033264+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "3b5fc8b0fe16364e",
+  "title": "정부, 국가직무능력표준 개발에 AI 활용 추진…전문가가 검토·승인",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218326",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-12T00:10:00+00:00",
+  "collected_at": "2026-12-12T03:45:19.033264+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "정부"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "79f33e65537e8909",
+  "title": "[12월11일] \"2028년이면 인간 최고 전문가 능가\"...구체화하는 초지능의 시간표",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218338",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-11T22:00:00+00:00",
+  "collected_at": "2026-12-12T03:45:19.033264+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 1
+ },
+ {
+  "id": "541ddb896484fb8c",
+  "title": "Meta Builds Brain Decoder That Reconstructs Video, Audio and Language",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yR2ZjLVl4ZEZyclowcHhTMS12SmtMTGVJUEw4dHdybjJXNmhYcVh3aDJzUXA3U1dfUVFkZ2VOdHRlWWpjOUtISzR2eVRPQ3ZGWG1ndjNNaFpwc0E?oc=5",
+  "source": "www.tokenpost.com",
+  "source_type": "media",
+  "published_at": "2026-12-11T21:33:58+00:00",
+  "collected_at": "2026-12-12T03:45:19.033264+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": false,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [
+   "음성·오디오"
+  ],
+  "cluster_id": "4425b01c46eceaeb",
+  "cluster_size": 5,
+  "cluster_sources": 5,
+  "score_v2": 1
+ },
+ {
+  "id": "6124d948a9ddde8a",
+  "title": "Meta unveils AI that reconstructs approximate video and audio from brain scans",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5zSFNIV0pzS044MXpmNW45WTF0SXBuRFFfRmFlYXBCNmFVMHhCWmpBUUlXc1RsSW1FdTFlOV9lVmxGRm5YWm5EZVFWNDRfUkoxalZzTXFTdVdrUUJrNmQ3N3lnUmRwVTRSZ3o5U1J4NTRubjc4b01hd0VzS3M?oc=5",
+  "source": "Crypto Briefing",
+  "source_type": "media",
+  "published_at": "2026-12-11T21:27:29+00:00",
+  "collected_at": "2026-12-12T03:45:19.033264+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "unveil"
+  ],
+  "score": 3,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [
+   "음성·오디오"
+  ],
+  "cluster_id": "4425b01c46eceaeb",
+  "cluster_size": 5,
+  "cluster_sources": 5,
+  "score_v2": 5
+ },
+ {
+  "id": "0981bf5b168793ef",
+  "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+  "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-11T20:57:05+00:00",
+  "collected_at": "2026-12-12T03:45:19.033264+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "data center"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "b9c14b9802c8e659",
+  "title": "오픈AI, 'GPT-6.3 아스트라' 출시...알트먼 \"우리가 돌아왔다\"",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218363",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-11T20:29:41+00:00",
+  "collected_at": "2026-12-12T03:45:19.033264+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "출시"
+  ],
+  "score": 4,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 4
+ },
+ {
+  "id": "7cbd5840ff9317de",
+  "title": "알트먼·빌 게이츠 여권 정보 노출…한국인 비자 신청서 9843건도 포함",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218362",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-11T19:34:03+00:00",
+  "collected_at": "2026-12-12T03:45:19.033264+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "f61580b0a7064e27",
+  "title": "Meta Unveils PSIVal Benchmark Testing Personal AI Agents Over Simulated Months",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRFpSNFNXeHRITGdvNmFuNDNsY3pSU2k4NW90UG1MVkhzU3ZiQmRzVjg5VHZ4N1dReTFBeWdudkdpbUdPUmVqUllXV0ViRW12T1lldm9VWTRBZFdfLWttdFhWcGVlUldpUjMtT01qeHlmelRXaUxNZEFKcFdpTk5NNkpUMzZVZw?oc=5",
+  "source": "Wisevoter",
+  "source_type": "media",
+  "published_at": "2026-12-11T19:19:00+00:00",
+  "collected_at": "2026-12-12T03:45:19.033264+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "unveil",
+   "benchmark",
+   "agent"
+  ],
+  "score": 3,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "cluster_id": "1c4238c4c3722b3e",
+  "cluster_size": 3,
+  "cluster_sources": 3,
+  "score_v2": 4
+ },
+ {
+  "id": "c530ccf1893932c2",
+  "title": "Introducing GPT‑6.3 Astra",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-11T19:00:00+00:00",
+  "collected_at": "2026-12-12T03:45:19.033264+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "introducing"
+  ],
+  "score": 5,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 4
+ },
+ {
+  "id": "cbe7e2e93f2dfe93",
+  "title": "Meta Superintelligence Labs introduces PSIVal to test personal AI agents over simulated months",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vZkQ2alA3Z3U4Sjh4LUxGQkpIV25fd2ZlSVdiTnhKT0xiR3o1b2F6MXI3U1NRb3doRGVIc1drdklJYzJMWkJEZktDSm16U2xLbDdHdlRxVW9ZRF9NeUhGMjRZck9acm9MMXBGWWtzNkJzcUNvVDRxSXBVX1o?oc=5",
+  "source": "Crypto Briefing",
+  "source_type": "media",
+  "published_at": "2026-12-11T18:40:20+00:00",
+  "collected_at": "2026-12-12T03:45:19.033264+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "introduce",
+   "agent"
+  ],
+  "score": 3,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "cluster_id": "1c4238c4c3722b3e",
+  "cluster_size": 3,
+  "cluster_sources": 3,
+  "score_v2": 4,
+  "cluster_lead": true
+ },
+ {
+  "id": "1c4238c4c3722b3e",
+  "title": "PSIVal: Measuring Personal Superintelligence Over Long Horizons",
+  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ZQ1VRVWhwaU45U29aeElkeXd2THluSFUtVXIxVkMxMDgzVE96TkVaOGtDZ2NSZkxZU0hBazFWeVZmcHpsZlpHVldDMGo?oc=5",
+  "source": "Meta",
+  "source_type": "media",
+  "published_at": "2026-12-11T17:07:38+00:00",
+  "collected_at": "2026-12-12T03:45:19.033264+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "1c4238c4c3722b3e",
+  "cluster_size": 3,
+  "cluster_sources": 3,
+  "score_v2": 1
+ },
+ {
   "id": "e07f65f3a4356402",
   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
@@ -412,9 +881,9 @@
   ],
   "orgs": [],
   "cluster_id": "4425b01c46eceaeb",
-  "cluster_size": 3,
-  "cluster_sources": 3,
-  "score_v2": 2,
+  "cluster_size": 5,
+  "cluster_sources": 5,
+  "score_v2": 5,
   "cluster_lead": true
  },
  {
@@ -1290,8 +1759,8 @@
   ],
   "orgs": [],
   "cluster_id": "4425b01c46eceaeb",
-  "cluster_size": 3,
-  "cluster_sources": 3,
+  "cluster_size": 5,
+  "cluster_sources": 5,
   "score_v2": 2
  },
  {
@@ -1596,8 +2065,8 @@
   ],
   "orgs": [],
   "cluster_id": "4425b01c46eceaeb",
-  "cluster_size": 3,
-  "cluster_sources": 3,
+  "cluster_size": 5,
+  "cluster_sources": 5,
   "score_v2": 1
  },
  {
