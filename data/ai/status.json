@@ -1,26 +1,28 @@
 {
  "last_run": {
-  "started_at": "2026-12-12T17:23:52.838644+00:00",
-  "finished_at": "2026-12-12T17:23:56.520187+00:00",
-  "candidates": 317,
-  "added": 8,
-  "failed": [],
+  "started_at": "2026-12-13T02:21:09.014606+00:00",
+  "finished_at": "2026-12-13T02:21:12.265165+00:00",
+  "candidates": 299,
+  "added": 14,
+  "failed": [
+   "Anthropic 공식(검색)"
+  ],
   "noted": [],
   "blocked": {}
  },
  "sources": {
   "OpenAI News": {
    "ok": true,
-   "last_run_at": "2026-12-12T17:23:52.838644+00:00",
-   "last_success_at": "2026-12-12T17:23:52.838644+00:00",
+   "last_run_at": "2026-12-13T02:21:09.014606+00:00",
+   "last_success_at": "2026-12-13T02:21:09.014606+00:00",
    "consecutive_failures": 0,
    "entries": 1459,
-   "kept": 73,
+   "kept": 72,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "too_old": 27
+    "too_old": 28
    },
    "filtered": [],
    "oldest": "2026-11-05T00:00:00+00:00",
@@ -33,16 +35,16 @@
   },
   "Google DeepMind": {
    "ok": true,
-   "last_run_at": "2026-12-12T17:23:52.838644+00:00",
-   "last_success_at": "2026-12-12T17:23:52.838644+00:00",
+   "last_run_at": "2026-12-13T02:21:09.014606+00:00",
+   "last_success_at": "2026-12-13T02:21:09.014606+00:00",
    "consecutive_failures": 0,
    "entries": 100,
-   "kept": 12,
+   "kept": 11,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "too_old": 88
+    "too_old": 89
    },
    "filtered": [],
    "oldest": "2026-02-18T16:01:38+00:00",
@@ -55,16 +57,16 @@
   },
   "Hugging Face Blog": {
    "ok": true,
-   "last_run_at": "2026-12-12T17:23:52.838644+00:00",
-   "last_success_at": "2026-12-12T17:23:52.838644+00:00",
+   "last_run_at": "2026-12-13T02:21:09.014606+00:00",
+   "last_success_at": "2026-12-13T02:21:09.014606+00:00",
    "consecutive_failures": 0,
    "entries": 937,
-   "kept": 34,
+   "kept": 33,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "too_old": 66
+    "too_old": 67
    },
    "filtered": [],
    "oldest": "2026-08-12T16:14:36+00:00",
@@ -77,8 +79,8 @@
   },
   "NVIDIA Blog": {
    "ok": true,
-   "last_run_at": "2026-12-12T17:23:52.838644+00:00",
-   "last_success_at": "2026-12-12T17:23:52.838644+00:00",
+   "last_run_at": "2026-12-13T02:21:09.014606+00:00",
+   "last_success_at": "2026-12-13T02:21:09.014606+00:00",
    "consecutive_failures": 0,
    "entries": 18,
    "kept": 18,
@@ -109,29 +111,28 @@
   },
   "TechCrunch AI": {
    "ok": true,
-   "last_run_at": "2026-12-12T17:23:52.838644+00:00",
-   "last_success_at": "2026-12-12T17:23:52.838644+00:00",
+   "last_run_at": "2026-12-13T02:21:09.014606+00:00",
+   "last_success_at": "2026-12-13T02:21:09.014606+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 9
+    "low_relevance": 8
    },
    "filtered": [
+    "Google may have paused its work with data labeling startup Mercor",
     "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
     "SpaceX-inspired heat pump startup raises $320M to cool data centers",
     "Jensen Huang had another bad day in Congress",
     "Nvidia’s stock gives back its Huang bump entirely",
     "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
     "Muse now integrates with Adobe, HubSpot, and more business platforms",
-    "Nvidia just issued a slew of new warnings about problems with its business",
-    "Former product chief at X launches trust infrastructure startup called Foil",
-    "Nvidia has reduced CEO Jensen Huang’s salary to $1"
+    "Nvidia just issued a slew of new warnings about problems with its business"
    ],
-   "oldest": "2026-12-09T21:48:56+00:00",
-   "newest": "2026-12-12T00:11:21+00:00",
+   "oldest": "2026-12-10T00:38:14+00:00",
+   "newest": "2026-12-12T20:50:56+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -140,8 +141,8 @@
   },
   "Ars Technica AI": {
    "ok": true,
-   "last_run_at": "2026-12-12T17:23:52.838644+00:00",
-   "last_success_at": "2026-12-12T17:23:52.838644+00:00",
+   "last_run_at": "2026-12-13T02:21:09.014606+00:00",
+   "last_success_at": "2026-12-13T02:21:09.014606+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
@@ -167,17 +168,18 @@
   },
   "AI타임스": {
    "ok": true,
-   "last_run_at": "2026-12-12T17:23:52.838644+00:00",
-   "last_success_at": "2026-12-12T17:23:52.838644+00:00",
+   "last_run_at": "2026-12-13T02:21:09.014606+00:00",
+   "last_success_at": "2026-12-13T02:21:09.014606+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 17
+    "low_relevance": 14
    },
    "filtered": [
+    "중남미 수상태양광 발전량 최대 6%↑…수력 연계 시 투자비 절감",
     "텍사스 데이터센터 투자 계획 4조달러…사업 3건 중 2건은 고객도 없어",
     "미국 17개 주 실업보험 시스템 사이버 공격…메릴랜드 비상사태 선포",
     "머스크, 데이터센터 소음 막으려 20m 높이 방음벽 건설",
@@ -186,11 +188,10 @@
     "[12월11일] \"2028년이면 인간 최고 전문가 능가\"...구체화하는 초지능의 시간표",
     "알트먼·빌 게이츠 여권 정보 노출…한국인 비자 신청서 9843건도 포함",
     "메타 뮤즈, 국내 출시 하루만에 피클 맹추격...27만 일간 사용자 확보",
-    "메타, '뮤즈' 기업용 기능 강화...어도비·허브스팟 연동에 유료 구독도 추진",
-    "대우건설, 모듈러 데이터센터 사업으로 보폭 확장"
+    "메타, '뮤즈' 기업용 기능 강화...어도비·허브스팟 연동에 유료 구독도 추진"
    ],
-   "oldest": "2026-12-11T00:00:00+00:00",
-   "newest": "2026-12-12T11:18:32+00:00",
+   "oldest": "2026-12-11T04:21:28+00:00",
+   "newest": "2026-12-13T01:30:58+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -199,8 +200,8 @@
   },
   "인공지능신문": {
    "ok": true,
-   "last_run_at": "2026-12-12T17:23:52.838644+00:00",
-   "last_success_at": "2026-12-12T17:23:52.838644+00:00",
+   "last_run_at": "2026-12-13T02:21:09.014606+00:00",
+   "last_success_at": "2026-12-13T02:21:09.014606+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
@@ -213,8 +214,8 @@
     "제논, 공모가 8000원 확정…11월 누적 매출 270억원 돌파, 연 매출 300억원 전망",
     "글로벌 스타트업 축제 ‘컴업 2026’ 개막...세계 55개국·463개 기업·기관 참여"
    ],
-   "oldest": "2026-12-09T01:30:54+00:00",
-   "newest": "2026-12-12T03:47:23+00:00",
+   "oldest": "2026-12-09T01:35:32+00:00",
+   "newest": "2026-12-13T01:57:47+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -222,59 +223,48 @@
    "kind": "rss"
   },
   "Anthropic 공식(검색)": {
-   "ok": true,
-   "last_run_at": "2026-12-12T17:23:52.838644+00:00",
+   "ok": false,
+   "last_run_at": "2026-12-13T02:21:09.014606+00:00",
    "last_success_at": "2026-12-12T17:23:52.838644+00:00",
-   "consecutive_failures": 0,
-   "entries": 20,
-   "kept": 15,
-   "skipped": {
-    "no_link": 0,
-    "no_date": 0,
-    "low_relevance": 0,
-    "junk_title": 5
-   },
-   "filtered": [
-    "[노이즈 제목] - Anthropic",
-    "[노이즈 제목] - Anthropic",
-    "[노이즈 제목] - Anthropic",
-    "[노이즈 제목] - Anthropic",
-    "[노이즈 제목] - Anthropic"
-   ],
-   "oldest": "2026-12-05T17:26:01+00:00",
-   "newest": "2026-12-12T13:22:14+00:00",
+   "consecutive_failures": 1,
+   "entries": 0,
+   "kept": 0,
+   "skipped": {},
+   "filtered": [],
+   "oldest": null,
+   "newest": null,
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
-   "error": null,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: <url>",
    "kind": "search"
   },
   "Meta AI(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-12T17:23:52.838644+00:00",
-   "last_success_at": "2026-12-12T17:23:52.838644+00:00",
+   "last_run_at": "2026-12-13T02:21:09.014606+00:00",
+   "last_success_at": "2026-12-13T02:21:09.014606+00:00",
    "consecutive_failures": 0,
-   "entries": 26,
-   "kept": 26,
+   "entries": 25,
+   "kept": 25,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 10
    },
    "filtered": [
+    "PSIVal: Measuring Personal Superintelligence Over Long Horizons",
     "Meta's Universal Brain Model Reads 5 Brain Signals",
     "Meta's Brain Perception Decoder rebuilds movie scenes, sound and dialogue from brain scans",
     "Universal Brain Model Unifies Brain Scans",
     "Meta Trains Universal Brain Model on 113,100 Hours",
-    "PSIVal: Measuring Personal Superintelligence Over Long Horizons",
     "Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits?",
     "Meta Opens Universal Brain Model, One Encoder for Five Modalities",
-    "Meta Builds Brain Decoder That Reconstructs Video, Audio and Language",
     "Meta Platforms (NASDAQ: META) Surges 10% In A Down Market, But Negative Free Cash Flow Clouds The Celebration",
+    "Meta Builds Brain Decoder That Reconstructs Video, Audio and Language",
     "Meta's Brain Perception Decoder Reconstructs Movies People Watched From Their fMRI Scans — Video, Sound And Dialogue Together"
    ],
-   "oldest": "2026-12-09T19:22:08+00:00",
-   "newest": "2026-12-12T14:32:25+00:00",
+   "oldest": "2026-12-10T03:51:00+00:00",
+   "newest": "2026-12-12T18:51:01+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,

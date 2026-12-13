@@ -1,5 +1,316 @@
 [
  {
+  "id": "277ca30424b60173",
+  "title": "AI 에이전트, 엔비디아 '쿠다' 장벽도 허문다…AMD, 127개 소프트웨어 프로젝트 전환",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43200",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-13T01:57:47+00:00",
+  "collected_at": "2026-12-13T02:21:09.014606+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "02c8e682a74e1754",
+  "title": "구글, '제미나이 4' 캐시 저장에 25% 추가 요금...내년 1월 시행",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218385",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-13T01:30:58+00:00",
+  "collected_at": "2026-12-13T02:21:09.014606+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "7bdea97fc807e1a9",
+  "title": "오픈AI, 첫 AI 기기 공개 내년으로 연기...\"디자인은 이미 확정\"",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218383",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-13T01:24:17+00:00",
+  "collected_at": "2026-12-13T02:21:09.014606+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "공개"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
+  "id": "8d4421b88e4fa0fd",
+  "title": "화웨이, AI 칩 출하량 100만개 돌파...공급 부족에도 5년 내 10배 전망",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218384",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-13T01:11:49+00:00",
+  "collected_at": "2026-12-13T02:21:09.014606+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "5abb96c0a1c6014f",
+  "title": "앤트로픽 모델 \"내 추론을 봐서는 안 돼\"…자체 언어 '가베릴' 생성",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218387",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-13T01:01:32+00:00",
+  "collected_at": "2026-12-13T02:21:09.014606+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "모델"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "aa58d20b2130b9af",
+  "title": "앤트로픽 \"생물학 연구가 최우선\"…관련 채용 공고 6배 증가",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218382",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-13T00:35:00+00:00",
+  "collected_at": "2026-12-13T02:21:09.014606+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "67ac6db82a6e1867",
+  "title": "중남미 수상태양광 발전량 최대 6%↑…수력 연계 시 투자비 절감",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218274",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-13T00:20:00+00:00",
+  "collected_at": "2026-12-13T02:21:09.014606+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "투자"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "e9c715d79aca04f7",
+  "title": "경기도, 고위험 화재현장에 AI 진압로봇 도입 추진",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218332",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-13T00:15:00+00:00",
+  "collected_at": "2026-12-13T02:21:09.014606+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [
+   "정책·규제·안전"
+  ],
+  "tags": [
+   "도입",
+   "위험"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "9b3f2435b431b585",
+  "title": "오픈AI, 기업용 제품 매출 목표 42% 미달…내년 상반기 IPO 추진",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218381",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-12T23:38:47+00:00",
+  "collected_at": "2026-12-13T02:21:09.014606+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "ipo",
+   "매출"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
+  "id": "1c10e543a89c1920",
+  "title": "오픈AI, 수학 난제 증명 논문 12편 공개…앤트로픽과 다른 해법 제시",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218380",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-12T23:00:59+00:00",
+  "collected_at": "2026-12-13T02:21:09.014606+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "공개"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI",
+   "Anthropic"
+  ],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
+  "id": "1fdd10391b26468c",
+  "title": "Google may have paused its work with data labeling startup Mercor",
+  "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-12T20:50:56+00:00",
+  "collected_at": "2026-12-13T02:21:09.014606+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "startup"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "29382e7b5b867b2e",
+  "title": "Meta's Universal Brain Model: an open foundation model for EEG, MEG and fMRI, and how to use it",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV3ZDRmlXU29XZkFkWEdlVzExNHZ6Z1laZFhOZHhFdVJpam55Sy1UQjBVbzVYN0pmbWR4bTVZbEdkQjdYVV9mNzJZVERhY0Zsa3QxQzFHYUV3NDBONjZuU1o5YVM0U2J2bjhfWFpJbk1JWEJrTm5wem4xbzdjdGhXNER0N0VCVjllNEhuLVdha3F2SExBa1hwdExEWnJDUFVzZmlUdVVtWnVjSFBI?oc=5",
+  "source": "OpenTools",
+  "source_type": "media",
+  "published_at": "2026-12-12T18:51:01+00:00",
+  "collected_at": "2026-12-13T02:21:09.014606+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "model"
+  ],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "cluster_id": "937999c971edd0b8",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 2
+ },
+ {
+  "id": "3c0dfe4adc743ad6",
+  "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+  "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-12T18:00:00+00:00",
+  "collected_at": "2026-12-13T02:21:09.014606+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "safety"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "OpenAI",
+   "Anthropic"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "90ea77f72bdc46b9",
+  "title": "OpenAI reportedly sees major revenue slowdown",
+  "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-12T17:27:55+00:00",
+  "collected_at": "2026-12-13T02:21:09.014606+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "revenue"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
   "id": "999e89b6f122412c",
   "title": "Meta Platforms (NASDAQ: META) Surges 10% In A Down Market, But Negative Free Cash Flow Clouds The Celebration",
   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPX3N3bVJZNEhLWWw1b0RoZ3pUM1ktUzVXNE4tdVpPSndpZ0J3Tm1FLUNYMnFrZEt5NzBTLWN6ZjRTdjN0MlhtWTU4aDg4LXBIWVRPdTVxaXFKeVdZS0VMVHZGbUFhYkNEdERrTWRrNUJpdXF5MEFJZnFRT3l0RTUtZEhEbGUyenhVSmhSck5yV2VuYXVXOTljUFBtY250cDNUNGw1cTBlRGYtMnptQU93Z1poX19yUm13aEw1OHJRN0Yzb2V2Qmh1T09DeU55MGJpVjA1M3NCdjRKME1LWVdDbWVFc1AxLUtS?oc=5",
@@ -3489,7 +3800,11 @@
    "Meta"
   ],
   "orgs": [],
-  "score_v2": 3
+  "score_v2": 2,
+  "cluster_id": "937999c971edd0b8",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "cluster_lead": true
  },
  {
   "id": "19750d27b271fe93",
@@ -12057,7 +12372,10 @@
    "비전·멀티모달",
    "LLM·NLP"
   ],
-  "score_v2": 4
+  "score_v2": 4,
+  "cluster_id": "c4880c19cc0d03a1",
+  "cluster_size": 2,
+  "cluster_sources": 2
  },
  {
   "id": "4ac6cf052539d4c8",
@@ -13655,7 +13973,11 @@
    "LLM·NLP",
    "음성·오디오"
   ],
-  "score_v2": 4
+  "score_v2": 4,
+  "cluster_id": "c4880c19cc0d03a1",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "cluster_lead": true
  },
  {
   "id": "3713e6c2c4259405",
