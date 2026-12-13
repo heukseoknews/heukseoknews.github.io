@@ -1,5 +1,186 @@
 [
  {
+  "id": "e262ef6632daeafa",
+  "title": "[AI 모델 신작] 나이언틱의 피지컬 AI·구글의 실시간 음악 생성 모델 등 4종",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218391",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-13T07:32:45+00:00",
+  "collected_at": "2026-12-13T07:45:33.224033+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "모델"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "9a0e07ad149a76e9",
+  "title": "구글 \"최신 모델 적용으로 '제미나이 노트북' 환각 93% 감소\"",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218388",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-13T07:12:13+00:00",
+  "collected_at": "2026-12-13T07:45:33.224033+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "업계·투자 동향"
+  ],
+  "tags": [
+   "신모델",
+   "적용"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "e165d3b46d74bd95",
+  "title": "미드저니, 'V9' 출시...이미지 생성에 '추론 모드' 본격 도입",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218389",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-13T06:48:15+00:00",
+  "collected_at": "2026-12-13T07:45:33.224033+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "출시",
+   "도입"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "비전·멀티모달"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "077e962160f94a63",
+  "title": "스마트폰 앱도 AI가 대신 조작한다…앱브릿지, 모바일 AI 에이전트 공개",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43204",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-13T06:47:47+00:00",
+  "collected_at": "2026-12-13T07:45:33.224033+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "공개"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "5a0e198745106205",
+  "title": "사카나 AI, 물리 데이터로 시뮬레이터 직접 만드는 AI 공개",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218390",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-13T06:36:20+00:00",
+  "collected_at": "2026-12-13T07:45:33.224033+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "공개"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "dcdc5aeca3b07c9a",
+  "title": "[AI 이슈] 167년 수학 난제에 AI가 해법 제시…오픈AI, 리만 가설·abc·샤누엘 추측 증명 연구 동시 공개",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43203",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-13T03:39:13+00:00",
+  "collected_at": "2026-12-13T07:45:33.224033+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "공개"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "cluster_id": "1c10e543a89c1920",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 4
+ },
+ {
+  "id": "78966c69508629de",
+  "title": "AI 개발 경쟁에 제동 걸 수 있을까…초지능 시대, 기술적 통제 넘어 자본의 통제가 새로운 과제로",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43202",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-13T02:41:25+00:00",
+  "collected_at": "2026-12-13T07:45:33.224033+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "12e79cbe9de0ae2c",
+  "title": "메타 AI, 인간 뇌 활동 읽어 30초 분량 영상·소리·대사 복원",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218386",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-13T02:00:46+00:00",
+  "collected_at": "2026-12-13T07:45:33.224033+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
   "id": "277ca30424b60173",
   "title": "AI 에이전트, 엔비디아 '쿠다' 장벽도 허문다…AMD, 127개 소프트웨어 프로젝트 전환",
   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43200",
@@ -214,7 +395,11 @@
    "Anthropic"
   ],
   "orgs": [],
-  "score_v2": 4
+  "score_v2": 4,
+  "cluster_id": "1c10e543a89c1920",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "cluster_lead": true
  },
  {
   "id": "1fdd10391b26468c",
@@ -373,7 +558,10 @@
    "Meta"
   ],
   "orgs": [],
-  "score_v2": 2
+  "score_v2": 4,
+  "cluster_id": "4425b01c46eceaeb",
+  "cluster_size": 9,
+  "cluster_sources": 9
  },
  {
   "id": "db061d2cbf0cf6fc",
@@ -394,6 +582,27 @@
   "companies": [],
   "orgs": [],
   "score_v2": 3
+ },
+ {
+  "id": "d546e932baaf64ea",
+  "title": "Brain Perception Decoder: 30-second FMRI movies",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zZTlBbzViSkdPNzJ4aV83ZGpla3ViS0oyUFZEcHBHYXN4dU5kTVd2T0RwOHMxRjF3NWF6b3liVFZqNVpoSk5Qb05tTVJjNXRaMmh2Ym84T3FiZ1VVUzRzNzc4SVlMeUxKSy1MT0RMUEMwY2NrSlBv?oc=5",
+  "source": "SecNews.gr",
+  "source_type": "media",
+  "published_at": "2026-12-12T11:14:39+00:00",
+  "collected_at": "2026-12-13T07:45:33.224033+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "4425b01c46eceaeb",
+  "cluster_size": 9,
+  "cluster_sources": 9,
+  "score_v2": 1
  },
  {
   "id": "af830a26844dd6a3",
@@ -500,9 +709,9 @@
    "음성·오디오"
   ],
   "cluster_id": "4425b01c46eceaeb",
-  "cluster_size": 7,
-  "cluster_sources": 7,
-  "score_v2": 5
+  "cluster_size": 9,
+  "cluster_sources": 9,
+  "score_v2": 4
  },
  {
   "id": "b5fc245f430f374c",
@@ -967,8 +1176,8 @@
    "음성·오디오"
   ],
   "cluster_id": "4425b01c46eceaeb",
-  "cluster_size": 7,
-  "cluster_sources": 7,
+  "cluster_size": 9,
+  "cluster_sources": 9,
   "score_v2": 1
  },
  {
@@ -994,9 +1203,9 @@
    "음성·오디오"
   ],
   "cluster_id": "4425b01c46eceaeb",
-  "cluster_size": 7,
-  "cluster_sources": 7,
-  "score_v2": 5
+  "cluster_size": 9,
+  "cluster_sources": 9,
+  "score_v2": 4
  },
  {
   "id": "0981bf5b168793ef",
@@ -1601,9 +1810,9 @@
   ],
   "orgs": [],
   "cluster_id": "4425b01c46eceaeb",
-  "cluster_size": 7,
-  "cluster_sources": 7,
-  "score_v2": 5,
+  "cluster_size": 9,
+  "cluster_sources": 9,
+  "score_v2": 4,
   "cluster_lead": true
  },
  {
@@ -2479,8 +2688,8 @@
   ],
   "orgs": [],
   "cluster_id": "4425b01c46eceaeb",
-  "cluster_size": 7,
-  "cluster_sources": 7,
+  "cluster_size": 9,
+  "cluster_sources": 9,
   "score_v2": 2
  },
  {
@@ -2785,8 +2994,8 @@
   ],
   "orgs": [],
   "cluster_id": "4425b01c46eceaeb",
-  "cluster_size": 7,
-  "cluster_sources": 7,
+  "cluster_size": 9,
+  "cluster_sources": 9,
   "score_v2": 1
  },
  {
@@ -3441,8 +3650,8 @@
   ],
   "orgs": [],
   "cluster_id": "4425b01c46eceaeb",
-  "cluster_size": 7,
-  "cluster_sources": 7,
+  "cluster_size": 9,
+  "cluster_sources": 9,
   "score_v2": 1
  },
  {
