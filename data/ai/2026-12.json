@@ -1,5 +1,215 @@
 [
  {
+  "id": "1ebdc0f7b34f8e29",
+  "title": "앨버니지 호주 총리, “인간이 AI를 통제해야 한다”… 올트먼·아모데이·피차이 만나 사이버 위협 공동 대응 요구",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43212",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-14T02:08:48+00:00",
+  "collected_at": "2026-12-14T02:12:50.125235+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "0948bbb60215d21c",
+  "title": "팀네이버, AI 추론 효율부터 안전성까지 기술 혁신…세계 최고 AI 학회 뉴립스서 논문 8편 채택",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43211",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-14T01:29:05+00:00",
+  "collected_at": "2026-12-14T02:12:50.125235+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "안전"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "네이버"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "92654259127a221a",
+  "title": "딥브레인AI, 생성형 AI 안전 엔진 ‘AI 가드’ API 공개…기업 도입 장벽 낮춘다",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43210",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-14T00:40:26+00:00",
+  "collected_at": "2026-12-14T02:12:50.125235+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구",
+   "정책·규제·안전",
+   "업계·투자 동향"
+  ],
+  "tags": [
+   "공개",
+   "안전",
+   "api",
+   "도입"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "b8198d5c7a88185f",
+  "title": "KB금융, 스타트업 혁신 기술 금융 현장에 접목…AI 등 기술 실증 31건 추진",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43208",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-14T00:30:10+00:00",
+  "collected_at": "2026-12-14T02:12:50.125235+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "스타트업",
+   "실증"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "230a062b7934c6dc",
+  "title": "AI 탈옥 공격 성공률 0.44%로 낮췄다…ETRI, 글로벌 AI 안전 연구성과 잇따라",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43207",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-14T00:15:40+00:00",
+  "collected_at": "2026-12-14T02:12:50.125235+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "안전"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "eda51a782351a0cf",
+  "title": "HD현대중공업, 국내 조선업계 최초 美 방산 사이버보안 인증 획득",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43206",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-14T00:05:21+00:00",
+  "collected_at": "2026-12-14T02:12:50.125235+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "791d8bb7050ff77d",
+  "title": "[AI리더의 서가] FastAPI로 만드는 생성형 AI 서비스",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218277",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-14T00:00:00+00:00",
+  "collected_at": "2026-12-14T02:12:50.125235+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "0af43653d257e653",
+  "title": "사진 속 손이 3초 만에 살아 움직인다…UNIST, 400배 빠른 3D 손 아바타 생성 AI 개발",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43205",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-13T23:33:33+00:00",
+  "collected_at": "2026-12-14T02:12:50.125235+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "19160af9e800082f",
+  "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+  "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-13T21:51:05+00:00",
+  "collected_at": "2026-12-14T02:12:50.125235+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "launch"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [
+   "Apple"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "caef79540627ec14",
+  "title": "Claude users’ biggest request is AI safety",
+  "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-13T19:33:17+00:00",
+  "collected_at": "2026-12-14T02:12:50.125235+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [
+   "모델·제품 출시"
+  ],
+  "tags": [
+   "safety"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
   "id": "be0d035cc46cc858",
   "title": "There’s more to the AI viking slop that’s circulating the internet",
   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
