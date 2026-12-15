@@ -1,5 +1,383 @@
 [
  {
+  "id": "7530bc71006ee648",
+  "title": "[12월15일] 누가 AI 개발을 멈출 것인가...보험회사라는 새로운 대안",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218456",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-15T22:00:00+00:00",
+  "collected_at": "2026-12-15T22:12:54.914461+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "fd45a87117c84a60",
+  "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OUVhEeENQSkExVFVNajBZVGFBSHNEbEZwMzFpZ2trSVRrOTkzTG5hbFFyVFBLcFY3UEVGWDZ4RGVoMXpBNXktQmlqelVPVzJnQ0pTbGo5SzJlWVpwTWI1eEdZektMam8wLTJKeDZCSk1OMXdaQ2k4?oc=5",
+  "source": "Anthropic",
+  "source_type": "press",
+  "published_at": "2026-12-15T21:42:11+00:00",
+  "collected_at": "2026-12-15T22:12:54.914461+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "policy"
+  ],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "6946ee3607c0dbe6",
+  "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+  "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-15T21:34:10+00:00",
+  "collected_at": "2026-12-15T22:12:54.914461+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "open-weight",
+   "model"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "8e77cb9a926838a5",
+  "title": "A new kind of cyberattack is targeting coding agents",
+  "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-15T20:49:47+00:00",
+  "collected_at": "2026-12-15T22:12:54.914461+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "coding",
+   "agent"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "d2b49a59f0385066",
+  "title": "Will a cuter robot get physical AI into homes faster?",
+  "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-15T20:28:45+00:00",
+  "collected_at": "2026-12-15T22:12:54.914461+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "a107087618c69c6e",
+  "title": "AI agents are running into a busywork problem",
+  "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-15T19:48:51+00:00",
+  "collected_at": "2026-12-15T22:12:54.914461+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "agent"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "d4039e83d79fc053",
+  "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+  "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-12-15T18:49:20+00:00",
+  "collected_at": "2026-12-15T22:12:54.914461+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Ars Technica AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "f32437f6f03eec58",
+  "title": "Lyria 4: Evolving music generation into co-production",
+  "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+  "source": "Google DeepMind",
+  "source_type": "press",
+  "published_at": "2026-12-15T18:01:30+00:00",
+  "collected_at": "2026-12-15T22:12:54.914461+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Google DeepMind",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "음성·오디오"
+  ],
+  "cluster_id": "0a6f115665021abb",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 2,
+  "cluster_lead": true
+ },
+ {
+  "id": "470c3da240f30e89",
+  "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+  "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-15T18:00:53+00:00",
+  "collected_at": "2026-12-15T22:12:54.914461+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "model"
+  ],
+  "score": 3,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [
+   "통계·ML·시계열",
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "0a6f115665021abb",
+  "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+  "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-12-15T18:00:31+00:00",
+  "collected_at": "2026-12-15T22:12:54.914461+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Ars Technica AI",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [],
+  "cluster_id": "0a6f115665021abb",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 2
+ },
+ {
+  "id": "4e15380ee7ce05b5",
+  "title": "The judgement bubble",
+  "url": "https://openai.com/index/the-judgement-bubble",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-15T18:00:00+00:00",
+  "collected_at": "2026-12-15T22:12:54.914461+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "e86aae62215a24bc",
+  "title": "Dynamic Weird Machine Programming",
+  "url": "https://openai.com/index/dynamic-weird-machine-programming",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-15T18:00:00+00:00",
+  "collected_at": "2026-12-15T22:12:54.914461+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "c6f69cb6981c8bfd",
+  "title": "How Gemini 4 is helping scientists accelerate their research",
+  "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+  "source": "Google DeepMind",
+  "source_type": "press",
+  "published_at": "2026-12-15T17:53:30+00:00",
+  "collected_at": "2026-12-15T22:12:54.914461+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Google DeepMind",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "485d3e3246f881ae",
+  "title": "Disrupting a deceptive recruitment operation",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BRDZHb0E4X2VLY1lYM0RIRlZpYmtJV1VFeVJNcnRZdHlZV3AyWWRjWTFSeWFnWDFHSFlnbENNbzFnZ2ZYTjNIUzF0am40U0hIMmJmby1JN19yb1p1b1J3aFNzYmNVLTc4T2UtLVprV0xLZ1lzQnBweVRn?oc=5",
+  "source": "Anthropic",
+  "source_type": "press",
+  "published_at": "2026-12-15T17:12:04+00:00",
+  "collected_at": "2026-12-15T22:12:54.914461+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "b0322f4778df8572",
+  "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-15T15:47:52+00:00",
+  "collected_at": "2026-12-15T22:12:54.914461+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "a83e276b86e03943",
+  "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+  "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-15T15:13:08+00:00",
+  "collected_at": "2026-12-15T22:12:54.914461+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "model"
+  ],
+  "score": 3,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "통계·ML·시계열",
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "3ab3767b19a24c0f",
+  "title": "Nvidia reportedly pauses AI chip shipments to China",
+  "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-15T15:11:14+00:00",
+  "collected_at": "2026-12-15T22:12:54.914461+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "chip"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "e06c34739e0138a8",
+  "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+  "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-15T14:00:00+00:00",
+  "collected_at": "2026-12-15T22:12:54.914461+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "raises",
+   "tool"
+  ],
+  "score": 3,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
   "id": "79b51a2ad1e0c69f",
   "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
   "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
@@ -275,6 +653,30 @@
   "relevant": true,
   "companies": [
    "OpenAI"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "33f75fa8623c51b0",
+  "title": "Gemini Decision 2: A frontier decision model",
+  "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+  "source": "Google DeepMind",
+  "source_type": "press",
+  "published_at": "2026-12-15T09:55:26+00:00",
+  "collected_at": "2026-12-15T22:12:54.914461+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "model"
+  ],
+  "score": 4,
+  "feed_name": "Google DeepMind",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
   ],
   "orgs": [
    "LLM·NLP"
@@ -600,6 +1002,26 @@
   "score_v2": 2
  },
  {
+  "id": "4e8d7ac29fe69b03",
+  "title": "How Meesho lets AI clear low-risk pull requests",
+  "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-15T08:00:00+00:00",
+  "collected_at": "2026-12-15T22:12:54.914461+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "risk"
+  ],
+  "score": 2,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
   "id": "ddced701c33ffcff",
   "title": "Evidence from scaling agents at Anthropic",
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdzhJazZSRGJlSjZpa0IwRFdDRi1RWWJZUUdoM3lKT0dCdGs0ZTlsV1dvbkM5SFZ4R2VuYjl5OGJIU1lYTUtUZHZ5Njk3SjFOMEJEVXRQMm1XaGQ0OW00?oc=5",
@@ -763,6 +1185,24 @@
   "score_v2": 3
  },
  {
+  "id": "374a6debf0355ee0",
+  "title": "일상 속에서 만나는 마을의 역사… 시흥시 신현동 석재 안내지도 조성",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218494",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-15T07:35:00+00:00",
+  "collected_at": "2026-12-15T22:12:54.914461+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
   "id": "652b3ac23eb871a0",
   "title": "직장인 AI 공부, \"學에서 習으로\"...휴넷, AI 학습 트렌드 보고서 발간",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=218479",
@@ -863,6 +1303,24 @@
   "companies": [
    "Alibaba"
   ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "297804c941d40c1c",
+  "title": "AI use is accelerating. So is the gap between companies.",
+  "url": "https://openai.com/index/enterprise-ai-in-2027",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-15T06:00:00+00:00",
+  "collected_at": "2026-12-15T22:12:54.914461+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [],
   "orgs": [],
   "score_v2": 2
  },
@@ -1538,6 +1996,53 @@
    "LLM·NLP"
   ],
   "score_v2": 2
+ },
+ {
+  "id": "1e8315f87ebad291",
+  "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+  "url": "https://huggingface.co/blog/diffusersjs",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-15T00:00:00+00:00",
+  "collected_at": "2026-12-15T22:12:54.914461+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "introducing",
+   "diffusers"
+  ],
+  "score": 4,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "음성·오디오"
+  ],
+  "score_v2": 4
+ },
+ {
+  "id": "b8d15c129b8995d5",
+  "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+  "url": "https://huggingface.co/blog/phonon-small",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-15T00:00:00+00:00",
+  "collected_at": "2026-12-15T22:12:54.914461+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "model"
+  ],
+  "score": 3,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "음성·오디오"
+  ],
+  "score_v2": 3
  },
  {
   "id": "7e54ab8bcea72c5b",
