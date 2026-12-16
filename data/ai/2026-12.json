@@ -1,5 +1,271 @@
 [
  {
+  "id": "0089c32502ed78a0",
+  "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+  "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-16T19:13:34+00:00",
+  "collected_at": "2026-12-16T20:03:02.243666+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [
+   "정책·규제·안전",
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "raises",
+   "startup",
+   "safety",
+   "agent"
+  ],
+  "score": 3,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "edf02c61e79383a2",
+  "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+  "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-12-16T18:47:34+00:00",
+  "collected_at": "2026-12-16T20:03:02.243666+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "tool"
+  ],
+  "score": 2,
+  "feed_name": "Ars Technica AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "611c64a7d5323f37",
+  "title": "Meta’s Muse AI agent lands in India, iPhone only for now",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdHZCekgwd1RMSkZZSHZQcTM4Y05ZWTV3OEwxZS1Ici1jS25KUUU2SGVDVy15VDF3dzBWQlpPSnJTVng1S2NVMFJLTWlIN25JVFBFR0tMQlQxbThRNUx4SzVsME9GaE1wcFVCVTROR1d2cU1GekdKRjhUcjc3RnJvWFJWOTVQWW5DbW4zVEx1QlQ3dWZGN0pF?oc=5",
+  "source": "The Tech Portal",
+  "source_type": "media",
+  "published_at": "2026-12-16T18:24:11+00:00",
+  "collected_at": "2026-12-16T20:03:02.243666+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "agent"
+  ],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "cluster_id": "5d88a7249303c6ae",
+  "cluster_size": 5,
+  "cluster_sources": 5,
+  "score_v2": 5
+ },
+ {
+  "id": "c1097af6ccd6cbae",
+  "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+  "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-16T18:00:00+00:00",
+  "collected_at": "2026-12-16T20:03:02.243666+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "acquire",
+   "acquisition"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "67bf134bd7d8d1f6",
+  "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+  "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-12-16T17:49:10+00:00",
+  "collected_at": "2026-12-16T20:03:02.243666+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Ars Technica AI",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [],
+  "cluster_id": "c4aba7cf29e6d754",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 3
+ },
+ {
+  "id": "c4aba7cf29e6d754",
+  "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+  "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-16T17:39:53+00:00",
+  "collected_at": "2026-12-16T20:03:02.243666+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "ftc"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [],
+  "cluster_id": "c4aba7cf29e6d754",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 3,
+  "cluster_lead": true
+ },
+ {
+  "id": "4cebee8e00bfdb0d",
+  "title": "Advancing frontier cyber defense with Gemini Titanium",
+  "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+  "source": "Google DeepMind",
+  "source_type": "press",
+  "published_at": "2026-12-16T16:00:35+00:00",
+  "collected_at": "2026-12-16T20:03:02.243666+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Google DeepMind",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "027394afe65dc41d",
+  "title": "Advancing the Model Hardware Standard with Arm",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oc3pzQ3E5OFBwaUl2bXZPUGVmY0szMVc0Zk41c3ZxOWFULWoxY0FuZTJPZ1JINGVxYnh4c0lrOWd1LVdib0JPdEdSaHMyelR1dGhia0psYy1aRmJBY0FvSksycS1zUlBUUUE?oc=5",
+  "source": "Anthropic",
+  "source_type": "press",
+  "published_at": "2026-12-16T15:58:11+00:00",
+  "collected_at": "2026-12-16T20:03:02.243666+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "model"
+  ],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "6b09dccf4dd5616f",
+  "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+  "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-16T15:54:58+00:00",
+  "collected_at": "2026-12-16T20:03:02.243666+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "valuation"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "37bc355ac7ada19a",
+  "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+  "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-16T15:34:04+00:00",
+  "collected_at": "2026-12-16T20:03:02.243666+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "safety",
+   "feature"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "3ad34c68a8bfed70",
+  "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+  "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-16T14:00:00+00:00",
+  "collected_at": "2026-12-16T20:03:02.243666+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "b274f631b75044d1",
+  "title": "Hugging Face Memo Series",
+  "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-16T12:20:44+00:00",
+  "collected_at": "2026-12-16T20:03:02.243666+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [],
+  "score": 4,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [
+   "Hugging Face"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
   "id": "96476df30ebad320",
   "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
   "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
@@ -709,8 +975,8 @@
    "LLM·NLP"
   ],
   "cluster_id": "5d88a7249303c6ae",
-  "cluster_size": 4,
-  "cluster_sources": 4,
+  "cluster_size": 5,
+  "cluster_sources": 5,
   "score_v2": 2
  },
  {
@@ -734,8 +1000,8 @@
   ],
   "orgs": [],
   "cluster_id": "5d88a7249303c6ae",
-  "cluster_size": 4,
-  "cluster_sources": 4,
+  "cluster_size": 5,
+  "cluster_sources": 5,
   "score_v2": 5
  },
  {
@@ -797,8 +1063,8 @@
   ],
   "orgs": [],
   "cluster_id": "5d88a7249303c6ae",
-  "cluster_size": 4,
-  "cluster_sources": 4,
+  "cluster_size": 5,
+  "cluster_sources": 5,
   "score_v2": 5,
   "cluster_lead": true
  },
@@ -904,8 +1170,8 @@
   "orgs": [],
   "score_v2": 1,
   "cluster_id": "5d88a7249303c6ae",
-  "cluster_size": 4,
-  "cluster_sources": 4
+  "cluster_size": 5,
+  "cluster_sources": 5
  },
  {
   "id": "fc39ad9fd6e257c8",
@@ -1378,6 +1644,42 @@
   "source_type": "press",
   "published_at": "2026-12-16T00:00:00+00:00",
   "collected_at": "2026-12-16T13:46:28.152593+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "21f8014500f758da",
+  "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+  "url": "https://huggingface.co/blog/tokenizers-v1-release",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-16T00:00:00+00:00",
+  "collected_at": "2026-12-16T20:03:02.243666+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "620dd4cd8a62a45f",
+  "title": "How Brex is testing Daybreak to speed up security reviews",
+  "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-16T00:00:00+00:00",
+  "collected_at": "2026-12-16T20:03:02.243666+00:00",
   "category": "미분류",
   "sub_categories": [],
   "tags": [],
