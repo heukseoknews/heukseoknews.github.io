@@ -1,9 +1,9 @@
 {
  "last_run": {
-  "started_at": "2026-12-15T22:12:54.914461+00:00",
-  "finished_at": "2026-12-15T22:12:58.503927+00:00",
-  "candidates": 313,
-  "added": 24,
+  "started_at": "2026-12-16T04:52:30.281807+00:00",
+  "finished_at": "2026-12-16T04:52:33.282913+00:00",
+  "candidates": 312,
+  "added": 28,
   "failed": [],
   "noted": [],
   "blocked": {}
@@ -11,16 +11,16 @@
  "sources": {
   "OpenAI News": {
    "ok": true,
-   "last_run_at": "2026-12-15T22:12:54.914461+00:00",
-   "last_success_at": "2026-12-15T22:12:54.914461+00:00",
+   "last_run_at": "2026-12-16T04:52:30.281807+00:00",
+   "last_success_at": "2026-12-16T04:52:30.281807+00:00",
    "consecutive_failures": 0,
    "entries": 1470,
-   "kept": 79,
+   "kept": 77,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "too_old": 21
+    "too_old": 23
    },
    "filtered": [],
    "oldest": "2026-11-09T08:00:00+00:00",
@@ -33,8 +33,8 @@
   },
   "Google DeepMind": {
    "ok": true,
-   "last_run_at": "2026-12-15T22:12:54.914461+00:00",
-   "last_success_at": "2026-12-15T22:12:54.914461+00:00",
+   "last_run_at": "2026-12-16T04:52:30.281807+00:00",
+   "last_success_at": "2026-12-16T04:52:30.281807+00:00",
    "consecutive_failures": 0,
    "entries": 100,
    "kept": 14,
@@ -55,16 +55,16 @@
   },
   "Hugging Face Blog": {
    "ok": true,
-   "last_run_at": "2026-12-15T22:12:54.914461+00:00",
-   "last_success_at": "2026-12-15T22:12:54.914461+00:00",
+   "last_run_at": "2026-12-16T04:52:30.281807+00:00",
+   "last_success_at": "2026-12-16T04:52:30.281807+00:00",
    "consecutive_failures": 0,
    "entries": 939,
-   "kept": 35,
+   "kept": 34,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "too_old": 65
+    "too_old": 66
    },
    "filtered": [],
    "oldest": "2026-08-13T17:16:04+00:00",
@@ -77,8 +77,8 @@
   },
   "NVIDIA Blog": {
    "ok": true,
-   "last_run_at": "2026-12-15T22:12:54.914461+00:00",
-   "last_success_at": "2026-12-15T22:12:54.914461+00:00",
+   "last_run_at": "2026-12-16T04:52:30.281807+00:00",
+   "last_success_at": "2026-12-16T04:52:30.281807+00:00",
    "consecutive_failures": 0,
    "entries": 18,
    "kept": 18,
@@ -108,8 +108,8 @@
   },
   "TechCrunch AI": {
    "ok": true,
-   "last_run_at": "2026-12-15T22:12:54.914461+00:00",
-   "last_success_at": "2026-12-15T22:12:54.914461+00:00",
+   "last_run_at": "2026-12-16T04:52:30.281807+00:00",
+   "last_success_at": "2026-12-16T04:52:30.281807+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
@@ -119,14 +119,14 @@
     "low_relevance": 5
    },
    "filtered": [
+    "Meta brings Muse to India after forcing Instinct off WhatsApp",
     "Nvidia is latest to challenge Jev with its first open weight decision model",
     "Perplexity raises at $35B valuation with participation from Nvidia",
     "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-    "In 2027, Apple could launch smart glasses and so many iPhones",
-    "Google may have paused its work with data-labeling startup Mercor"
+    "In 2027, Apple could launch smart glasses and so many iPhones"
    ],
-   "oldest": "2026-12-12T20:50:56+00:00",
-   "newest": "2026-12-15T21:34:10+00:00",
+   "oldest": "2026-12-13T19:33:17+00:00",
+   "newest": "2026-12-16T03:42:00+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -135,8 +135,8 @@
   },
   "Ars Technica AI": {
    "ok": true,
-   "last_run_at": "2026-12-15T22:12:54.914461+00:00",
-   "last_success_at": "2026-12-15T22:12:54.914461+00:00",
+   "last_run_at": "2026-12-16T04:52:30.281807+00:00",
+   "last_success_at": "2026-12-16T04:52:30.281807+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
@@ -162,17 +162,18 @@
   },
   "AI타임스": {
    "ok": true,
-   "last_run_at": "2026-12-15T22:12:54.914461+00:00",
-   "last_success_at": "2026-12-15T22:12:54.914461+00:00",
+   "last_run_at": "2026-12-16T04:52:30.281807+00:00",
+   "last_success_at": "2026-12-16T04:52:30.281807+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 12
+    "low_relevance": 11
    },
    "filtered": [
+    "메타 '뮤즈'에 카카오페이 결제 연동…쇼핑 편의 높인다",
     "'클링 4.5 프리뷰' 공개...한 번에 최대 45초 영상 생성",
     "수노, 'v6.1' 출시...보컬 발음 개선하고 긴 음악도 음질 유지",
     "퍼플렉시티, 기업가치 47조로 투자 유치...엔비디아 참여",
@@ -181,11 +182,10 @@
     "인핸스, 대규모 FDE 경력직 채용...내년 초 50% 증원",
     "이즈소프트, AR 웨이브가이드 양산 품질 검사 자동화 설비 내년 공개",
     "독일, 올해 태양광 발전량 15% 증가 전망…재생에너지 비중 59%",
-    "아일랜드, 대규모 태양광 2GW 돌파…신규 입찰서 1.37GW 선정",
-    "일본 5개 기업, 폐태양광 패널 건축용 유리로 재활용…2027년 실증 추진"
+    "아일랜드, 대규모 태양광 2GW 돌파…신규 입찰서 1.37GW 선정"
    ],
-   "oldest": "2026-12-14T08:40:00+00:00",
-   "newest": "2026-12-15T22:00:00+00:00",
+   "oldest": "2026-12-15T00:00:00+00:00",
+   "newest": "2026-12-16T04:39:18+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -194,24 +194,23 @@
   },
   "인공지능신문": {
    "ok": true,
-   "last_run_at": "2026-12-15T22:12:54.914461+00:00",
-   "last_success_at": "2026-12-15T22:12:54.914461+00:00",
+   "last_run_at": "2026-12-16T04:52:30.281807+00:00",
+   "last_success_at": "2026-12-16T04:52:30.281807+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 4
+    "low_relevance": 3
    },
    "filtered": [
     "반도체 미세 결함 찾는 극자외선 출력 36배 높였다…KAIST, 고출력 소형 검사 광원 기술 개발",
     "LG전자, 美 T모바일과 차세대 차량용 무선통신 실주행 세계 최초 성공…데이터 전송 속도 20% 향상",
-    "HD현대중공업, 국내 조선업계 최초 美 방산 사이버보안 인증 획득",
-    "제논, 공모가 8000원 확정…11월 누적 매출 270억원 돌파, 연 매출 300억원 전망"
+    "HD현대중공업, 국내 조선업계 최초 美 방산 사이버보안 인증 획득"
    ],
-   "oldest": "2026-12-11T07:52:55+00:00",
-   "newest": "2026-12-15T11:22:30+00:00",
+   "oldest": "2026-12-13T23:33:33+00:00",
+   "newest": "2026-12-16T04:10:29+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -220,27 +219,29 @@
   },
   "Anthropic 공식(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-15T22:12:54.914461+00:00",
-   "last_success_at": "2026-12-15T22:12:54.914461+00:00",
+   "last_run_at": "2026-12-16T04:52:30.281807+00:00",
+   "last_success_at": "2026-12-16T04:52:30.281807+00:00",
    "consecutive_failures": 0,
-   "entries": 26,
+   "entries": 28,
    "kept": 20,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "junk_title": 6
+    "junk_title": 7,
+    "too_old": 1
    },
    "filtered": [
     "[노이즈 제목] - Anthropic",
     "[노이즈 제목] - Anthropic",
     "[노이즈 제목] - Anthropic",
     "[노이즈 제목] - Anthropic",
+    "[노이즈 제목] Reports",
     "[노이즈 제목] - Anthropic",
     "[노이즈 제목] - Anthropic"
    ],
-   "oldest": "2026-12-09T07:24:46+00:00",
-   "newest": "2026-12-15T21:42:11+00:00",
+   "oldest": "2025-02-10T14:49:10+00:00",
+   "newest": "2026-12-16T02:41:33+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -249,11 +250,11 @@
   },
   "Meta AI(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-15T22:12:54.914461+00:00",
-   "last_success_at": "2026-12-15T22:12:54.914461+00:00",
+   "last_run_at": "2026-12-16T04:52:30.281807+00:00",
+   "last_success_at": "2026-12-16T04:52:30.281807+00:00",
    "consecutive_failures": 0,
-   "entries": 8,
-   "kept": 8,
+   "entries": 9,
+   "kept": 9,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
@@ -264,7 +265,7 @@
     "Meta Code Proof: ProofCert and Hoare Logic Open Source"
    ],
    "oldest": "2026-12-13T07:42:01+00:00",
-   "newest": "2026-12-15T07:53:06+00:00",
+   "newest": "2026-12-16T03:52:21+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
