@@ -1,5 +1,129 @@
 [
  {
+  "id": "96476df30ebad320",
+  "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+  "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-12-16T12:15:53+00:00",
+  "collected_at": "2026-12-16T13:46:28.152593+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Ars Technica AI",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "c78ffcffdd0004c3",
+  "title": "카카오, 에이전틱 커머스 본격화…상담부터 상품 추천·주문·결제까지 AI 에이전트로",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43269",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-16T10:01:52+00:00",
+  "collected_at": "2026-12-16T13:46:28.152593+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "카카오"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "a5164c98fbb5b63c",
+  "title": "“인간을 공격 표적이나 데이터로 전락시켜선 안 된다”…교황 레오 14세, 인공지능에 대한 국제적 통제 촉구",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43268",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-16T09:39:30+00:00",
+  "collected_at": "2026-12-16T13:46:28.152593+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "b15d0c440da0d7e8",
+  "title": "흩어진 바이오데이터 AI로 연결한다…정부, 2030년 국가 통합연계플랫폼 구축",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43266",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-16T09:03:10+00:00",
+  "collected_at": "2026-12-16T13:46:28.152593+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "정부"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "f6875f678430c48d",
+  "title": "오픈AI '닷츠', 사용자 대신 외부인과 이메일 주고받으며 업무 처리",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218503",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-16T09:02:12+00:00",
+  "collected_at": "2026-12-16T13:46:28.152593+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "579af1c278b09107",
+  "title": "구글, 맥용 제미나이 '컴퓨터 유즈' 무료 제공...한국도 포함",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218505",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-16T08:50:39+00:00",
+  "collected_at": "2026-12-16T13:46:28.152593+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
   "id": "0ca71779a8e58c5f",
   "title": "더 적은 에너지로 더 뛰어난 코딩 성능 구현…깃허브 ‘코파일럿 퓨전’, AI 에너지 소비 41%·비용 58% 절감",
   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43265",
@@ -1241,6 +1365,24 @@
   "tags": [],
   "score": 2,
   "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "b9e09e746230010f",
+  "title": "How Deutsche Telekom turns conversation into connection",
+  "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-16T00:00:00+00:00",
+  "collected_at": "2026-12-16T13:46:28.152593+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "OpenAI News",
   "relevant": true,
   "companies": [],
   "orgs": [],

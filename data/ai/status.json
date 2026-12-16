@@ -1,9 +1,9 @@
 {
  "last_run": {
-  "started_at": "2026-12-16T08:51:17.614360+00:00",
-  "finished_at": "2026-12-16T08:51:20.673066+00:00",
-  "candidates": 310,
-  "added": 31,
+  "started_at": "2026-12-16T13:46:28.152593+00:00",
+  "finished_at": "2026-12-16T13:46:31.347623+00:00",
+  "candidates": 307,
+  "added": 7,
   "failed": [],
   "noted": [],
   "blocked": {}
@@ -11,20 +11,20 @@
  "sources": {
   "OpenAI News": {
    "ok": true,
-   "last_run_at": "2026-12-16T08:51:17.614360+00:00",
-   "last_success_at": "2026-12-16T08:51:17.614360+00:00",
+   "last_run_at": "2026-12-16T13:46:28.152593+00:00",
+   "last_success_at": "2026-12-16T13:46:28.152593+00:00",
    "consecutive_failures": 0,
-   "entries": 1470,
-   "kept": 74,
+   "entries": 1471,
+   "kept": 72,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "too_old": 26
+    "too_old": 28
    },
    "filtered": [],
-   "oldest": "2026-11-09T08:00:00+00:00",
-   "newest": "2026-12-15T18:00:00+00:00",
+   "oldest": "2026-11-09T13:00:00+00:00",
+   "newest": "2026-12-16T00:00:00+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -33,8 +33,8 @@
   },
   "Google DeepMind": {
    "ok": true,
-   "last_run_at": "2026-12-16T08:51:17.614360+00:00",
-   "last_success_at": "2026-12-16T08:51:17.614360+00:00",
+   "last_run_at": "2026-12-16T13:46:28.152593+00:00",
+   "last_success_at": "2026-12-16T13:46:28.152593+00:00",
    "consecutive_failures": 0,
    "entries": 100,
    "kept": 14,
@@ -55,8 +55,8 @@
   },
   "Hugging Face Blog": {
    "ok": true,
-   "last_run_at": "2026-12-16T08:51:17.614360+00:00",
-   "last_success_at": "2026-12-16T08:51:17.614360+00:00",
+   "last_run_at": "2026-12-16T13:46:28.152593+00:00",
+   "last_success_at": "2026-12-16T13:46:28.152593+00:00",
    "consecutive_failures": 0,
    "entries": 939,
    "kept": 34,
@@ -77,8 +77,8 @@
   },
   "NVIDIA Blog": {
    "ok": true,
-   "last_run_at": "2026-12-16T08:51:17.614360+00:00",
-   "last_success_at": "2026-12-16T08:51:17.614360+00:00",
+   "last_run_at": "2026-12-16T13:46:28.152593+00:00",
+   "last_success_at": "2026-12-16T13:46:28.152593+00:00",
    "consecutive_failures": 0,
    "entries": 18,
    "kept": 18,
@@ -108,8 +108,8 @@
   },
   "TechCrunch AI": {
    "ok": true,
-   "last_run_at": "2026-12-16T08:51:17.614360+00:00",
-   "last_success_at": "2026-12-16T08:51:17.614360+00:00",
+   "last_run_at": "2026-12-16T13:46:28.152593+00:00",
+   "last_success_at": "2026-12-16T13:46:28.152593+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
@@ -135,8 +135,8 @@
   },
   "Ars Technica AI": {
    "ok": true,
-   "last_run_at": "2026-12-16T08:51:17.614360+00:00",
-   "last_success_at": "2026-12-16T08:51:17.614360+00:00",
+   "last_run_at": "2026-12-16T13:46:28.152593+00:00",
+   "last_success_at": "2026-12-16T13:46:28.152593+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
@@ -152,8 +152,8 @@
     "Robo-soldier startup imploding after co-founder firing, missed payrolls",
     "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing"
    ],
-   "oldest": "2026-12-02T19:21:36+00:00",
-   "newest": "2026-12-15T18:49:20+00:00",
+   "oldest": "2026-12-03T18:39:06+00:00",
+   "newest": "2026-12-16T12:15:53+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -162,15 +162,15 @@
   },
   "AI타임스": {
    "ok": true,
-   "last_run_at": "2026-12-16T08:51:17.614360+00:00",
-   "last_success_at": "2026-12-16T08:51:17.614360+00:00",
+   "last_run_at": "2026-12-16T13:46:28.152593+00:00",
+   "last_success_at": "2026-12-16T13:46:28.152593+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 9
+    "low_relevance": 8
    },
    "filtered": [
     "구글 '안티그래비티', SSD 수명 단축 오류 수정...3시간 반 동안 287GB 기록",
@@ -180,11 +180,10 @@
     "메타 '뮤즈'에 카카오페이 결제 연동…쇼핑 편의 높인다",
     "'클링 4.5 프리뷰' 공개...한 번에 최대 45초 영상 생성",
     "수노, 'v6.1' 출시...보컬 발음 개선하고 긴 음악도 음질 유지",
-    "퍼플렉시티, 기업가치 47조로 투자 유치...엔비디아 참여",
-    "일상 속에서 만나는 마을의 역사… 시흥시 신현동 석재 안내지도 조성"
+    "퍼플렉시티, 기업가치 47조로 투자 유치...엔비디아 참여"
    ],
-   "oldest": "2026-12-15T07:30:08+00:00",
-   "newest": "2026-12-16T08:44:06+00:00",
+   "oldest": "2026-12-15T07:36:32+00:00",
+   "newest": "2026-12-16T09:02:12+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -193,8 +192,8 @@
   },
   "인공지능신문": {
    "ok": true,
-   "last_run_at": "2026-12-16T08:51:17.614360+00:00",
-   "last_success_at": "2026-12-16T08:51:17.614360+00:00",
+   "last_run_at": "2026-12-16T13:46:28.152593+00:00",
+   "last_success_at": "2026-12-16T13:46:28.152593+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
@@ -208,8 +207,8 @@
     "반도체 미세 결함 찾는 극자외선 출력 36배 높였다…KAIST, 고출력 소형 검사 광원 기술 개발",
     "LG전자, 美 T모바일과 차세대 차량용 무선통신 실주행 세계 최초 성공…데이터 전송 속도 20% 향상"
    ],
-   "oldest": "2026-12-14T02:08:48+00:00",
-   "newest": "2026-12-16T08:50:24+00:00",
+   "oldest": "2026-12-14T09:57:10+00:00",
+   "newest": "2026-12-16T10:01:52+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -218,17 +217,16 @@
   },
   "Anthropic 공식(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-16T08:51:17.614360+00:00",
-   "last_success_at": "2026-12-16T08:51:17.614360+00:00",
+   "last_run_at": "2026-12-16T13:46:28.152593+00:00",
+   "last_success_at": "2026-12-16T13:46:28.152593+00:00",
    "consecutive_failures": 0,
-   "entries": 27,
-   "kept": 19,
+   "entries": 25,
+   "kept": 18,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "junk_title": 7,
-    "too_old": 1
+    "junk_title": 7
    },
    "filtered": [
     "[노이즈 제목] - Anthropic",
@@ -239,8 +237,8 @@
     "[노이즈 제목] - Anthropic",
     "[노이즈 제목] - Anthropic"
    ],
-   "oldest": "2025-02-10T14:49:10+00:00",
-   "newest": "2026-12-16T06:46:00+00:00",
+   "oldest": "2026-12-09T18:28:01+00:00",
+   "newest": "2026-12-16T11:42:26+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -249,8 +247,8 @@
   },
   "Meta AI(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-16T08:51:17.614360+00:00",
-   "last_success_at": "2026-12-16T08:51:17.614360+00:00",
+   "last_run_at": "2026-12-16T13:46:28.152593+00:00",
+   "last_success_at": "2026-12-16T13:46:28.152593+00:00",
    "consecutive_failures": 0,
    "entries": 11,
    "kept": 11,
