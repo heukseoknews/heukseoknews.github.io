@@ -1,5 +1,271 @@
 [
  {
+  "id": "de71359b0799a2dd",
+  "title": "스마트폰 앱 직접 조작하는 AI 에이전트…메멘토AI, ‘클릭’ 일상 활용 사례 공개",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43273",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:30:49+00:00",
+  "collected_at": "2026-12-17T00:38:15.478133+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "공개"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "cluster_id": "764ec34fc360a4bb",
+  "cluster_size": 3,
+  "cluster_sources": 2,
+  "score_v2": 4
+ },
+ {
+  "id": "8518ed88916f0a01",
+  "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+  "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:21:58+00:00",
+  "collected_at": "2026-12-17T00:38:15.478133+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "safety",
+   "standards"
+  ],
+  "score": 3,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "OpenAI",
+   "Anthropic"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "58068ee3f7914bf8",
+  "title": "롯데이노베이트, 산업별 전문 용어 이해하는 AI 통번역 플랫폼 출시…건설 넘어 전 산업으로",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43272",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:19:48+00:00",
+  "collected_at": "2026-12-17T00:38:15.478133+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "출시"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "0d7e311098154c50",
+  "title": "KT 스튜디오지니, 구글과 AI 영화·드라마 제작 혁신…창작 영역과 제작 효율성 확대",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43271",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:15:54+00:00",
+  "collected_at": "2026-12-17T00:38:15.478133+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "0c6031b50fc10414",
+  "title": "[AI리더의 서가] AI 시대에 개발자가 알아야 할 인프라 구성 배포 with 클로드 코드",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218282",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:00:00+00:00",
+  "collected_at": "2026-12-17T00:38:15.478133+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "개발자"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "01e46c489ccb71a5",
+  "title": "AI가 해상 조난신고 실시간 분석하고 구조 골든타임 확보…ETRI, 긴급상황 대응 기술 개발",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43270",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-16T23:59:10+00:00",
+  "collected_at": "2026-12-17T00:38:15.478133+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "c4216e1eab126aa1",
+  "title": "Google launches Titanium, its first dedicated frontier cyber model",
+  "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-16T22:01:11+00:00",
+  "collected_at": "2026-12-17T00:38:15.478133+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "launch",
+   "model"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [],
+  "cluster_id": "4cebee8e00bfdb0d",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 2
+ },
+ {
+  "id": "f16d229f47025679",
+  "title": "[12월16일] 마침내 '자비스'가 등장했다는 말이 나오는 이유",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218500",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-16T22:00:00+00:00",
+  "collected_at": "2026-12-17T00:38:15.478133+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "c64ced234a59e0dc",
+  "title": "State AGs say they don’t need new laws to rein in frontier AI",
+  "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-16T20:48:54+00:00",
+  "collected_at": "2026-12-17T00:38:15.478133+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "law"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "733a9023112e31e9",
+  "title": "구글, 사이버 보안 모델 '제미나이 티타늄' 출시...미소스도 앞서",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218530",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-16T20:48:04+00:00",
+  "collected_at": "2026-12-17T00:38:15.478133+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "출시",
+   "모델"
+  ],
+  "score": 5,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 4
+ },
+ {
+  "id": "e0455a1d4f9469bb",
+  "title": "Muse arrives on Meta AI glasses in the US",
+  "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-16T20:38:07+00:00",
+  "collected_at": "2026-12-17T00:38:15.478133+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "426d0015ac991523",
+  "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+  "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+  "source": "Google DeepMind",
+  "source_type": "press",
+  "published_at": "2026-12-16T20:03:38+00:00",
+  "collected_at": "2026-12-17T00:38:15.478133+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Google DeepMind",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
   "id": "0089c32502ed78a0",
   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
@@ -162,7 +428,11 @@
   "orgs": [
    "LLM·NLP"
   ],
-  "score_v2": 3
+  "score_v2": 3,
+  "cluster_id": "4cebee8e00bfdb0d",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "cluster_lead": true
  },
  {
   "id": "027394afe65dc41d",
@@ -434,7 +704,10 @@
   "orgs": [
    "LLM·NLP"
   ],
-  "score_v2": 4
+  "score_v2": 4,
+  "cluster_id": "764ec34fc360a4bb",
+  "cluster_size": 3,
+  "cluster_sources": 2
  },
  {
   "id": "7fcd9a256bcdec8b",
@@ -4304,7 +4577,11 @@
   "orgs": [
    "LLM·NLP"
   ],
-  "score_v2": 3
+  "score_v2": 4,
+  "cluster_id": "764ec34fc360a4bb",
+  "cluster_size": 3,
+  "cluster_sources": 2,
+  "cluster_lead": true
  },
  {
   "id": "c98855547968d7c5",
