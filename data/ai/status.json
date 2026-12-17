@@ -1,9 +1,9 @@
 {
  "last_run": {
-  "started_at": "2026-12-17T00:38:15.478133+00:00",
-  "finished_at": "2026-12-17T00:38:19.264829+00:00",
-  "candidates": 305,
-  "added": 12,
+  "started_at": "2026-12-17T08:55:00.543756+00:00",
+  "finished_at": "2026-12-17T08:55:03.372860+00:00",
+  "candidates": 306,
+  "added": 57,
   "failed": [],
   "noted": [],
   "blocked": {}
@@ -11,16 +11,16 @@
  "sources": {
   "OpenAI News": {
    "ok": true,
-   "last_run_at": "2026-12-17T00:38:15.478133+00:00",
-   "last_success_at": "2026-12-17T00:38:15.478133+00:00",
+   "last_run_at": "2026-12-17T08:55:00.543756+00:00",
+   "last_success_at": "2026-12-17T08:55:00.543756+00:00",
    "consecutive_failures": 0,
    "entries": 1472,
-   "kept": 68,
+   "kept": 67,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "too_old": 32
+    "too_old": 33
    },
    "filtered": [],
    "oldest": "2026-11-09T19:00:00+00:00",
@@ -33,8 +33,8 @@
   },
   "Google DeepMind": {
    "ok": true,
-   "last_run_at": "2026-12-17T00:38:15.478133+00:00",
-   "last_success_at": "2026-12-17T00:38:15.478133+00:00",
+   "last_run_at": "2026-12-17T08:55:00.543756+00:00",
+   "last_success_at": "2026-12-17T08:55:00.543756+00:00",
    "consecutive_failures": 0,
    "entries": 100,
    "kept": 16,
@@ -55,8 +55,8 @@
   },
   "Hugging Face Blog": {
    "ok": true,
-   "last_run_at": "2026-12-17T00:38:15.478133+00:00",
-   "last_success_at": "2026-12-17T00:38:15.478133+00:00",
+   "last_run_at": "2026-12-17T08:55:00.543756+00:00",
+   "last_success_at": "2026-12-17T08:55:00.543756+00:00",
    "consecutive_failures": 0,
    "entries": 941,
    "kept": 36,
@@ -77,8 +77,8 @@
   },
   "NVIDIA Blog": {
    "ok": true,
-   "last_run_at": "2026-12-17T00:38:15.478133+00:00",
-   "last_success_at": "2026-12-17T00:38:15.478133+00:00",
+   "last_run_at": "2026-12-17T08:55:00.543756+00:00",
+   "last_success_at": "2026-12-17T08:55:00.543756+00:00",
    "consecutive_failures": 0,
    "entries": 18,
    "kept": 18,
@@ -108,8 +108,8 @@
   },
   "TechCrunch AI": {
    "ok": true,
-   "last_run_at": "2026-12-17T00:38:15.478133+00:00",
-   "last_success_at": "2026-12-17T00:38:15.478133+00:00",
+   "last_run_at": "2026-12-17T08:55:00.543756+00:00",
+   "last_success_at": "2026-12-17T08:55:00.543756+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
@@ -127,8 +127,8 @@
     "Meta brings Muse to India after forcing Instinct off WhatsApp",
     "Nvidia is latest to challenge Jev with its first open weight decision model"
    ],
-   "oldest": "2026-12-15T14:00:00+00:00",
-   "newest": "2026-12-17T00:21:58+00:00",
+   "oldest": "2026-12-15T19:48:51+00:00",
+   "newest": "2026-12-17T04:53:24+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -137,8 +137,8 @@
   },
   "Ars Technica AI": {
    "ok": true,
-   "last_run_at": "2026-12-17T00:38:15.478133+00:00",
-   "last_success_at": "2026-12-17T00:38:15.478133+00:00",
+   "last_run_at": "2026-12-17T08:55:00.543756+00:00",
+   "last_success_at": "2026-12-17T08:55:00.543756+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
@@ -163,29 +163,30 @@
   },
   "AI타임스": {
    "ok": true,
-   "last_run_at": "2026-12-17T00:38:15.478133+00:00",
-   "last_success_at": "2026-12-17T00:38:15.478133+00:00",
+   "last_run_at": "2026-12-17T08:55:00.543756+00:00",
+   "last_success_at": "2026-12-17T08:55:00.543756+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 9
+    "low_relevance": 11
    },
    "filtered": [
-    "[12월16일] 마침내 '자비스'가 등장했다는 말이 나오는 이유",
-    "구글 '안티그래비티', SSD 수명 단축 오류 수정...3시간 반 동안 287GB 기록",
-    "옴디아 \"D램 가격 2028년부터 하락...공급이 수요 추월\"",
-    "테슬라 'FSD', EU 27개국 출시 길 열려...내년 1월 최종 승인",
-    "MS '코파일럿', 주간 사용자 8000만명 돌파...1년 만에 두 배",
-    "메타 '뮤즈'에 카카오페이 결제 연동…쇼핑 편의 높인다",
-    "'클링 4.5 프리뷰' 공개...한 번에 최대 45초 영상 생성",
-    "수노, 'v6.1' 출시...보컬 발음 개선하고 긴 음악도 음질 유지",
-    "퍼플렉시티, 기업가치 47조로 투자 유치...엔비디아 참여"
+    "바이트댄스, 영상 생성 모델 '시댄스 2.6' 공개...8K 텍스처 지원 3D 모델도 출시",
+    "미국서 도난 트럭 2대에 실린 2700억원 상당 엔비디아 칩 회수",
+    "티머니모빌리티 \"PG 내부 시스템 해킹…교통서비스 영향·금전 피해 없어\"",
+    "유모스원, 지능형 창고 관리 솔루션 '잇스탁' 출시",
+    "중국 연구원, 아스트라로 타원곡선 암호 공격법 발견...\"암호 전환 서둘러야\"",
+    "래블업, '토큰 팩토리 스위트' 출시...\"토큰 생산·판매 전 과정 지원\"",
+    "영국 가전매장서 콘센트형 태양광 판매…연간 전기료 최대 19만원 절감",
+    "EU 태양광 신규 설치량 내년 12% 감소 전망…2030년 보급 목표도 불투명",
+    "노르웨이 연구진, 눈·서리로 겨울철 태양광 발전량 약 17% 감소 확인",
+    "[12월16일] 마침내 '자비스'가 등장했다는 말이 나오는 이유"
    ],
-   "oldest": "2026-12-15T07:53:46+00:00",
-   "newest": "2026-12-17T00:00:00+00:00",
+   "oldest": "2026-12-16T07:43:58+00:00",
+   "newest": "2026-12-17T08:49:17+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -194,23 +195,24 @@
   },
   "인공지능신문": {
    "ok": true,
-   "last_run_at": "2026-12-17T00:38:15.478133+00:00",
-   "last_success_at": "2026-12-17T00:38:15.478133+00:00",
+   "last_run_at": "2026-12-17T08:55:00.543756+00:00",
+   "last_success_at": "2026-12-17T08:55:00.543756+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 3
+    "low_relevance": 4
    },
    "filtered": [
+    "정부, 자율주행 승부수 띄웠다…내년 3000대 실증, 2028년 무인 로보택시 상용화",
     "반도체는 수백조원 이익, 스마트폰·가전은 적자…삼성전자, DX부문 임원 600여명 연봉 동결",
     "반도체 미세 결함 찾는 극자외선 출력 36배 높였다…KAIST, 고출력 소형 검사 광원 기술 개발",
     "LG전자, 美 T모바일과 차세대 차량용 무선통신 실주행 세계 최초 성공…데이터 전송 속도 20% 향상"
    ],
-   "oldest": "2026-12-14T13:05:18+00:00",
-   "newest": "2026-12-17T00:30:49+00:00",
+   "oldest": "2026-12-15T05:41:45+00:00",
+   "newest": "2026-12-17T08:48:16+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -219,16 +221,17 @@
   },
   "Anthropic 공식(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-17T00:38:15.478133+00:00",
-   "last_success_at": "2026-12-17T00:38:15.478133+00:00",
+   "last_run_at": "2026-12-17T08:55:00.543756+00:00",
+   "last_success_at": "2026-12-17T08:55:00.543756+00:00",
    "consecutive_failures": 0,
-   "entries": 24,
-   "kept": 17,
+   "entries": 23,
+   "kept": 16,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "junk_title": 7
+    "junk_title": 6,
+    "too_old": 1
    },
    "filtered": [
     "[노이즈 제목] - Anthropic",
@@ -236,11 +239,10 @@
     "[노이즈 제목] - Anthropic",
     "[노이즈 제목] - Anthropic",
     "[노이즈 제목] Reports",
-    "[노이즈 제목] - Anthropic",
     "[노이즈 제목] - Anthropic"
    ],
-   "oldest": "2026-12-10T08:00:00+00:00",
-   "newest": "2026-12-16T23:29:19+00:00",
+   "oldest": "2026-09-18T23:53:12+00:00",
+   "newest": "2026-12-17T06:59:27+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -249,21 +251,25 @@
   },
   "Meta AI(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-17T00:38:15.478133+00:00",
-   "last_success_at": "2026-12-17T00:38:15.478133+00:00",
+   "last_run_at": "2026-12-17T08:55:00.543756+00:00",
+   "last_success_at": "2026-12-17T08:55:00.543756+00:00",
    "consecutive_failures": 0,
-   "entries": 10,
-   "kept": 10,
+   "entries": 14,
+   "kept": 14,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 1
+    "low_relevance": 5
    },
    "filtered": [
-    "Is China the new Japan?"
+    "Meta Adds Two New Image Generation Models to Its Many Apps",
+    "Meta says Muse Video 2 makes 30-second clips with sound—and takes revision notes",
+    "Meta's Muse can now make and edit longer videos, coming to Instagram and WhatsApp",
+    "Is China the new Japan?",
+    "Meta adds prompt-based image and video generati..."
    ],
-   "oldest": "2026-12-14T04:52:29+00:00",
-   "newest": "2026-12-16T18:24:11+00:00",
+   "oldest": "2026-12-15T00:23:43+00:00",
+   "newest": "2026-12-17T08:33:17+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
