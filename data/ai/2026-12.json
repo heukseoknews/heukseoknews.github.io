@@ -1,5 +1,379 @@
 [
  {
+  "id": "c0edce07187341a7",
+  "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+  "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-17T15:21:16+00:00",
+  "collected_at": "2026-12-17T16:57:22.450498+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "safety"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "83c889d3c912283d",
+  "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+  "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-17T14:30:22+00:00",
+  "collected_at": "2026-12-17T16:57:22.450498+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "e9c1578cbf58dc8b",
+  "title": "Meta's Muse AI agent now creates images and videos",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EZzNIeFlTNkR0RXlFRm11aUQ5eW41V0JPWHJwLWp6UE42MHczT005Tl8zUnZKWjdWY1o3WWZjU29IdVBDaHUzRUtROXdwRXRmYVdRS01UaDhvMEs4UmpESDFoMnNhQk80djdWWlF0X0Nwc1R1RXdOaFZDY3LSAXtBVV95cUxOaUstekotV295SjI4eDNYSTFtbFlsTVFQNFplQ1hvRks0WjhIY2lVYlA3Zk1ZQ3l0eG1CQ1JkSXR0Wkh2UXozMTVCOUNYR2d5cWxCLUZJYjA2SDVNME5IZVhXNVJUSGU5U3pnUEwwak9Xb3didGJpQ2ROdmM?oc=5",
+  "source": "Українські Національні Новини (УНН)",
+  "source_type": "media",
+  "published_at": "2026-12-17T14:09:29+00:00",
+  "collected_at": "2026-12-17T16:57:22.450498+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "agent"
+  ],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "cluster_id": "c414574a156a1941",
+  "cluster_size": 4,
+  "cluster_sources": 4,
+  "score_v2": 4
+ },
+ {
+  "id": "4ce9ca20bb12a8ba",
+  "title": "\"하나의 AI보다 협업하는 AI가 강하다\"…퍼플렉시티, 3210억 파라미터 멀티에이전트 AI 공개",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43294",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-17T13:42:00+00:00",
+  "collected_at": "2026-12-17T16:57:22.450498+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "공개"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "098af86daacef5a7",
+  "title": "초지능 개발 경쟁 법정으로…美 4개 주, 오픈AI·앤트로픽·구글·메타 등 상대 소송",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43293",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-17T12:56:39+00:00",
+  "collected_at": "2026-12-17T16:57:22.450498+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "소송"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "OpenAI",
+   "Anthropic",
+   "Google·DeepMind",
+   "Meta"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "638a3e41f34f962c",
+  "title": "KB금융, AI 자산운용 전문가 이현경 KB자산운용 대표 후보로 발탁",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43292",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-17T12:31:32+00:00",
+  "collected_at": "2026-12-17T16:57:22.450498+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "대표"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "79667dcc611868a3",
+  "title": "전남광주통합특별시, 4557억원 규모 ‘AX실증밸리’ 본격 추진…도시·모빌리티·에너지 AI 전환",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43291",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-17T12:23:57+00:00",
+  "collected_at": "2026-12-17T16:57:22.450498+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "실증",
+   "AX"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "eb15937dbca661b9",
+  "title": "美 육군 최초, 자율운항 선박으로 군수물자 수송한다…90일간 첫 실전 환경 검증 착수",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43290",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-17T12:12:54+00:00",
+  "collected_at": "2026-12-17T16:57:22.450498+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "183fa43b1706c97e",
+  "title": "Open models had a moment this year: Here's what you need to know about them.",
+  "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-12-17T12:00:05+00:00",
+  "collected_at": "2026-12-17T16:57:22.450498+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [
+   "모델·제품 출시"
+  ],
+  "tags": [
+   "open models",
+   "model"
+  ],
+  "score": 3,
+  "feed_name": "Ars Technica AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "f7cf307006ea4e60",
+  "title": "영상 생성 넘어 스토리까지 완성하는 AI…메타, ‘뮤즈 비디오 2·뮤즈 이미지 2’ 공개",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43289",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-17T10:02:00+00:00",
+  "collected_at": "2026-12-17T16:57:22.450498+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "공개"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [
+   "비전·멀티모달"
+  ],
+  "cluster_id": "606c10c86ccb3a80",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 4,
+  "cluster_lead": true
+ },
+ {
+  "id": "46fcfae1038c0aaf",
+  "title": "전화 통화에 AI가 직접 참여한다…도이치텔레콤, 오픈AI와 통신망에 AI 에이전트 탑재",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43288",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-17T09:42:27+00:00",
+  "collected_at": "2026-12-17T16:57:22.450498+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "ebcca8c9957f5f21",
+  "title": "애플·마이크론, 85억 달러 규모 메모리 반도체 협력…美 최초, 저전력 D램 생산 나선다",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43287",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-17T09:35:26+00:00",
+  "collected_at": "2026-12-17T16:57:22.450498+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "협력",
+   "반도체"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": false,
+  "companies": [
+   "Apple"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "78f7347e39f04d8d",
+  "title": "앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218555",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-17T09:23:59+00:00",
+  "collected_at": "2026-12-17T16:57:22.450498+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구",
+   "업계·투자 동향"
+  ],
+  "tags": [
+   "도입",
+   "개발자"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP",
+   "음성·오디오"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "606c10c86ccb3a80",
+  "title": "메타, 이미지·동영상 생성 모델 동시 출시...영상 생성 시간 3배로",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218551",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-17T09:08:27+00:00",
+  "collected_at": "2026-12-17T16:57:22.450498+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "출시",
+   "모델"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [
+   "비전·멀티모달"
+  ],
+  "cluster_id": "606c10c86ccb3a80",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 2
+ },
+ {
+  "id": "eed98615b0bdc401",
+  "title": "인공지능, 이제 사람처럼 보고 듣고 동시에 말한다…구글, ‘제미나이 라이브 듀플렉스 1’ 공개",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43286",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-17T09:01:11+00:00",
+  "collected_at": "2026-12-17T16:57:22.450498+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "공개"
+  ],
+  "score": 4,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 4
+ },
+ {
+  "id": "fef2766b296070bb",
+  "title": "구글, 보고 듣고 말하기 동시에 하는 AI 공개...대화 중 맞장구도",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218569",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-17T08:58:03+00:00",
+  "collected_at": "2026-12-17T16:57:22.450498+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "공개"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
   "id": "01c2dfa5bd2e4998",
   "title": "알리바바, 3분 이상 실시간 영상 생성하는 월드 모델 공개...1초 만에 장면 변경",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=218578",
@@ -144,6 +518,26 @@
   "cluster_id": "1e8315f87ebad291",
   "cluster_size": 3,
   "cluster_sources": 3,
+  "score_v2": 2
+ },
+ {
+  "id": "09239e979f8fd45b",
+  "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE95al8yZkNfZURMLTh1SkRQY2ZXWldnWnB1M3hTSW9DTTBWNGZQUVp0TUlUT3JjUFRrZmNiRzRid1R5dXhXX3FGcXhHemxkeWhL?oc=5",
+  "source": "alphaXiv",
+  "source_type": "media",
+  "published_at": "2026-12-17T08:12:18+00:00",
+  "collected_at": "2026-12-17T16:57:22.450498+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "비전·멀티모달"
+  ],
   "score_v2": 2
  },
  {
@@ -520,8 +914,8 @@
   ],
   "orgs": [],
   "cluster_id": "c414574a156a1941",
-  "cluster_size": 3,
-  "cluster_sources": 3,
+  "cluster_size": 4,
+  "cluster_sources": 4,
   "score_v2": 1
  },
  {
@@ -708,8 +1102,8 @@
   ],
   "orgs": [],
   "cluster_id": "c414574a156a1941",
-  "cluster_size": 3,
-  "cluster_sources": 3,
+  "cluster_size": 4,
+  "cluster_sources": 4,
   "score_v2": 1
  },
  {
@@ -1166,9 +1560,9 @@
   ],
   "orgs": [],
   "cluster_id": "c414574a156a1941",
-  "cluster_size": 3,
-  "cluster_sources": 3,
-  "score_v2": 2,
+  "cluster_size": 4,
+  "cluster_sources": 4,
+  "score_v2": 4,
   "cluster_lead": true
  },
  {
@@ -1351,6 +1745,60 @@
   "orgs": [
    "LLM·NLP"
   ],
+  "score_v2": 2
+ },
+ {
+  "id": "995fb32450b59999",
+  "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+  "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-17T00:00:00+00:00",
+  "collected_at": "2026-12-17T16:57:22.450498+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "41ca1e71c1d1023b",
+  "title": "SmolSwarm: learning to collaborate through self-distillation",
+  "url": "https://huggingface.co/blog/smolswarm",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-17T00:00:00+00:00",
+  "collected_at": "2026-12-17T16:57:22.450498+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "a9e79e8ade0e8634",
+  "title": "PerfectTed is making AI everyone’s advantage",
+  "url": "https://openai.com/business/customer-stories/perfectted",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-17T00:00:00+00:00",
+  "collected_at": "2026-12-17T16:57:22.450498+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
   "score_v2": 2
  },
  {
@@ -4273,6 +4721,26 @@
   "companies": [],
   "orgs": [],
   "score_v2": 2
+ },
+ {
+  "id": "51c3264bb292d7c4",
+  "title": "Anthropic Economic Index Understanding AI’s effects on the economy",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wcEZ6cjlBVzhrMXplMmJVWHFZN3owVk1BY0JBNEFFaEVpYzNjMWtpUlp4U1NaclhSQjcxU0w2ZmFHaFNZUlMwRHNQM09LSklrU3c?oc=5",
+  "source": "Anthropic",
+  "source_type": "press",
+  "published_at": "2026-12-15T08:00:00+00:00",
+  "collected_at": "2026-12-17T16:57:22.450498+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [],
+  "score_v2": 3
  },
  {
   "id": "ddced701c33ffcff",
