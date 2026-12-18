@@ -1,5 +1,47 @@
 [
  {
+  "id": "536ab1248283decb",
+  "title": "OpenAI adds live video chat to ChatGPT",
+  "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-18T16:00:00+00:00",
+  "collected_at": "2026-12-18T16:30:28.822130+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "0ce09c14a416181c",
+  "title": "SK네트웍스, 1280억원에 FSK L&S 지분 100% 인수…AI 산업 연계 물류 사업 확대",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43314",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-18T09:02:30+00:00",
+  "collected_at": "2026-12-18T16:30:28.822130+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "인수"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
   "id": "77f6055f08522ad7",
   "title": "배경훈 부총리 “에이전틱 AI 시대 골든타임 놓쳐선 안 돼”…정부, 2027년 AI 에이전트 산업 육성 본격화",
   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43313",
@@ -47,6 +89,28 @@
   "companies": [],
   "orgs": [],
   "score_v2": 3
+ },
+ {
+  "id": "59a3bc9939b05d6b",
+  "title": "Introducing GPT-Live-1.2 with full-duplex video",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-18T08:00:00+00:00",
+  "collected_at": "2026-12-18T16:30:28.822130+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "introducing"
+  ],
+  "score": 5,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 4
  },
  {
   "id": "d8a8a0dd6fd9c2d4",
@@ -1077,6 +1141,28 @@
   "companies": [],
   "orgs": [],
   "score_v2": 2
+ },
+ {
+  "id": "69748ed582278ac1",
+  "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+  "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-18T00:00:00+00:00",
+  "collected_at": "2026-12-18T16:30:28.822130+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "coding"
+  ],
+  "score": 3,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
  },
  {
   "id": "4cccde6f3a218a50",
@@ -2122,6 +2208,26 @@
    "비전·멀티모달"
   ],
   "score_v2": 2
+ },
+ {
+  "id": "7c0d05671faa1bba",
+  "title": "Progress on FlashProve: New features and improved efficiency",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DS203NlA1SUNZRVA2X0pSWV9pVkdSZVQxc2NtQldHbEt5RFc5OTFacXdNc01UaXRic3VLVmJZdkVnOEpJd25YRjdYUlVrRkxWdzZIaklpSlJURE9vbjBZOXp4cVVVT3hK?oc=5",
+  "source": "Anthropic",
+  "source_type": "press",
+  "published_at": "2026-12-17T08:00:00+00:00",
+  "collected_at": "2026-12-18T16:30:28.822130+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "feature"
+  ],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
  },
  {
   "id": "55c7ae12e347f33d",
