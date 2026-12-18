@@ -1,9 +1,9 @@
 {
  "last_run": {
-  "started_at": "2026-12-17T22:32:09.181916+00:00",
-  "finished_at": "2026-12-17T22:32:12.376694+00:00",
-  "candidates": 312,
-  "added": 22,
+  "started_at": "2026-12-18T08:51:44.325376+00:00",
+  "finished_at": "2026-12-18T08:51:47.960178+00:00",
+  "candidates": 300,
+  "added": 52,
   "failed": [],
   "noted": [],
   "blocked": {}
@@ -11,16 +11,16 @@
  "sources": {
   "OpenAI News": {
    "ok": true,
-   "last_run_at": "2026-12-17T22:32:09.181916+00:00",
-   "last_success_at": "2026-12-17T22:32:09.181916+00:00",
+   "last_run_at": "2026-12-18T08:51:44.325376+00:00",
+   "last_success_at": "2026-12-18T08:51:44.325376+00:00",
    "consecutive_failures": 0,
    "entries": 1474,
-   "kept": 68,
+   "kept": 62,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "too_old": 32
+    "too_old": 38
    },
    "filtered": [],
    "oldest": "2026-11-10T07:00:00+00:00",
@@ -33,8 +33,8 @@
   },
   "Google DeepMind": {
    "ok": true,
-   "last_run_at": "2026-12-17T22:32:09.181916+00:00",
-   "last_success_at": "2026-12-17T22:32:09.181916+00:00",
+   "last_run_at": "2026-12-18T08:51:44.325376+00:00",
+   "last_success_at": "2026-12-18T08:51:44.325376+00:00",
    "consecutive_failures": 0,
    "entries": 100,
    "kept": 16,
@@ -55,20 +55,20 @@
   },
   "Hugging Face Blog": {
    "ok": true,
-   "last_run_at": "2026-12-17T22:32:09.181916+00:00",
-   "last_success_at": "2026-12-17T22:32:09.181916+00:00",
+   "last_run_at": "2026-12-18T08:51:44.325376+00:00",
+   "last_success_at": "2026-12-18T08:51:44.325376+00:00",
    "consecutive_failures": 0,
    "entries": 944,
-   "kept": 39,
+   "kept": 37,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "too_old": 61
+    "too_old": 63
    },
    "filtered": [],
    "oldest": "2026-08-20T16:52:57+00:00",
-   "newest": "2026-12-17T19:24:18+00:00",
+   "newest": "2026-12-18T05:00:13+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -77,8 +77,8 @@
   },
   "NVIDIA Blog": {
    "ok": true,
-   "last_run_at": "2026-12-17T22:32:09.181916+00:00",
-   "last_success_at": "2026-12-17T22:32:09.181916+00:00",
+   "last_run_at": "2026-12-18T08:51:44.325376+00:00",
+   "last_success_at": "2026-12-18T08:51:44.325376+00:00",
    "consecutive_failures": 0,
    "entries": 18,
    "kept": 18,
@@ -108,8 +108,8 @@
   },
   "TechCrunch AI": {
    "ok": true,
-   "last_run_at": "2026-12-17T22:32:09.181916+00:00",
-   "last_success_at": "2026-12-17T22:32:09.181916+00:00",
+   "last_run_at": "2026-12-18T08:51:44.325376+00:00",
+   "last_success_at": "2026-12-18T08:51:44.325376+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
@@ -119,6 +119,7 @@
     "low_relevance": 10
    },
    "filtered": [
+    "India’s deep tech ambitions collide with its VCs’ risk appetite",
     "Mercor acknowledges customers paused projects after security incident",
     "Lutnick stands by embattled Nvidia CEO Jensen Huang",
     "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
@@ -127,11 +128,10 @@
     "Meta’s Muse wants to be the voice of your app",
     "Nvidia’s board told to testify publicly about chip smuggling next year",
     "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-    "Google launches Titanium, its first dedicated frontier cyber model",
-    "The unfolding Jensen Huang scandal: a timeline"
+    "Google launches Titanium, its first dedicated frontier cyber model"
    ],
-   "oldest": "2026-12-16T20:38:07+00:00",
-   "newest": "2026-12-17T22:16:36+00:00",
+   "oldest": "2026-12-16T20:48:54+00:00",
+   "newest": "2026-12-18T01:32:25+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -140,8 +140,8 @@
   },
   "Ars Technica AI": {
    "ok": true,
-   "last_run_at": "2026-12-17T22:32:09.181916+00:00",
-   "last_success_at": "2026-12-17T22:32:09.181916+00:00",
+   "last_run_at": "2026-12-18T08:51:44.325376+00:00",
+   "last_success_at": "2026-12-18T08:51:44.325376+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
@@ -165,30 +165,30 @@
   },
   "AI타임스": {
    "ok": true,
-   "last_run_at": "2026-12-17T22:32:09.181916+00:00",
-   "last_success_at": "2026-12-17T22:32:09.181916+00:00",
+   "last_run_at": "2026-12-18T08:51:44.325376+00:00",
+   "last_success_at": "2026-12-18T08:51:44.325376+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 11
+    "low_relevance": 14
    },
    "filtered": [
-    "메타, 이미지·동영상 생성 모델 동시 출시...영상 생성 시간 3배로",
-    "바이트댄스, 영상 생성 모델 '시댄스 2.6' 공개...8K 텍스처 지원 3D 모델도 출시",
-    "미국서 도난 트럭 2대에 실린 2700억원 상당 엔비디아 칩 회수",
-    "티머니모빌리티 \"PG 내부 시스템 해킹…교통서비스 영향·금전 피해 없어\"",
-    "유모스원, 지능형 창고 관리 솔루션 '잇스탁' 출시",
-    "중국 연구원, 아스트라로 타원곡선 암호 공격법 발견...\"암호 전환 서둘러야\"",
-    "래블업, '토큰 팩토리 스위트' 출시...\"토큰 생산·판매 전 과정 지원\"",
-    "영국 가전매장서 콘센트형 태양광 판매…연간 전기료 최대 19만원 절감",
-    "EU 태양광 신규 설치량 내년 12% 감소 전망…2030년 보급 목표도 불투명",
-    "노르웨이 연구진, 눈·서리로 겨울철 태양광 발전량 약 17% 감소 확인"
+    "미스트랄, 오픈 모델 글로벌 3위로 도약...딥시크와 1점 차",
+    "엔비디아, GPU 판매 대신 임대료 배분 추진...시간당 5달러 우선 확보",
+    "'그록' 이용자 사망으로 머스크 피소...도박 중독·안전장치 쟁점",
+    "LS일렉트릭, AIDC용 '반도체 변압기' 미국 특허…북미 직류 시장 정조준",
+    "MS '코파일럿', 사용자 두 배 늘었지만 유료 구독 증가세 둔화",
+    "NC, 2027년 '김택진 단독대표 체제'로 전환",
+    "메타, 실시간 음성 API 공개...구글 최고 모델 비용 6분의 1",
+    "산은·현대차, 국내 첫 2.2조 GPU 금융약정...\"사용료로 대출 상환\"",
+    "미국 캘리포니아, 내년부터 신규 태양광·연계 배터리에 재산세 부과 예정",
+    "메타, 이미지·동영상 생성 모델 동시 출시...영상 생성 시간 3배로"
    ],
-   "oldest": "2026-12-16T08:34:40+00:00",
-   "newest": "2026-12-17T22:00:00+00:00",
+   "oldest": "2026-12-17T06:22:34+00:00",
+   "newest": "2026-12-18T07:56:50+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -197,24 +197,25 @@
   },
   "인공지능신문": {
    "ok": true,
-   "last_run_at": "2026-12-17T22:32:09.181916+00:00",
-   "last_success_at": "2026-12-17T22:32:09.181916+00:00",
+   "last_run_at": "2026-12-18T08:51:44.325376+00:00",
+   "last_success_at": "2026-12-18T08:51:44.325376+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 4
+    "low_relevance": 5
    },
    "filtered": [
+    "갤럭시 워치, 중등도 이상 수면 무호흡증 94% 감지…삼성전자, 스탠퍼드 의대와 임상 검증",
     "美 육군 최초, 자율운항 선박으로 군수물자 수송한다…90일간 첫 실전 환경 검증 착수",
     "애플·마이크론, 85억 달러 규모 메모리 반도체 협력…美 최초, 저전력 D램 생산 나선다",
     "정부, 자율주행 승부수 띄웠다…내년 3000대 실증, 2028년 무인 로보택시 상용화",
     "반도체는 수백조원 이익, 스마트폰·가전은 적자…삼성전자, DX부문 임원 600여명 연봉 동결"
    ],
-   "oldest": "2026-12-15T11:19:17+00:00",
-   "newest": "2026-12-17T13:42:00+00:00",
+   "oldest": "2026-12-16T08:02:13+00:00",
+   "newest": "2026-12-18T08:43:27+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -223,11 +224,11 @@
   },
   "Anthropic 공식(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-17T22:32:09.181916+00:00",
-   "last_success_at": "2026-12-17T22:32:09.181916+00:00",
+   "last_run_at": "2026-12-18T08:51:44.325376+00:00",
+   "last_success_at": "2026-12-18T08:51:44.325376+00:00",
    "consecutive_failures": 0,
-   "entries": 24,
-   "kept": 16,
+   "entries": 23,
+   "kept": 15,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
@@ -245,7 +246,7 @@
     "[노이즈 제목] - Anthropic"
    ],
    "oldest": "2026-09-18T23:53:12+00:00",
-   "newest": "2026-12-17T20:53:07+00:00",
+   "newest": "2026-12-18T07:29:17+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -254,25 +255,24 @@
   },
   "Meta AI(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-17T22:32:09.181916+00:00",
-   "last_success_at": "2026-12-17T22:32:09.181916+00:00",
+   "last_run_at": "2026-12-18T08:51:44.325376+00:00",
+   "last_success_at": "2026-12-18T08:51:44.325376+00:00",
    "consecutive_failures": 0,
-   "entries": 17,
-   "kept": 17,
+   "entries": 14,
+   "kept": 14,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 6
+    "low_relevance": 5
    },
    "filtered": [
     "Meta’s Muse wants to be the voice of your app",
     "Meta Adds Two New Image Generation Models to Its Many Apps",
     "Meta's Muse can now make and edit longer videos, coming to Instagram and WhatsApp",
-    "Is China the new Japan?",
     "Meta adds prompt-based image and video generati...",
     "Meta’s Muse Realtime Voice API Costs $0.02 a Minute"
    ],
-   "oldest": "2026-12-15T00:23:43+00:00",
+   "oldest": "2026-12-16T03:52:21+00:00",
    "newest": "2026-12-17T18:47:49+00:00",
    "at_limit": false,
    "needs_split": false,
