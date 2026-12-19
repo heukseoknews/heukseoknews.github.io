@@ -1,5 +1,192 @@
 [
  {
+  "id": "409342ed30f76b58",
+  "title": "Meta’s Muse AI Agent Gains New Image and Video Generation Tools",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZEV6Z0pUYWlYOENnM0hPOWdBc05UUEo4VHZ1TGhlNEV0T21iRjRLZUlPLUpwMF9Ka2tJVl8wcUQ4cFo5UmZxclJwUUVHa0pSaXdHOUhhWmc4UHJwYmN0WE1BTVlKSVQ5aWVZSG14amtfNC11VFdmcElYdEN3NlY1VkFXUTVlNWtvcHVRc3dR?oc=5",
+  "source": "Vocal",
+  "source_type": "media",
+  "published_at": "2026-12-19T13:46:39+00:00",
+  "collected_at": "2026-12-19T15:37:19.614028+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "agent",
+   "tool"
+  ],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [
+   "LLM·NLP",
+   "비전·멀티모달"
+  ],
+  "cluster_id": "c414574a156a1941",
+  "cluster_size": 5,
+  "cluster_sources": 5,
+  "score_v2": 4
+ },
+ {
+  "id": "18c4338dc5210985",
+  "title": "MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218646",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-19T11:22:01+00:00",
+  "collected_at": "2026-12-19T15:37:19.614028+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "686f5663a1a037f8",
+  "title": "머스크, 오픈AI처럼 '루프 트랜스포머' 도입...다음달 그록 4.9 출시",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218647",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-19T11:05:35+00:00",
+  "collected_at": "2026-12-19T15:37:19.614028+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "업계·투자 동향"
+  ],
+  "tags": [
+   "출시",
+   "도입"
+  ],
+  "score": 4,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI",
+   "xAI"
+  ],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
+  "id": "9e2a9ab029f42284",
+  "title": "엔비디아, '고객의 고객'까지 확인 요구...미국은 메가스피드 계열사 제재",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218645",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-19T10:25:56+00:00",
+  "collected_at": "2026-12-19T15:37:19.614028+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "b3a00dd6818102f9",
+  "title": "오픈AI·앤트로픽 전 연구원들 \"안전성 검증은 모델 출시를 위한 절차에 불과\"",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218648",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-19T10:20:00+00:00",
+  "collected_at": "2026-12-19T15:37:19.614028+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "정책·규제·안전"
+  ],
+  "tags": [
+   "출시",
+   "안전",
+   "모델"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI",
+   "Anthropic"
+  ],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
+  "id": "f2e329bd39269b24",
+  "title": "GPT-6.3 아스트라, 이번에는 파쇄 문서 20분 만에 복원",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218644",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-19T10:02:40+00:00",
+  "collected_at": "2026-12-19T15:37:19.614028+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "8c44f73b9b23d365",
+  "title": "오픈AI, '스카이다이브' 윈도우로 확대...애플워치선 '닷츠'와 통화",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218643",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-19T09:31:38+00:00",
+  "collected_at": "2026-12-19T15:37:19.614028+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI",
+   "Apple"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "0647f40c7f49e8cd",
+  "title": "구글, 대화 5번으로 AI 미세조정하는 에이전트 공개...평균 90분도 안 걸려",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218632",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-19T08:51:30+00:00",
+  "collected_at": "2026-12-19T15:37:19.614028+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "공개"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 4
+ },
+ {
   "id": "5fb79c6310e2102c",
   "title": "\"중국 키미·GLM, 이전 버전보다 클로드 더 닮아\"...증류 정황 포착",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=218631",
@@ -2559,8 +2746,8 @@
    "LLM·NLP"
   ],
   "cluster_id": "c414574a156a1941",
-  "cluster_size": 4,
-  "cluster_sources": 4,
+  "cluster_size": 5,
+  "cluster_sources": 5,
   "score_v2": 4
  },
  {
@@ -3453,8 +3640,8 @@
   ],
   "orgs": [],
   "cluster_id": "c414574a156a1941",
-  "cluster_size": 4,
-  "cluster_sources": 4,
+  "cluster_size": 5,
+  "cluster_sources": 5,
   "score_v2": 1
  },
  {
@@ -3641,8 +3828,8 @@
   ],
   "orgs": [],
   "cluster_id": "c414574a156a1941",
-  "cluster_size": 4,
-  "cluster_sources": 4,
+  "cluster_size": 5,
+  "cluster_sources": 5,
   "score_v2": 1
  },
  {
@@ -4099,8 +4286,8 @@
   ],
   "orgs": [],
   "cluster_id": "c414574a156a1941",
-  "cluster_size": 4,
-  "cluster_sources": 4,
+  "cluster_size": 5,
+  "cluster_sources": 5,
   "score_v2": 4,
   "cluster_lead": true
  },
