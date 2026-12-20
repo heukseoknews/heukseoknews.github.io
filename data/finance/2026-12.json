@@ -1,5 +1,2797 @@
 [
  {
+  "id": "d88785019045ada8",
+  "title": "월급 250만원에 50억 모은 男…“50·60대엔 ‘이것’ 하지 말라”",
+  "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=01252966645680816",
+  "source": "이데일리",
+  "source_type": "media",
+  "published_at": "2026-12-20T21:37:39+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "이데일리 금융",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "8d3bf2d9c8289772",
+  "title": "\"AI 거품 붕괴론은 오해\"…외인 복귀해 가장 먼저 담을 주식은 [2027 증시를 묻다]",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91ZTc4UG02WTRrZDl2T2Itb0RVaThjemJvTnQwQnNlYWc2a1ppWWUxbmN4emRwbjBJM18xZ0FwZUJvMjRSc1A0SFdzVDROeDNVZkpjcE52OTB1dw?oc=5",
+  "source": "한국경제",
+  "source_type": "media",
+  "published_at": "2026-12-20T21:30:02+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "증권·자본시장",
+  "sub_categories": [
+   "핀테크·디지털금융"
+  ],
+  "tags": [
+   "증시",
+   "AI",
+   "주식"
+  ],
+  "score": 3,
+  "feed_name": "대형 증권사",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "d00916577ba2ef27",
+  "title": "변동금리 오르자 5년 고정형으로…신규 주담대 절반 육박",
+  "url": "https://www.sedaily.com/article/20128890",
+  "source": "서울경제",
+  "source_type": "media",
+  "published_at": "2026-12-20T21:10:05+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [
+   "주담대",
+   "금리"
+  ],
+  "score": 3,
+  "feed_name": "서울경제 금융",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "8241c064d0e79904",
+  "title": "인뱅 3사, 외국인 모시기 ‘3色 경쟁’…토스는 '연령 낮추고' 카뱅·케뱅은 '한도 높여'",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zSUdheld0enBBdFNaUWF6SmEtZDJ3U01FS3FqZzhkUGJ3TkFNRW1UMUUxOGtwQllIdlBxSGJxUHRVT01qaWVNOHJCZ2VxWVFTdkNDNGlpcHRlVlE3ZFRWaXI1LUVvRzFsaEpmTzBxbExjWVE?oc=5",
+  "source": "소비자가 만드는 신문",
+  "source_type": "media",
+  "published_at": "2026-12-20T21:10:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "증권·자본시장",
+  "sub_categories": [],
+  "tags": [
+   "외국인"
+  ],
+  "score": 2,
+  "feed_name": "인터넷·지방·국책은행",
+  "relevant": true,
+  "companies": [
+   "비바리퍼블리카(토스)",
+   "카카오뱅크"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "903f3d4b6dd4dcfa",
+  "title": "10대 증권사 교육세 5200억, 14배 폭증…메리츠증권 983억 1위, NH·미래에셋 순",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MUjJrX2FtNW5ybFlSTGcyUkppSkd5cnR5VWFHSC0xUGM2bHJaQVY4WVM1VXlQTER3RWlIQllraFhtMFNWWlNneFhPNEp1NURnTTNBX0dRbDFZaHVjM1BKdnNObkhJZzhqTDlsMVVsMnktQXc?oc=5",
+  "source": "소비자가 만드는 신문",
+  "source_type": "media",
+  "published_at": "2026-12-20T21:10:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "증권·자본시장",
+  "sub_categories": [],
+  "tags": [
+   "증권사"
+  ],
+  "score": 3,
+  "feed_name": "대형 증권사",
+  "relevant": true,
+  "companies": [
+   "메리츠증권"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "71a771e7783c491a",
+  "title": "삼성전자 올해 영업익 70% 범용 D램서 번다…HBM은 한자릿수",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03ZWdEZkNpMXFUTlZHY0d4bVBybmNvOXNxMFc0ai1TNUVTbVQ5cHF1blRGQ0xWNWt3S1BkbU9MQjJ1ei04OUhpV2sxWFQzOWVLOWJ5bGxpRXktYjTSAWBBVV95cUxQYllzay1NMUdya18tY21DenJ0S2cya2JsTFhRcEYyVDlVZGlDdHRORjZZdy0tUjh6VDU3SzNhUlJHd1dLam9zMzdaSm9yWWd1ZDhQOV9Nb0NJa0Y2OUlTZE4?oc=5",
+  "source": "연합뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-20T21:09:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "대형 증권사",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "6e7334297d1e2fb6",
+  "title": "[KB금융 현안] ① '이재근 행장 시절 묵은 과제' 부코핀, '사모펀드 엑시트' 연착륙 관건",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zcmNvVWZQRHRqczBocTNTSDd6RmJGd0ljdEowYndEY3pCbGhpeWNwMDhPTDV4OEJSMHBub2NiWXZRcG8wc0k4SmVlTTZDWFpmbVZPaldHWmdwUTA2Sy12RHM5ZFFneG9hSjdaY1ZQQ0gxT1V2?oc=5",
+  "source": "파이낸셜포스트",
+  "source_type": "media",
+  "published_at": "2026-12-20T21:00:26+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "증권·자본시장",
+  "sub_categories": [
+   "은행·금리·통화정책"
+  ],
+  "tags": [
+   "사모펀드"
+  ],
+  "score": 3,
+  "feed_name": "5대 은행",
+  "relevant": true,
+  "companies": [
+   "KB금융"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "cd09bbf42045d5b2",
+  "title": "해외 대형銀 절반 양자보안 채비…국내 은행은 이전 규격 머물러",
+  "url": "https://www.sedaily.com/article/20128889",
+  "source": "서울경제",
+  "source_type": "media",
+  "published_at": "2026-12-20T21:00:05+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [
+   "핀테크·디지털금융"
+  ],
+  "tags": [
+   "보안",
+   "은행"
+  ],
+  "score": 2,
+  "feed_name": "서울경제 금융",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "c83aa3f45ee1a9f0",
+  "title": "자기자본 1위, 제재공시도 최다…김성환號 한국투자증권",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ta0t0X1E3bjJiZXBnYVJ1RlRWcC1CcTgtMWlRVVd1djdpVjlKcTByRlRfaTR0d1NtcWJhX3B5OXhBRFp5YUVENVJmbFppWW9Ka0huZVk0ZjhkS0VfR0xRV1RMSm1VZw?oc=5",
+  "source": "PRESS9",
+  "source_type": "media",
+  "published_at": "2026-12-20T21:00:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "증권·자본시장",
+  "sub_categories": [
+   "금융정책·감독"
+  ],
+  "tags": [
+   "제재"
+  ],
+  "score": 2,
+  "feed_name": "대형 증권사",
+  "relevant": true,
+  "companies": [
+   "한국투자증권"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "53ca4c176de6d08f",
+  "title": "정부, 한은 이익금으로 서민금융지원 검토…독립성 논란",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oTDdZdFREMGFBd0lXYWtudnVqbkI2N1hoSVhqNktSUWNRUU9xWlh3NEpBeUJXNld2MUJMT2hBTzVNNmlsanM1el9qeFctY3JVZUlOSEhaU3FXQQ?oc=5",
+  "source": "한국경제",
+  "source_type": "media",
+  "published_at": "2026-12-20T20:54:05+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "한은·기준금리",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
+ },
+ {
+  "id": "a0f07231a178e1e1",
+  "title": "이름·직업에 차량 보유 정보까지…개인정보 암거래 기승",
+  "url": "https://www.sedaily.com/article/20128892",
+  "source": "서울경제",
+  "source_type": "media",
+  "published_at": "2026-12-20T20:50:05+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "서울경제 금융",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "ea287a34ee32b196",
+  "title": "“대출규제 불똥”...성남 수진1구역, 이주비 대출이자 공동부담에 형평성 논란",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnTGw4ZUdJcmw1RkIwa3VSX0NoX3ZDSnBsRGtLQ0RiaXFvNE9aNmJYY2pBZDlFT3U0N1lpR2ZTQUlZNEtSNENZV3NEendmZHk4NHdqMkVfZGM2Tms?oc=5",
+  "source": "경기일보",
+  "source_type": "media",
+  "published_at": "2026-12-20T20:30:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [
+   "금융정책·감독"
+  ],
+  "tags": [
+   "대출",
+   "규제",
+   "이자"
+  ],
+  "score": 3,
+  "feed_name": "가계부채·대출규제",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "9802c67564339869",
+  "title": "[기자노트/이남의]부자 로또 만드는 분상제·대출규제",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtZ0NiWnoyYWVadHRTRFpkRDhoM3p1S0RJVkEzSTVhUDVsZVRCWk1KTkwwOFYyUDNtNTY5MVZ5MXhnbF9KN2NUYzRJUDRvdzZ4RWpVcFBISzdPazBtbnc?oc=5",
+  "source": "sidae.com",
+  "source_type": "media",
+  "published_at": "2026-12-20T20:00:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [
+   "은행·금리·통화정책"
+  ],
+  "tags": [
+   "대출",
+   "규제"
+  ],
+  "score": 3,
+  "feed_name": "가계부채·대출규제",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "7fb32298a9822e4e",
+  "title": "코스피 반등 불씨 살릴까…수출·美 물가·외국인 수급 '변수'",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ObV85SkwzNk5IaVpHRDRUb2JfQjhBS190eEV0RU5vbERqejFhWVJkM2pTSWFpZUM3Q2hndk00U1NEOGMzT04zYWlNelRpOUg1V0JuQVZQaE5Hdm02akE?oc=5",
+  "source": "뉴스투데이",
+  "source_type": "media",
+  "published_at": "2026-12-20T19:22:19+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "증권·자본시장",
+  "sub_categories": [
+   "은행·금리·통화정책"
+  ],
+  "tags": [
+   "코스피",
+   "물가",
+   "외국인"
+  ],
+  "score": 3,
+  "feed_name": "대형 증권사",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "1bcdcf3aa8085adf",
+  "title": "집값 하락 경기 외곽까지 대출 규제, 주민들 '실수요 차단' 반발",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FVlRWMDJaRF8xSFNtUWM4Q1dqRlk3SHRtRDRoVDlCaEtLVXo3cEtKdUVKVXVfR0JCSDVReHNSZmE4ZW1JS29BTjBGaWJGVzQxS3hQNjJaLWt5b3BQdzZIQi05Qmw?oc=5",
+  "source": "Dosya Haber",
+  "source_type": "media",
+  "published_at": "2026-12-20T16:26:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [
+   "은행·금리·통화정책"
+  ],
+  "tags": [
+   "대출",
+   "규제"
+  ],
+  "score": 3,
+  "feed_name": "가계부채·대출규제",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "5f2dc3d03d6ce134",
+  "title": "NH투자증권, IB 경쟁력 앞세워 은행계 첫 IMA 진출 [대형 증권사 탄생 10년 (1)]",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwOHdILS1pTi01MnhNYzJ6bHZ6TzRRRVp2a1ZJTEtsSlhiU3FWeGl6N0ZYTnhWMk1HLV9XMUhzdHZIazR6WmJ5c3M4VWZXbkVLNTlZZ2tSZzFfeFItWS15ekw2RG9QbHFjcFVZT25HWEw2YV9YeEU5RFk5Yw?oc=5",
+  "source": "한국금융신문",
+  "source_type": "media",
+  "published_at": "2026-12-20T15:00:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "증권·자본시장",
+  "sub_categories": [
+   "은행·금리·통화정책"
+  ],
+  "tags": [
+   "IMA",
+   "증권사",
+   "은행"
+  ],
+  "score": 4,
+  "feed_name": "대형 증권사",
+  "relevant": true,
+  "companies": [
+   "NH투자증권"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "1f8859d3d89d5361",
+  "title": "키움증권, 브로커리지 힘 'ROE↑'…IB 확장 수익성 유지 '과제' [증권업 밸류업 평가 (1)]",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zeXJsSG1FTFJ3RV9icFo1ZXdWVndVVEswOFh2LUhXYWtFcFVTUHNCV3FwSzh1MmdBWUtKNzc2U0xkTm9iV1ViaTNnYmNEYjh3Nk1JZ2RMNVdPZ3pLOHltcXprbzIxNU15TmxnQW5rVDVyUlJWYlBhcDhTSEU?oc=5",
+  "source": "한국금융신문",
+  "source_type": "media",
+  "published_at": "2026-12-20T15:00:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "증권·자본시장",
+  "sub_categories": [],
+  "tags": [
+   "밸류업"
+  ],
+  "score": 4,
+  "feed_name": "대형 증권사",
+  "relevant": true,
+  "companies": [
+   "키움증권"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "92aa2250f942cd0d",
+  "title": "소비자보호 평가, 보험사 12곳 ‘보통’ 이상… 은행·증권과 대조",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ieWZBemJGSXkzZGNYUGUxMFlucVRNNmJtc0tmYm9sYVdWTHlDZmVUVVZFZnBUS3B6c1RWU01nN0Nld19EWWZ0Z09TR2tieUpwNlREb01ZSHZLWTZ3eTk3ZFdrOTU1XzZRSTh30gFvQVVfeXFMTWQ0emVPSE1RY1RlOUpUMV9lRmFWZlVHdFZxMU9yVzgxTUg1eUtqTExHblptRjFpaGd5RUhkQnVvZklGcE9RRHRJSkVPZTZJeFUtMHJ5Uk5MdFFQWjZuSnZQU1ZUalRmbElrWDQwcEo4?oc=5",
+  "source": "한국보험신문",
+  "source_type": "media",
+  "published_at": "2026-12-20T15:00:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [
+   "은행·금리·통화정책",
+   "증권·자본시장"
+  ],
+  "tags": [
+   "소비자 보호",
+   "은행",
+   "증권"
+  ],
+  "score": 2,
+  "feed_name": "대형 증권사",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "379a263802b694c3",
+  "title": "한은 ‘지방 이전 반대’에 이재명 대통령의 되치기…“이제 와서 나만 빼고?”",
+  "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aX1p2UFdaYXN6VkxPWjlGTzlCN3dLRWNJYk9obzZFbmJ1N1lXaEV4Zi1pUDdOSUhZU0tMbnVxZzM0R01vTVZzTA?oc=5",
+  "source": "신문고뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-20T12:58:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "한은·기준금리",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
+ },
+ {
+  "id": "85cfa79026070ef7",
+  "title": "4대 은행 모두 해킹에 뚫려…정부의 보안 강화 대책 '무색'",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KRDJDd2I0Tzd1UFdlOS1qaEs0UFRCS0d0Mm8tZS1vVGdmc3gyVUsxQVpjelJVNTA0SzBTcTYyNDR2N2k4X0dWQzFHeXlfYjBUb3FrQUpVcEhYVWpHY3I3NEpLenRBUQ?oc=5",
+  "source": "자투리경제",
+  "source_type": "media",
+  "published_at": "2026-12-20T11:51:36+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "핀테크·디지털금융",
+  "sub_categories": [
+   "금융정책·감독",
+   "은행·금리·통화정책"
+  ],
+  "tags": [
+   "은행",
+   "해킹",
+   "보안",
+   "대책"
+  ],
+  "score": 2,
+  "feed_name": "5대 은행",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "a9b3d3091f416589",
+  "title": "(왼쪽부터) 이찬진 금융감독원장과 이은미 토스뱅크 행장이 지난 9일 서울 여의도 금융감독원에서 열린 '제1회 민생금융범죄 피해예방 및 적발 유공자 시상식'에서 기념촬영을 하고 있다. 토스뱅크는 보이스피싱 예방 우수사례 부문에서 금융감독원장상을 받았다. (사진",
+  "url": "https://news.google.com/rss/articles/CBMiuhBBVV95cUxQUVNDY3ZjdzJVOGh1UWdmRFBMM0RicFhqT1BpS1lLR0hpMUFnLUYxSHYzbEhXQTdqZ3VrQ0M1SFNaZFRjRWxmTUxGbm5FaERDdWljcDE5N21QeTZOc0pSLVFWWG1pWWhsSEttZ1hyOC1JbVYwUHZCSFRNVThBcGxpbUNMRFpLSkFiU3IxNG9mQU9FUnZWNmhsc1AtTzRnNGlXNFlCUkhmNzB5bEJ5cDJRTFJZQ1VBSjdidnNEaWRrQktxZURuU21INDJGSjRyeUdxdFd0Q0ZUNlBCOHBqRzdPYnNMazdfU2J5MkFpQ3dJZnYzODIwNmJhS3JNaUlaREFqNVJDaFVKdTREbnl3ZzdNREU1XzNZcUNKbC1EWXZyal82WXBCSS0xNG9jR09CbU5ueVdOM3JMVFQ5cDNqaHdIMGNablg5YVg3ankwTXR0ME0wbkZHeG5GLWQ2LVVBOGhMS1d5WjhGZDRzNjNibGN2b29UYkU1bm85czdYSzlITE5lbkxKVFdIb2FoajBLYVpUaVVfTHdTMGtQTnR1Ujh6cFNkaGZaeU9OaGZCZUZGMndpUjM5cmZHaGJJYzQ2algtZ21UMTZBZ0c3bUdBSXZKVEN3QWt4bmxQVDBJT241ZndmSWVOckpyRXBnVlVaNDVET0g3WGZBWm90TmU4Vm8xN2tzY2VVQWZnZ2R0M0VfMlZIWjN6T09sckd2VjRaaWo0Q0FLSzJyNDI0WU93YWhPLVlhNjRQMTQyU1haSjA5clNtZV9jYTllRjM5YnMxcjVEQ2ZnZUw3M3prajdNRzhqMlVRdHZZWS1ZVnp5NkZ3Wi1jdl9JM0FSdkg1bUdjYnFGektncjMzQ1dRZWk1MnJYN1FqSjZudXBfbnc3anh2VXNsTXAwOTJhUk13Tk1GajFZelp0ZmVpX1NiMXVsMExZZEZxWERJeHlDd29BdUhKQW9zb3pjOERTNWRPdGZTU2c2T0NtUmdXZXZhT0NFb0xzXzhZX1U4UmpWZVVvanZhVHI5STJXT2l5NU5DQ1JSd1JvV0E0MU5FeGlNTjhuRG1YbUYwWmFGdWgta1FQWHE2ZWhkSHI4UHJueDJfd25fQUU0bjZyc2JMRmZ4ampZc2JxYVV4UEFzYVFOX212bnp0LTFiZlQwck9icTBLdzkxbFlablA3NmZ0Z2kwMkFDV255VEN2N3VYWXZSYVBuOUtNdndUQWJZUlhYVHNaQ29IUmhBeWFXa3I1OUtqUjJuZW1FTlV4MzNXNGctOGFkZlpndmtfS2xjam5ocjdGMi04OHVrTVI0ZUpmS2FSZ05CMDB4WTM2MUhYQ0dOb241Z1hpcFN4ejZpeEZ5cTBDUWJZWTVzeU5sdVFkUjc1XzRDLS0xNG1FcW4yTVZTaWRwemNlZlBmNWg4R1RBS0NOUTVCUEprdThtWFROWUdrRjBlbFB5MDkwb3FWcVNnRnVIc3NnZDd0bWR5eG9wNEhXTFVxeUpGcUJDM2JGZ0xfNkpLUW95WnE2cnd4bzZHUWU1bUxTMTFQNTBOQXJrTW5INm12RXFCNm1YQk1UeC1EbDJlSW1vNDJRbFYtVUdYZHN2Zm9aWDd5ZWtlZ2FKZTU1dGYxelBOVkotM0w5Y2tHTFZmVm9Ea1ZXNUFnNjZaTThaOUlha1BkejRDNVRDaTU0QlBXUDRVdGI2cXVmc1lnTXNickJsVzRHSWxpV1piZFBDMGk4RzhDaUVqWkhCb3pEYmV2RWhhUWV0a1JCRlpDTXMwRDJBOVVoRXB5MDFJQ0RqdHB1aWJHYWZlZWNWZHNfa29BZVQxdE1DLUpZS01LQlFyQnFuOVBpWnF2RjB4WDdQWU9pRlp4MWJMS2V0UjFEcW5oYnhnWGczMENhaUt4bHA0YnpjcVpIOGxfUnVya0d2anhvdHltNHV5ZTBEZlZJWmYyVUpDS0JPLUU3TEh1WTFWZUxvbUx4a3NOemZSaEZDcW50Mi1mUl91NXNrQ25qdk9sNWNldFRRc0lVaFJQbUJZbFpCWjBRTHR6OFVjdjVqb0ladGVETWtDVFpaQW5IYllZMjdia1VNUGg5cUJvdG9SUmxNMkxOaUU0QUFncWpqdFRpOW93a0VEZXU4TmZrRmpmZ19PSzlWNTI4a3J1RVJMLUotN3BKLU13Z3FTMW9yc29qUUZWX3VoV1BhRWNUOHJMbmRweklISWQtVWlqQnNmWXFkSGlFdnVkMnpZWDNHNVYwaHN6RlJWM1pzN3hWaThjSVktMDRmbzFxMmNzUW4wcm9xYU1BRTI0THVLMFNiaF95UC01NlJXV2pfMVVsUi1QRjhpcUpuaGRiUGJKSE85YjBLMVBET2VVNkRrWkdybjhiTERNbDFsaERNajA0VnE3QVVUeTloMXlkS1hCTHowMGtNNkZ3R1VpV2JrMlRPZE5tWnFYbDh4QnJNeDlETkVoNEd0UG12V3FZUzUwV0tYRl9ibHExS3VMNjg5Z3UxeUVNT24wSDFVMC1wbmxWdjZZa3g4WU5zZnhCVjhJQ0xTdVpUVzZQb2FuS2tPQ052Q3dpQzNTcUoxRTAwLS1BU1h1RGlkRHdzYXdhV09KSkhCblVwNlFOMG9maThaTkQ2NC1QRWRCbXdGZVU2emF3ckxxeXRDWVJJSVhuRXBGcjJuVERET2RGY3VMY09adWFZSl9IcTF3bzd5M3lmel94VHVFSVI0UG1LMXdRSHdMb2hvdTB5OXc3ZFBBZENyS1prVlNSVFUtSUJMNHEzbE8yVXRwamh5eDFHLWI5SWJQR2kta21lV1MtekFVdkctLUE?oc=5",
+  "source": "전자신문",
+  "source_type": "media",
+  "published_at": "2026-12-20T11:40:43+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [
+   "핀테크·디지털금융"
+  ],
+  "tags": [
+   "보이스피싱"
+  ],
+  "score": 2,
+  "feed_name": "인터넷·지방·국책은행",
+  "relevant": true,
+  "companies": [
+   "토스뱅크",
+   "비바리퍼블리카(토스)"
+  ],
+  "orgs": [
+   "금융감독원"
+  ]
+ },
+ {
+  "id": "93db25578e0098c0",
+  "title": "농협금융 차기 회장 23일 면접…현직 금감원 수석부원장 포함",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14Yks1Rmw4VE40dFI2N2Y5Q0I4NnBXdE94ZG5veWZXWVdNcVBKdmhJTnUwY3RlaVZWUlAxTVlJbnBLMGFEXzZheC1vZkxrWUF4cnVmWg?oc=5",
+  "source": "이투데이",
+  "source_type": "media",
+  "published_at": "2026-12-20T11:29:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "농협·상호금융",
+  "relevant": true,
+  "companies": [
+   "NH농협금융"
+  ],
+  "orgs": [
+   "금융감독원"
+  ]
+ },
+ {
+  "id": "9d72fe0670854db5",
+  "title": "미분양 늪에 수주절벽…부동산 PF 부실화 경고등",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50TmE0ckNCNWdPN3Y3YVdBR3R4bEVuSTNVcnJlX2QwQ21BMWRQejg3Y1FZMndIMFR1bWZvQ3hHd1ZBd3BVQ05kdFdlWEwyX01DdGdIYzRpWkVLeWpFeXJsSVdtMnBQYjBjNDQ4LU41UQ?oc=5",
+  "source": "경북일보",
+  "source_type": "media",
+  "published_at": "2026-12-20T11:03:17+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [],
+  "tags": [
+   "부동산PF"
+  ],
+  "score": 4,
+  "feed_name": "가계부채·대출규제",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "334cb808b5dcdc60",
+  "title": "보안 투자 줄인 우리은행… 10월엔 막았던 해킹, 12월엔 뚫려",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85Um9uYnZxbXVEZnk0Rl8waW5wNjVfcmRYUkUwSnZDUDAzZ3JHV3E5d0kwVEkxNERRZEZkWFh1S0pQZFRrUEFWS0NfR29pQ1lJMjVFMWJRWjk5TUxCcWhKbmRWZVlTVE5uZkRB?oc=5",
+  "source": "뉴스피릿",
+  "source_type": "media",
+  "published_at": "2026-12-20T10:43:46+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [
+   "핀테크·디지털금융",
+   "증권·자본시장"
+  ],
+  "tags": [
+   "보안",
+   "투자",
+   "해킹"
+  ],
+  "score": 2,
+  "feed_name": "5대 은행",
+  "relevant": true,
+  "companies": [
+   "우리은행"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "c96ab79178c48dc6",
+  "title": "한국거래소 새 이사장 인선 돌입…민간 출신 발탁설",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY0NtenBjeUZNS2FfQTNGNC01VzhyZWRpbWktVmNqNVBLUzROMmJzek9ZOWpfalk0UFNhV05IaFhYSHM4ZjNaWER4akJkN0dMdm9nQTkxcXJQN1R3QV9aN1ZPdExaQWdQYmNtUzB1Y3FZVTFqTGFTd04zaTZyR2xJNkU5Tk15Q04zdFFNMW1pWVFrVzA?oc=5",
+  "source": "국제신문",
+  "source_type": "media",
+  "published_at": "2026-12-20T10:27:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "증권·자본시장",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "대형 증권사",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "한국거래소"
+  ]
+ },
+ {
+  "id": "ffbf0b87cf487a0a",
+  "title": "하나은행, 상하이 푸둥지점 폐쇄 이어 난징. 선양지점도 제재",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41WjBWeW1VUkhXTFVFZHV6WTFGaHN4b3N4RUFoNlF4TkpvcURfT1FMZmYtR1N1MDRsNDhmNjlBb2lrN3lZdEFDa011ME5hQkV1WGtJaXVfSklqMGx0dUgyblZiaG1yTENOQUUyMDJJRQ?oc=5",
+  "source": "엠투데이",
+  "source_type": "media",
+  "published_at": "2026-12-20T10:23:13+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [
+   "금융정책·감독"
+  ],
+  "tags": [
+   "제재"
+  ],
+  "score": 2,
+  "feed_name": "5대 은행",
+  "relevant": true,
+  "companies": [
+   "하나은행"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "9fe05d9fc6bbdbf2",
+  "title": "[단독] 與 농해수위, ‘농협 책임경영 강화법’ 논의…중앙회장 상임화·임추위 기록 의무화",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FX0U0R1RORFZHR0FtLUZCSFpLcDVkcTRHVU0yWkxuWXpzdDRhM0xHamx1Y1VDY2tXZTdhQ2hfR2ZIME0zQkZURnQtdzNnOFJzRHBvSXNHTWN3a3dzLWZ4UEZpOU5YVGxYc3VlTkdB?oc=5",
+  "source": "아시아투데이",
+  "source_type": "media",
+  "published_at": "2026-12-20T09:37:52+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "농협·상호금융",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "7237e233d639631e",
+  "title": "한은 반발에 李 직격 … 지방이전 갈등 확산되나",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vLWNLdzRiSkVMakJBYTNVdGRnaTZjX3YyamlPcFFCSm54eHVhMmlOQVRwVU5UUGtjRFNmWE4xeGJxQW9FaTRqZk1WcnB2b0NaNXBwaXFEcHA1dw?oc=5",
+  "source": "경남신문",
+  "source_type": "media",
+  "published_at": "2026-12-20T09:21:09+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "한은·기준금리",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
+ },
+ {
+  "id": "5a95e88fb28c1095",
+  "title": "한은 지방 이전 갈등 고조…청와대 \"균형발전 동참\"",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44NVhWVXE0a3pVdmhmc0wxTW9id0xHNXhDb3ZBYUtncDVwT0dLSUZRZnRlRkJtTW4tSUthZGs5Z2ZKemItcmJqMXF5ajlQVW5LeEQyNmN6Qjk3RFVzU25uSHlTbHZNRGo4?oc=5",
+  "source": "EBN",
+  "source_type": "media",
+  "published_at": "2026-12-20T09:20:07+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "한은·기준금리",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
+ },
+ {
+  "id": "e2a579d3ebb09284",
+  "title": "신입사원 가족에 감사인사 전한 강호동 농협중앙회장",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LM1FMb2tlTUVweUNFWGxpOW5XMUFXVHJGaWVPQk5aemU2b3FKcDJhcW5fbGJuR2JlYU4yYzYxRzlfQWhGUkhlbEFlRXNXZWJBNVAxTGFQMFRjaTJWQTJnRW4yX2hDRnIyNk9hSHBB?oc=5",
+  "source": "아시아투데이",
+  "source_type": "media",
+  "published_at": "2026-12-20T09:19:06+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "농협·상호금융",
+  "relevant": true,
+  "companies": [
+   "농협중앙회·상호금융"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "82739da65616d2c6",
+  "title": "[여적]한국은행의 변심",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYQXhpSWRIZFoxMENKQk91YkE5cmJzY1FKdXpzTldxOUFVZHVaVjVidG5PYURSX2ZzWW92X1dyaEEtU0xfQjNqNFNTbkdMcVNtMHlEaVcyZEtzeWhfY19R0gFfQVVfeXFMUFhBeGlJZEhkWjEwQ0pCT3ViQTlyYnNjUUp1enNOV3E5QVVkdVpWNWJ0bk9hRFJfZnNZb3ZfV3JoQS1TTF9CM2o0U1NuR0xxU20weURpVzJkS3N5aF9jX1E?oc=5",
+  "source": "경향신문",
+  "source_type": "media",
+  "published_at": "2026-12-20T09:16:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "한은·기준금리",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
+ },
+ {
+  "id": "52db22b22ce5cc64",
+  "title": "\"한은 지방이전 안돼\" 반발 확산 속 李 \"대구·세종서도 독립업무 가능\"",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UcDNJRGhyMWVTdDhyQW5fM2x2clB6dWZCYVBoNUVoYjA4MzQ5WHBhQk9hTk5pQ2dYakFDUzRDWW5waUJKSFE1M2dGM1h5MmVmdlZWem93S094Z3dJ?oc=5",
+  "source": "파이낸셜뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-20T09:12:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "한은·기준금리",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
+ },
+ {
+  "id": "98553efb116b372f",
+  "title": "주요 증권주 배당수익률 8% 안팎…실적 호조에 기대 커져",
+  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5WeFV1bW1BLTBnUFBkamtnb2xNRzJWd093ckZ4WnFMbnlTcEdsVmF1QzU0NFdVLWxXVEVPUC1ULWtGeGZ3V1dmYW9PWQ?oc=5",
+  "source": "재경일보",
+  "source_type": "media",
+  "published_at": "2026-12-20T09:05:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "증권·자본시장",
+  "sub_categories": [],
+  "tags": [
+   "배당",
+   "증권",
+   "수익률"
+  ],
+  "score": 3,
+  "feed_name": "대형 증권사",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "bd9ecbfb09d53dee",
+  "title": "[여의대로] ‘오도된 낙관론’ 심어주는 한은의 내년 경제전망",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5IMWZqNVR3RGtsRldYamJLeHlYLUpUem5IVUhfNDVBSUxuSzN3TlFDLVlIVC1VNk9ONEJPZFRWSkt2OVhmTlRWdjY5Qzg5UHdBZTlrUmtYWHVsWmhFVjFnWW5OQnhIWDJnVE1EaTF3?oc=5",
+  "source": "아시아투데이",
+  "source_type": "media",
+  "published_at": "2026-12-20T08:49:36+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "한은·기준금리",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
+ },
+ {
+  "id": "0c4234cf90641262",
+  "title": "대출금리 '2% → 5%'… 영끌족 몰렸던 노도강서 매물 속출",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1enJLbXFrTjRDSUZHNUhsN3VNZWhaTTdZYXVwaEdBSFJHd3d6Ny0tdFRVcUZUalppNUpudVp3UmlwRGFYRUZuNTRZaXNiUW1xNzkzdURqTFM?oc=5",
+  "source": "매일경제",
+  "source_type": "media",
+  "published_at": "2026-12-20T08:39:50+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [
+   "대출금리"
+  ],
+  "score": 3,
+  "feed_name": "가계대출·예대금리",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "b75879e020fb2c51",
+  "title": "국민銀, AI로 보이스피싱 차단...올해 1832억 예방 ‘역대 최대’",
+  "url": "https://www.sedaily.com/article/20128916",
+  "source": "서울경제",
+  "source_type": "media",
+  "published_at": "2026-12-20T08:36:23+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [
+   "핀테크·디지털금융"
+  ],
+  "tags": [
+   "AI",
+   "보이스피싱"
+  ],
+  "score": 2,
+  "feed_name": "서울경제 금융",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "73b212d520c46177",
+  "title": "농협금융 회장 3파전…금감원 현직 수석부원장 이해충돌 논란",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sYS1sQV9wNl9JUmtKT0xxMlI0eEVZZGo1VV9lYzVzanBGSmRWTjVkZUR1N0ZPTC1IRjNtRDlkci1nVzV4dlZlb0tJYTZ5QVNxV1h5eTJra2NPeHFQT0x3cVJsTmswekVt?oc=5",
+  "source": "자본시장뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-20T08:36:11+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "농협·상호금융",
+  "relevant": true,
+  "companies": [
+   "NH농협금융"
+  ],
+  "orgs": [
+   "금융감독원"
+  ]
+ },
+ {
+  "id": "d49ecbde372b5650",
+  "title": "4대銀 새 주담대 절반이 ‘5년 고정형’",
+  "url": "https://www.sedaily.com/article/20128914",
+  "source": "서울경제",
+  "source_type": "media",
+  "published_at": "2026-12-20T08:35:50+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [
+   "주담대"
+  ],
+  "score": 3,
+  "feed_name": "서울경제 금융",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "1377c947cb5fd710",
+  "title": "내년 실손보험료 8∼9% 오를 듯",
+  "url": "https://www.sedaily.com/article/20128912",
+  "source": "서울경제",
+  "source_type": "media",
+  "published_at": "2026-12-20T08:35:15+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "서울경제 금융",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "9ef8fd30684c6981",
+  "title": "‘8만건에 500만원’ 개인정보 암거래 단속강화 목소리",
+  "url": "https://www.sedaily.com/article/20128911",
+  "source": "서울경제",
+  "source_type": "media",
+  "published_at": "2026-12-20T08:34:32+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "서울경제 금융",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "3124f50372204f3f",
+  "title": "해외銀 절반 양자해킹 대비…韓은 구형 암호 그대로",
+  "url": "https://www.sedaily.com/article/20128907",
+  "source": "서울경제",
+  "source_type": "media",
+  "published_at": "2026-12-20T08:33:10+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "해킹"
+  ],
+  "score": 2,
+  "feed_name": "서울경제 금융",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "6dbb379f94ff2a93",
+  "title": "북전주농협-농협중앙회 전주시지부 생필품 나눔",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3TFdFVGFCNkRmOVBLQ1Y5T09KMUUwTmVSRDdHa19HdmtfbnBOSktnMFhCYjVremlkVkRJeUhLOHV1RmtOaWRJR3FyNTltOWhFZElkdDA0Q2E3b04xblNvWXlMNzZiOFRr0gFrQVVfeXFMTjY3WE8zeDNQeWY4aUFISVNFQk9QR19mLV83Q2J4b2xITk8wQTJYa25CdllvdkxOcmdoNFJjbkRDa2NkT2FvR3M2YjMtNEw3dHE0eUM4ZFJoYlVLNFJud3dIbE1LWXhKTFh0OGs?oc=5",
+  "source": "전북중앙",
+  "source_type": "media",
+  "published_at": "2026-12-20T08:22:05+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "농협·상호금융",
+  "relevant": true,
+  "companies": [
+   "농협중앙회·상호금융"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "4846c8299bce105b",
+  "title": "농협금융 차기 회장 23일 면접…금감원 현직 수석부원장도 경쟁",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92R0FWNFM3eTNJMVVZbTQ4U2tIaDNWLU96empHekhETDl2X2xjTldQS3RTZTh0TWZNZ0VNbTNkeW8tYks0LUdYV1FYRy1qOHNmS194bE9aRVBHcDdETng5Uzh2MDBlczgtV19meA?oc=5",
+  "source": "ER 이코노믹리뷰",
+  "source_type": "media",
+  "published_at": "2026-12-20T08:19:15+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "대형 증권사",
+  "relevant": true,
+  "companies": [
+   "NH농협금융"
+  ],
+  "orgs": [
+   "금융감독원"
+  ]
+ },
+ {
+  "id": "b44e41e2257273e9",
+  "title": "직원 절반 거리로 나선 한은…李 \"세종 대구서도 업무 안되는 것 아냐\"",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2bGFCSXN5bzBhd3BiNDk2OVhKRDZCaUZVdEdxTE5ZVk83VnBPUmlpbGhDVzIwQVY0aWM1bWVMS1haSld4Y0xXUkh4a1RUTDRoUml5d1ZwQ09PUnBoMzMxNVNMM2hIQkdqaVR3?oc=5",
+  "source": "자유일보",
+  "source_type": "media",
+  "published_at": "2026-12-20T08:03:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "한은·기준금리",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
+ },
+ {
+  "id": "4ed15da48fc86bcc",
+  "title": "증권주 배당수익률 8%시대…역대급 실적에 '잔칫상' 예고",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XQ05hS2ZrUmw1Z1NKZG43UUtQdk9rc1VTZXRBb2EzS2c0OURCV2phVHpucl80OFZ5aS1oWXVfVjU0bHI2QjdwQ3UzVE5ORUE3THc?oc=5",
+  "source": "매일경제",
+  "source_type": "media",
+  "published_at": "2026-12-20T08:02:56+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "증권·자본시장",
+  "sub_categories": [],
+  "tags": [
+   "배당",
+   "증권",
+   "수익률"
+  ],
+  "score": 3,
+  "feed_name": "대형 증권사",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "ddfa10f0e47826ff",
+  "title": "내년 저PBR 기업 주주환원 압박 세진다",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iQU9JWnpBSUxpWDRCSXVHWUd5a1QxUEhTWkFNay11NTdsc3I0TUpRbnI1Y0lYRl94OEROb21pVERHazlXbXhROVlLRHRiT1ZWb3c?oc=5",
+  "source": "매일경제",
+  "source_type": "media",
+  "published_at": "2026-12-20T08:02:55+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "주주"
+  ],
+  "score": 2,
+  "feed_name": "자본시장 제도",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "e088a39d117d7ab3",
+  "title": "17년 만에 민간 출신 거래소 이사장 나올까",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80NkxRVi1wT04xWHZqc1V1QXZiaHo5ZWYxZmFYRGt0N29UUWJUaGkteFRaY2NieF9Cck56MGJ2a3ByN2NOY3M3MVlUUjdWQkFKT0E?oc=5",
+  "source": "매일경제",
+  "source_type": "media",
+  "published_at": "2026-12-20T07:54:02+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "증권·자본시장",
+  "sub_categories": [],
+  "tags": [
+   "거래소"
+  ],
+  "score": 3,
+  "feed_name": "대형 증권사",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "3a03b2186f13acbe",
+  "title": "\"통화정책 뒤흔드는 한은 졸속이전 반대한다\"",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3Yzg5ZVhfVE5RaFRVUGNqdWhPUGZxMnkzZnQxVHRJUWNDaEtyRmozaVlrTTRTZTJITjRvT0RwNFI0dm1XUEpJVnhYalYtVHFxWmM2UWZ0ajFFdy1vWFpPbA?oc=5",
+  "source": "뉴시스",
+  "source_type": "media",
+  "published_at": "2026-12-20T07:49:18+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [
+   "금융정책·감독"
+  ],
+  "tags": [
+   "통화정책",
+   "정책"
+  ],
+  "score": 3,
+  "feed_name": "한은·기준금리",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
+ },
+ {
+  "id": "458b3e3741c667d1",
+  "title": "농협금융, 23일 차기 회장 후보자 면접… 이해충돌 우려",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50TDgtMjNNR2RNcG1Dd3g0elk4dzdQaFllb0luU1liZUNwNmhNNEdHSW1jcHRGRTRaTkJlVWxySGJEMWd0b2dFaDFWUnNhb3VzOThsVDFWTlJ3WFFQU0E2VDZxa2t3MGhKY2c?oc=5",
+  "source": "천지일보",
+  "source_type": "media",
+  "published_at": "2026-12-20T06:37:36+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "대형 증권사",
+  "relevant": true,
+  "companies": [
+   "NH농협금융"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "e4739214ea85e81c",
+  "title": "[경제초점-⑤] 제주 농업의 버팀목인가, 단순한 금융조직인가…농협중앙회 제주본부의 역할과 책임",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PWXhBNnQxS0FLX2Jtekg2N2FaUDRjVEJmS0RKcEs3LVJ6TGRXZnlaMUZYS1I1cDF2TnUyM0huVUVxQU9tTHpJV1dMYzRIbHpESFRHY1RXTVdPbVdaRnUyaHp2UFZYNGJhVzVKTQ?oc=5",
+  "source": "일간제주",
+  "source_type": "media",
+  "published_at": "2026-12-20T06:13:53+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "농협·상호금융",
+  "relevant": true,
+  "companies": [
+   "농협중앙회·상호금융"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "99616685f10aa898",
+  "title": "금투협, 종투사 리포트 '중소형주' 25% 의무화 추진",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRUFoxX2dHdnNwZGxPSC1pYzdET0RaZzJ4ZGFBQ2JhWFlob29neVM4bmdjdE51TUlSczNPeHZndkpNR1l2R09TYnJmT3NQWVEzN0QwTTRZbXFVYU1PUGlrYnpTNmEzWFBGeDVsVEtYMDI?oc=5",
+  "source": "연합인포맥스",
+  "source_type": "media",
+  "published_at": "2026-12-20T06:06:11+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "증권·자본시장",
+  "sub_categories": [],
+  "tags": [
+   "종투사"
+  ],
+  "score": 2,
+  "feed_name": "증권업계",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "금융투자협회"
+  ]
+ },
+ {
+  "id": "0120f14b89e31b03",
+  "title": "우리은행 노조, 직원 정보 유출에 행장실 앞 농성…담당 임원 인사 요구",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwU3owWEhFWWlQTmQwVnlrWmVzaU1odDdBUk4xMENBaW5JT2ViU1FCU0g0VlhvenJPaE5TeVhTWHZwbm9wSGNtSDJFRzVOX3hPVjR3VFVxQU9FSF9OY2tmeldfQVZvZVZ3NGZ5MlZR?oc=5",
+  "source": "알티케이뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-20T06:04:04+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "5대 은행",
+  "relevant": true,
+  "companies": [
+   "우리은행"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "c77dd911ec624cb6",
+  "title": "개인회생 파산증명서 발급비용 96% 낮춘다",
+  "url": "https://www.sedaily.com/article/20128855",
+  "source": "서울경제",
+  "source_type": "media",
+  "published_at": "2026-12-20T05:55:54+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "서울경제 금융",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "4bdfdcb5586ba9eb",
+  "title": "쇄신 바람 비켜간 김태한…연임의 무게는 ‘은행 통합’",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoVTFHWUU5TTM0eDU4MUcxZlFBWjZoM0d1cFBMNzNIbkVpMGplVV80QlVpZGt6NUZWaW41VDQtMHh4LUN2bkxCVElHOUpkcTdXbWFmNkpVeUwtTFE?oc=5",
+  "source": "에너지경제신문",
+  "source_type": "media",
+  "published_at": "2026-12-20T05:22:27+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [
+   "은행"
+  ],
+  "score": 2,
+  "feed_name": "인터넷·지방·국책은행",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "56a4fede3855a508",
+  "title": "집값 하락·대출 수요 둔화…내년 가계대출 규제 완화되나",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FcmtQcFdlMlpSTzJuVFA1N1laaFFxNm5iVUZJZ2RCc0xib2FkRnA0QWczbTdWcFFRQjYwQmo5OEMyQ0NFQ1lZTTNkZ2hpNlJkS2wySFJ5c012aW01Wm5fOXJmR1V1N2NELWF3ZEk0elPSAXRBVV95cUxPLUtrRE94RjdZXzZ2REtGOEVHX0FIR0piVVFEVXVJeTRDTXhvUGlyTklENjBQazEyRVJsbUVoMm1WMkY4NnI4YmQzS3Q3NnNqak5mQ3VXbXpjYmpSLWxlYV9iY0RObnlWV2RXdmtiVFY3WFJnNA?oc=5",
+  "source": "산경투데이",
+  "source_type": "media",
+  "published_at": "2026-12-20T05:03:27+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [
+   "금융정책·감독"
+  ],
+  "tags": [
+   "가계대출",
+   "규제"
+  ],
+  "score": 4,
+  "feed_name": "가계부채·대출규제",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "3a2b4c55bee21169",
+  "title": "한국은행 대구경북본부도 본점 이전 반대 행동…현수막 걸고 근조화환 설치",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZSDFkLVhGcDJwbGVTZmtHYXRtQ210dUw5SVRfd1EwczJ1UWhGWHNEY3BtQ0YzWndrQkF3UDcyeWJHUlBFN2h3S1RLbXlKRzZyNFJveHU4bjhVVHp6eHhqeUdNa1Vqd00wZ0E?oc=5",
+  "source": "www.hidomin.com",
+  "source_type": "media",
+  "published_at": "2026-12-20T05:02:40+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "한은·기준금리",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
+ },
+ {
+  "id": "de753ea554df0aea",
+  "title": "해커 모셔 해커 잡는다…은행권 `해킹과의 전쟁`",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGaDc4d2plOWxZX0NaTlVyanBnZ05XekpIVko3YjU4Y0VvNktHQURvSXpBVjNWSlhZT3lOeklhUlZCVlVXbVlvR1ZVY3dSSFpGVVFtNlZrZ0tKMXNsekJUOTJ3?oc=5",
+  "source": "매일신문",
+  "source_type": "media",
+  "published_at": "2026-12-20T05:01:42+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [
+   "핀테크·디지털금융"
+  ],
+  "tags": [
+   "은행",
+   "해킹"
+  ],
+  "score": 2,
+  "feed_name": "5대 은행",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "1468d6ce6b8a2b27",
+  "title": "책임 커지는 금융사 이사회…“전문성 검증·육성은 여전히 과제”",
+  "url": "https://biz.heraldcorp.com/article/10974586",
+  "source": "헤럴드경제",
+  "source_type": "media",
+  "published_at": "2026-12-20T05:00:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "헤럴드경제 금융",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "d1e2b872fe5a1e90",
+  "title": "금융연 “은행 건전성 4년 넘게 악화…중기 연체율 3.5배로",
+  "url": "https://www.sedaily.com/article/20128839",
+  "source": "서울경제",
+  "source_type": "media",
+  "published_at": "2026-12-20T04:58:19+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [
+   "은행·금리·통화정책"
+  ],
+  "tags": [
+   "은행",
+   "건전성",
+   "연체율"
+  ],
+  "score": 2,
+  "feed_name": "서울경제 금융",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "8189a9cefb9347e5",
+  "title": "시중·지방은행 가리지 않는 해킹…금융위, 5대 금융지주 긴급 소집",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4V0w5WUlLYjhKOXlyV3ZFdUl3aVBKTk1MS182NTdDSVZ3aFN2cmM1dnVWd1g4ZUprWDhCNkNSQ2pvS3ZqclJ2UFhPNzNzX01nOG1VMGJ2QmZxOVVIaHVj?oc=5",
+  "source": "조세일보",
+  "source_type": "media",
+  "published_at": "2026-12-20T04:58:12+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [
+   "금융정책·감독",
+   "핀테크·디지털금융"
+  ],
+  "tags": [
+   "지방은행",
+   "해킹",
+   "금융지주"
+  ],
+  "score": 3,
+  "feed_name": "5대 은행",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "금융위원회"
+  ]
+ },
+ {
+  "id": "9fa3774e5eaa2d7c",
+  "title": "우리은행, 국내 최대 해남 태양광 사업 5800억 금융주선",
+  "url": "https://www.sedaily.com/article/20128837",
+  "source": "서울경제",
+  "source_type": "media",
+  "published_at": "2026-12-20T04:55:16+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "서울경제 금융",
+  "relevant": true,
+  "companies": [
+   "우리은행"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "ee216b9fefab138a",
+  "title": "은행별 가계대출 한도 재설정 눈앞, 연초 가계대출 숨통 트일 듯",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CMGpSNXpzTkQ3aUlDLUdRT21XUkFKUDJ3NFAtM0xPUzNJSkNsS2dlb1BhLWtXZ1IxalZKLW9JbS1MSmVWMHhQcHFMSDFjRFA0Y3RfQnN3SkxQYWvSAWBBVV95cUxQN0ZDQ1NhLVR6MVBSeTYwZkR0U0ZlemNYQkZab05xcHdwbEZaQ0RBRHJGZFZKWHZaMXo5TTZuanJxREtNakctUUh4dFdycFNLdWlfUzQ4NG5uYWRWaV90SzM?oc=5",
+  "source": "연합뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-20T04:52:45+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [
+   "가계대출",
+   "은행"
+  ],
+  "score": 3,
+  "feed_name": "가계대출·예대금리",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "f7e9c1c90ab76d86",
+  "title": "\"지역금융 강화할 제도적 기반 필요\"...한 목소리 내는 상호금융",
+  "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=01594086645680488",
+  "source": "이데일리",
+  "source_type": "media",
+  "published_at": "2026-12-20T04:43:10+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "이데일리 금융",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "393572c851bb7828",
+  "title": "\"정책금융 역차별, 획일적 규제 안돼\"…상호금융, 당국에 불만제기",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS3Ewb3NjX3VHQ2oxeVFfSFRIRkhfVGhfZlM2cGYtQ1oxZ21Hb1FZWGFUd0xIdE9fdDZxZUdmY3BTUWt4OWp6dW5nR1ZPOEdvX19CZjhyb3J6U0QzVHBKdmdoZC01VmtlalBodEpDdlAtYTlfX0ZFWTRtb1Vhc25RYQ?oc=5",
+  "source": "이데일리",
+  "source_type": "media",
+  "published_at": "2026-12-20T04:43:10+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [],
+  "tags": [
+   "정책",
+   "규제",
+   "당국"
+  ],
+  "score": 3,
+  "feed_name": "금융위원회",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "ac4abece5c84bc3b",
+  "title": "농협금융 회장 3파전…현직 금감원 수석도 23일 면접",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wMmJTY3BxUjQ4NTZGQ2NQcXRRRzZBb1kyRzZwdFREZXIzR0YtQS1pbDdVSXVKYWJQTG10XzJ5Q1R5NnNUblhfTW1oRVRkcjh6SEZiWVI4OG1GOXFEQm9Wb1dVTkxEUQ?oc=5",
+  "source": "PRESS9",
+  "source_type": "media",
+  "published_at": "2026-12-20T04:42:56+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "농협·상호금융",
+  "relevant": true,
+  "companies": [
+   "NH농협금융"
+  ],
+  "orgs": [
+   "금융감독원"
+  ]
+ },
+ {
+  "id": "da86746adcf6a7bb",
+  "title": "李 대통령 “한은, 대구·세종 가면 독립성 없어지나”…지방 이전 반발에 반박",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zcnFNX2p1a3NyMmVGRVdRdUoyVDM1WlNXV281dWVnWEFKdTg4cGxEa05UTVNwYTdwVDBLdW5CNjNwTmU4QnFtNkMxaGRKelFZbW5vbkcxQjhheXJCVGxhU3ZzeU8?oc=5",
+  "source": "디지털데일리",
+  "source_type": "media",
+  "published_at": "2026-12-20T04:42:11+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "한은·기준금리",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
+ },
+ {
+  "id": "ba8b6d81647e1d40",
+  "title": "제주 ‘연 1% 생활비 대출’…연체돼도 '정상 여신' 분류",
+  "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=01580966645680488",
+  "source": "이데일리",
+  "source_type": "media",
+  "published_at": "2026-12-20T04:22:59+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [
+   "대출",
+   "여신"
+  ],
+  "score": 2,
+  "feed_name": "이데일리 금융",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "4809c52793999d8d",
+  "title": "인터엑스부터 제논까지…나흘 코스닥 상장에 올해 IPO 마무리 수순",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zYmRRNS11MlZTRTVkWG9rRWpMYlc1TEpSMUEtNlg5RHdVUUNvNzVKRHZUSmNqZTFrS3Y1NTltdHhQQ25MZFp2aDJ6VEZDTGhoanVLd1RsMlpqZGY1UnpvTmlwWnhFVmRaWmVXUjhQRmg?oc=5",
+  "source": "연합인포맥스",
+  "source_type": "media",
+  "published_at": "2026-12-20T04:00:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "증권·자본시장",
+  "sub_categories": [],
+  "tags": [
+   "코스닥",
+   "상장",
+   "IPO"
+  ],
+  "score": 4,
+  "feed_name": "IPO·공모",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "588fde46fc0f99c4",
+  "title": "한국은행 지방 이전 갈등 확산… 한은 내부 반발에 정치권 공방까지",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIT01tV0h0VWVNNUxkT0pMZEVsdTVMeTZKajcyM2w0cXQxZERiWGZVMHZ3MC1ZQm9CQ0FiRTB5QVRua3pXR3lvZE9HMmhiT0pZZHc2N21KelZBQmlsRFM4SzZ2MXpCcHpvSW1mRi0tR2FRQlNWVXRrRFhNRFlaQQ?oc=5",
+  "source": "비즈한국",
+  "source_type": "media",
+  "published_at": "2026-12-20T03:56:09+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "한은·기준금리",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
+ },
+ {
+  "id": "7c07b73a715a90b5",
+  "title": "한은 \"빠르면 2028년 하반기쯤 물가 안정···반도체·유가 변수\"",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3cjg3aXNSNGNJREtBakd6MlNOU1lMNk9MdVUxcEpldGt6NG1sX3k2aFdIZ0FrTmRGbXhGUFpNQ09QMlBXdkRiNnJDcGJPS2poWmpjUU1YTHpvT0xMTE55Z1FuN0VrV2o2WEE?oc=5",
+  "source": "서울파이낸스",
+  "source_type": "media",
+  "published_at": "2026-12-20T03:53:30+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "물가"
+  ],
+  "score": 2,
+  "feed_name": "한은·기준금리",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
+ },
+ {
+  "id": "5eef41914d527b82",
+  "title": "금리 결정 독립성 보장에도…한은 지방이전 반대 이유",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxYnA4bHNWeWROdXhZOUpBVUp2NWl3dk1lNGp1cWwxcEE3dEh2X3V1WlFOV3dXRXhwb1ZOdGtjSTYwMkxFWUljZmVvZlVsQWwxOS1zdlE0dUNXc21FNjZzNQ?oc=5",
+  "source": "메트로신문",
+  "source_type": "media",
+  "published_at": "2026-12-20T03:11:01+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [
+   "금리 결정"
+  ],
+  "score": 4,
+  "feed_name": "한은·기준금리",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
+ },
+ {
+  "id": "a979d93b6fed53a9",
+  "title": "농협금융 회장 후보 23일 면접…금감원 현직 임원도 참여",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BemZ6OG5ESnp0ZTM3OFV2X0pLU0NpX0pnRTJvU0FWZVBQSGdOMEg4Yk5pVWlqUFVOcDhIeUxiTDZYdFpmeVVQTjVYdjNEcExoTDVSbThOMW5xeThFWUp3bU1Ed1VEY184?oc=5",
+  "source": "매일경제TV",
+  "source_type": "media",
+  "published_at": "2026-12-20T03:11:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "대형 증권사",
+  "relevant": true,
+  "companies": [
+   "NH농협금융"
+  ],
+  "orgs": [
+   "금융감독원"
+  ]
+ },
+ {
+  "id": "55e5595edac3217a",
+  "title": "지방 이전 압박 커지자…한은, 정부 대신 국민 설득 나선다",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwT1h1Z1N3TzlzZHU1Z2pvbVV6T0IwRmRMNGs4OFpEM2NEU1BLTVk1aWlSUkZWYXhfVWEtRXZsSEZBSG42R1V6eUhwWVFYZ0ZXdUJXRjl1NXp2M3p2ZEJzVC1zQUxPSVdpVHVRUUdaMA?oc=5",
+  "source": "전남일보|진일보",
+  "source_type": "media",
+  "published_at": "2026-12-20T03:02:53+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "한은·기준금리",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
+ },
+ {
+  "id": "4fb5e62cc4a56d6d",
+  "title": "개인회생·파산 부채증빙 부담 던다…통합 부채증명서 발급 개시",
+  "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=01521926645680488",
+  "source": "이데일리",
+  "source_type": "media",
+  "published_at": "2026-12-20T03:00:09+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "이데일리 금융",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "1ab9a744e6dfaccb",
+  "title": "금융위, 4분기 혁신금융서비스 지정 신청 접수",
+  "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=01518646645680488",
+  "source": "이데일리",
+  "source_type": "media",
+  "published_at": "2026-12-20T03:00:08+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "이데일리 금융",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "금융위원회"
+  ]
+ },
+ {
+  "id": "3698a66443bdef92",
+  "title": "고인 계좌에 등록된 자동납부 내역 한 번에 조회한다",
+  "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=01515366645680488",
+  "source": "이데일리",
+  "source_type": "media",
+  "published_at": "2026-12-20T03:00:08+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "이데일리 금융",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "47caf5a4a301efdd",
+  "title": "금감원, 증권사 '포모' 자극에 제동…추종매매 방지",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5UFltdmJpbzBsS0xneFNUQmZKNTB1M2Ryc1llOVFJamJJRWotU0ZFQ1BJWlMzT05fMVNpQmVwRXBEOVNQcGkzd2hZbHhrb1R2X2hGRUVQVjkxNVHSAWBBVV95cUxOZnotSlNfU0w5NlpUV2dpQjNwbkJjR1FZYUJiU0tsTW1XT2Y4bDJOdF9kMjhva2Ryczc1cHBWakdDY3JpUk51bVZWUFdUNk42WEJja3dnYzBPc2F3QWM0dWg?oc=5",
+  "source": "연합뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-20T03:00:06+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [
+   "증권·자본시장"
+  ],
+  "tags": [
+   "증권사"
+  ],
+  "score": 3,
+  "feed_name": "증권업계",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "금융감독원"
+  ]
+ },
+ {
+  "id": "950213805b090e2c",
+  "title": "금감원, 증권사 '포모' 자극에 제동…추종매매 방지",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JTXdBTzNyVG5RRTAxOG9PV0ppZ1pKSGQ4WS1xa2llR0lPN0dsWU5KRm52SGljX2NQM0FDelZCUGc5Q21FLVRfNXYyeEJYY3luTmc?oc=5",
+  "source": "매일경제",
+  "source_type": "media",
+  "published_at": "2026-12-20T03:00:06+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [
+   "증권·자본시장"
+  ],
+  "tags": [
+   "증권사"
+  ],
+  "score": 3,
+  "feed_name": "증권업계",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "금융감독원"
+  ]
+ },
+ {
+  "id": "d2de5a84dca179aa",
+  "title": "\"주식 고수 이 종목 샀다\"…금감원, MTS 추종매매 제동",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcGlSQ2xNS1lZcGg1aWx2UEMtSVE2OTNRWWZRMUVGYXFVZk9Rbk9KQ3lFV3NMdTJTTE5jbzdyWFVvM3lpbHozSXN6RHE0dlhneHpfR2x4a3BsUzBSWndBUjA1cVMyREZjNVVhS0ItYWkxYmxqaHlYWnk2Nmc0UVZiYw?oc=5",
+  "source": "이데일리",
+  "source_type": "media",
+  "published_at": "2026-12-20T03:00:06+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [
+   "증권·자본시장"
+  ],
+  "tags": [
+   "주식"
+  ],
+  "score": 3,
+  "feed_name": "금융감독원",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "금융감독원"
+  ]
+ },
+ {
+  "id": "68b45d2a53c19719",
+  "title": "금융위, 21일부터 4분기 혁신금융서비스 지정 신청 접수",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10eGFrWGhTZWFoaDM2d054eV95NkJZWHhxSzZFeFNqV3RSeWFDU1Q5bTVTaC1reFNtNi1wcGl4SVRSSFN4d1cxMUkxMkFEaDUyTGF0bVJMY3ZKYlnSAWBBVV95cUxPd09FWHRoWExJRXp4NVJKRlpoZkl0dldWd0VOSlVoczNESkR6bldjQ2tUbWJIa3lJMzQ2cElwUGl1Z3Y5T2g1SllpRnFsOHlIOWVWVWR2ZktVQlNteFhqVmU?oc=5",
+  "source": "연합뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-20T03:00:03+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "금융위원회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "금융위원회"
+  ]
+ },
+ {
+  "id": "ea121ac64d5e9815",
+  "title": "금융위, 21일부터 4분기 혁신금융서비스 지정 신청 접수",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04LUtPSkNiZl9zOXF6bXhVaEZtOWtzZlI2aVFjdTFyTTBzU25ITGluZHZFQ05DVXMyRk9HZGwxOEZyYUpnQlpUd2NNd1lTUFhIV0E?oc=5",
+  "source": "매일경제",
+  "source_type": "media",
+  "published_at": "2026-12-20T03:00:03+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "금융위원회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "금융위원회"
+  ]
+ },
+ {
+  "id": "c3e5bdd4b5e9bd22",
+  "title": "금감원, 개미들 '포모' 부추기는 증권사 MTS 손본다",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZRzhWRHRXUlE0eTBUek94OS02NnpqLWRZdFR2QzBnU2ZKZ0VOLUdrbFk1R3JvOFNDak1NVGQ3ZzlMUTczZXB3WVhmOTNRQ1VhT0IzWTFSb0gxNm15aEtuOU5oQjUzSy00by1Va1VyWXU?oc=5",
+  "source": "연합인포맥스",
+  "source_type": "media",
+  "published_at": "2026-12-20T03:00:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "증권·자본시장",
+  "sub_categories": [
+   "금융정책·감독"
+  ],
+  "tags": [
+   "증권사",
+   "개미"
+  ],
+  "score": 3,
+  "feed_name": "증권업계",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "금융감독원"
+  ]
+ },
+ {
+  "id": "6eab664e7412a98d",
+  "title": "증권사 디지털 플랫폼 내부통제 강화…AI·커뮤니티 관리 기준 마련",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1elRYeGxkZnctcXV1MW4zWEZDeVZkQWthRXR0Znpnd0dlSG9uOThzU0NZSTZXbWkzQ25kcVlvWUgyWmFNRk14V1R2dDhEZXpNb2ZPRHk2bkl6bFVmWVpLWFRHeDBMMzdodDRaUzlFc9IBc0FVX3lxTE5NTDBTTVJlUVcxcG9GbTFBa2ZmNkZ3MFUzZWJJRURPekJfS19FWGljNkRCTWxnUUVjSHFLU0lVOUpyUFktLXJVbDZ4a09CR0lCWGV3VkJXdTN0ZWwza0FOMUJBLWdhUjhkVE5UMS15dHoySHM?oc=5",
+  "source": "뉴스웍스",
+  "source_type": "media",
+  "published_at": "2026-12-20T03:00:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [
+   "증권·자본시장",
+   "핀테크·디지털금융"
+  ],
+  "tags": [
+   "증권사",
+   "내부통제",
+   "디지털",
+   "플랫폼",
+   "AI"
+  ],
+  "score": 4,
+  "feed_name": "소비자보호·내부통제",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "e35cf48d4c1efe82",
+  "title": "새해부터 ‘대출 숨통’ 트이겠네…은행별 한도 새로 짠다 [머니뭐니]",
+  "url": "https://biz.heraldcorp.com/article/10975038",
+  "source": "헤럴드경제",
+  "source_type": "media",
+  "published_at": "2026-12-20T02:57:09+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [
+   "대출",
+   "은행"
+  ],
+  "score": 2,
+  "feed_name": "헤럴드경제 금융",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "7f1cc8c5ef614845",
+  "title": "농협금융, 23일 차기 회장 후보 면접…내달 최종 후보 윤곽",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03YWtkLUJVMi1ibExMRDJ3X196bW8yelJxNHJpNTZTbmM5eUhjMnZMSEltdVlUMGpKbTR6WG4yTnNOOXQ2VU1MRzFPWEZ5TWhRRWRBWVI1MXZwQdIBWEFVX3lxTE1PeC1BRWQ4aGQ1Rk5QdjBncTVHTGdfUEtkeE5qM1AzX21udGhOTXJHejlKUkNpTFJZUV9VNHlwUDhIQ3E4NTlMTnA3S21qSXJzS0d5NTlXa3c?oc=5",
+  "source": "아주경제",
+  "source_type": "media",
+  "published_at": "2026-12-20T02:28:24+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "농협·상호금융",
+  "relevant": true,
+  "companies": [
+   "NH농협금융"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "e14ce049b505c398",
+  "title": "한은 노조, 총리공관 앞 시위 취소…투쟁 수위 고심",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYXp6QzJlS2VLYWd6VlF6WExBc194d2xwSGwzZ3BtSzBKVGZNRW0yOTJYVEdlWnZuM0pSckRiS0sxMXNWcXJEVENaeUIxdFhHclZ0d2dNZjRBcFljeTlMMVl4dnB1eWFkVXhVTzFGQVJjUWFEZnBmUHpSYmNGaVNTVw?oc=5",
+  "source": "이데일리",
+  "source_type": "media",
+  "published_at": "2026-12-20T02:21:29+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "한은·기준금리",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
+ },
+ {
+  "id": "24e843f92e2b5085",
+  "title": "농협금융 차기 회장후보 23일 면접…금감원 현직임원 참여",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mS3hyU0pRaGR3T3ctWXl6bGdJdVRVNGNZTko4QXlvemVFRnA2ZDNmSGM5NFVHbGtZckRFMXpkOENMa2JlVUJlb0VaVmFUQ3owUTVGdWpUQlJXVnlfRTBJcw?oc=5",
+  "source": "아시아경제",
+  "source_type": "media",
+  "published_at": "2026-12-20T02:13:39+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "대형 증권사",
+  "relevant": true,
+  "companies": [
+   "NH농협금융"
+  ],
+  "orgs": [
+   "금융감독원"
+  ]
+ },
+ {
+  "id": "215e8792d7dc1663",
+  "title": "李대통령까지 나선 한은 지방이전 갈등…23일 운명 갈린다(종합)",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxaXJES2tvVno5LWU3eWJyS080WTVGZmlSdHBiZUdicURlcnJFWkx6WXNBeXpXejZfQ3ppNmhoeGxUT2hDYzU4TmgySW9wMG1XWWlzcjk3YWN5VjNVTmNKONIBeEFVX3lxTE1td2hRUGpCMWxrYzM3MDdvd2pPQV9ITDZJajBrRFJwdHd3Ml8wZGs1aGFLUlREb01NYWZTTHBOVGJHZzBmSzNabElWRnAtZ0RMbEdqSWVhQUhIMTlabHZFZG9qQTFtMEhuUjZsVGh5ZFAwbmtCLTlZSA?oc=5",
+  "source": "뉴시스",
+  "source_type": "media",
+  "published_at": "2026-12-20T02:09:10+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "한은·기준금리",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
+ },
+ {
+  "id": "0bed30636b09eead",
+  "title": "내년 대출총량 증가율 3~4% 예상…총량규제 개선검토",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SS3gtalh2TGJJd2NIZlduX0l0clNlYXhrejYzb3FyX2trY0ltTTU3djk0X1B0NFNCbXlJcjhfWmlQbmoxQ2YxQWJ5Uklia04wc1E1SmZWTDQzUmY4NUZkWA?oc=5",
+  "source": "아시아경제",
+  "source_type": "media",
+  "published_at": "2026-12-20T02:05:52+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [
+   "은행·금리·통화정책"
+  ],
+  "tags": [
+   "대출",
+   "규제"
+  ],
+  "score": 2,
+  "feed_name": "가계부채·대출규제",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "87e9ee1d082d6fd5",
+  "title": "농협금융 차기 회장 이달 23일 면접… 현직 금감원 임원도 참여",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPajNPNjJObmZjXy1hZl9wc0xkaTBfT2xqbGNjckJpLVhPcXJ4Njdpa0tlblVuWVE4RzNZRk1uVUE0aXBPTWdkR3dhRlFKenNEMXpuTUUzVllneG1kRXc5ZHNIUWc1b0hjZXdfN0dsQTNETk5jZjJSR0I4SllVS0ZKMQ?oc=5",
+  "source": "Chosunbiz",
+  "source_type": "media",
+  "published_at": "2026-12-20T02:04:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "농협·상호금융",
+  "relevant": true,
+  "companies": [
+   "NH농협금융"
+  ],
+  "orgs": [
+   "금융감독원"
+  ]
+ },
+ {
+  "id": "385958e4feca1ba0",
+  "title": "“‘금융이력 부족자’도 메신저로 상환능력 가늠…은행이 놓치는 고객, 데이터에서 답 찾았다” [人터뷰]",
+  "url": "https://biz.heraldcorp.com/article/10974809",
+  "source": "헤럴드경제",
+  "source_type": "media",
+  "published_at": "2026-12-20T02:00:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [
+   "은행"
+  ],
+  "score": 2,
+  "feed_name": "헤럴드경제 금융",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "080899008eeebff2",
+  "title": "DSR제강㈜, 순천시에 이웃돕기 성금 2억 원 기탁 훈훈",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02TThuSFNGWkEzcEF3UUl4WWctZ1l1TzhjRS0xUThpUWFRNTc0bWNJc2NNV3A4enduU3Q0OGFVODY5UnpsTFhia2o2T1ZrYUYtQUtXNmpOQmg2djBmcTU5SHJrejVqT09BSnQ4RkFR?oc=5",
+  "source": "전국매일신문",
+  "source_type": "media",
+  "published_at": "2026-12-20T01:55:17+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [],
+  "tags": [
+   "DSR"
+  ],
+  "score": 2,
+  "feed_name": "가계부채·대출규제",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "6b236cd6d87326c5",
+  "title": "우리은행, '해남 태양광 발전' 5800억원 금융주선..국민성장펀드 첫 태양광 사업",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZTmNxUk4wcDJyTVpUeS04YkdjNG5DVkpfQWp4d3dwT0V0UHRZMGlCUFZJNF8wNFJhbjFCcG1KbEhOYjlFaTI2enl6X1JFMWtCLWxvcTZ2VjdrMXZXSUpn?oc=5",
+  "source": "스마트투데이",
+  "source_type": "media",
+  "published_at": "2026-12-20T01:46:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "증권·자본시장",
+  "sub_categories": [
+   "은행·금리·통화정책"
+  ],
+  "tags": [
+   "펀드"
+  ],
+  "score": 3,
+  "feed_name": "대형 증권사",
+  "relevant": true,
+  "companies": [
+   "우리은행"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "8649c05e33fb5898",
+  "title": "[이슈&논란] 제재 심의하던 현직 금감원 2인자, 농협금융 회장 면접까지 간다",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGTHR2UW5OUDhMcGxuNi1FRVdoNDZNMDZkb2pXOGJ2QnROTHdBcGw3ODJtZE5McENybWFHYkcyby0xd2RWWkI2VXdsMW16bmlNOERsMnJUbThVcXJDZGRtdg?oc=5",
+  "source": "뉴스스페이스",
+  "source_type": "media",
+  "published_at": "2026-12-20T01:45:12+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [],
+  "tags": [
+   "제재심"
+  ],
+  "score": 5,
+  "feed_name": "대형 증권사",
+  "relevant": true,
+  "companies": [
+   "NH농협금융"
+  ],
+  "orgs": [
+   "금융감독원"
+  ]
+ },
+ {
+  "id": "983f40d2fcd01a49",
+  "title": "NH농협금융 차기 회장 면접 23일…이세훈 금감원 수석부원장 포함 3인 경합",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XaWFMU1NVNVhESklBQ2RZN3Vpc0llcC1uU1hNb2pHVV96OVpmdXFjYU9XX0R6MkZkV3ZKMVZ3ajVuaTJ1SW0wV1pxRUVOaHJIaVVOa29YNjF4alBPaF9BRWhpOHh0c1BJ?oc=5",
+  "source": "CBC뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-20T01:43:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [
+   "은행·금리·통화정책"
+  ],
+  "tags": [],
+  "score": 3,
+  "feed_name": "농협·상호금융",
+  "relevant": true,
+  "companies": [
+   "NH농협금융"
+  ],
+  "orgs": [
+   "금융감독원"
+  ]
+ },
+ {
+  "id": "c5f6cfb5c82e03eb",
+  "title": "민주, 오늘 고위당정협의회…한은이전·정년연장·민생입법 등 논의 > 뉴스포커스",
+  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBaQkxyYi1KSVhPTWhJTFk1RDIta3F5Mm5OR3BIX2JxeTlJTFNnMWJNeGVkNlBoZ3BRb2xfdkg2eTBOR1NZV2RHWmVzSTk?oc=5",
+  "source": "시애틀N",
+  "source_type": "media",
+  "published_at": "2026-12-20T01:42:55+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "한은·기준금리",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
+ },
+ {
+  "id": "37c2823c03a565b3",
+  "title": "‘금감원 현직 임원 참여 논란’ 농협금융 회장 후보 23일 면접",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94VXdyaldtVnRJTU4tWFlGbnV0Y0Y1b195T0ZnbWNVUEx2X2lmNWpWU0ZYWG5PWjFyVjhZeWtJOU5xMzc1bzNYdEVpM2dHUXRodFBmMw?oc=5",
+  "source": "세계일보",
+  "source_type": "media",
+  "published_at": "2026-12-20T01:31:38+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "농협·상호금융",
+  "relevant": true,
+  "companies": [
+   "NH농협금융"
+  ],
+  "orgs": [
+   "금융감독원"
+  ]
+ },
+ {
+  "id": "8d098b2fc4370fc2",
+  "title": "실손보험료 내년에도 오른다…8~9%대 인상 전망",
+  "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=01357926645680488",
+  "source": "이데일리",
+  "source_type": "media",
+  "published_at": "2026-12-20T01:27:07+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "이데일리 금융",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "8cd42397fb347f54",
+  "title": "NH농협카드, 해외여행 '유니온페이'로 긁으면 즉시할인",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpSkRBRjd5ZkZoTGtSMWtjYWRLN2FUZkd0ZklfeHg2elJYQmxLeGRhMGRFXzFhX2NxcWhhQXpnbmlQNUlkWU01ZHpQYXl1bTJuLXg5MTBaakZVZC1ZWFZrWEp5ZHg?oc=5",
+  "source": "매일일보",
+  "source_type": "media",
+  "published_at": "2026-12-20T01:23:24+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "농협·상호금융",
+  "relevant": true,
+  "companies": [
+   "NH농협카드"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "f8c6dedc28de9ba7",
+  "title": "집값 하락에도 대출 빗장 유지···금융당국, 총량규제 손질 검토",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lNUpyYWEzN1JpdjdBM3pfM1lPNUZhcl9kOWRzTHdkTHpRREhaOHBfQi1yMUFheVNUa2czWDlOV0d3WVZNRldzNngwWUJKRXBhSmVrUms2d1pxdTNxTWZXWjRtYmdSUkVhVFE?oc=5",
+  "source": "서울파이낸스",
+  "source_type": "media",
+  "published_at": "2026-12-20T01:21:46+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [
+   "은행·금리·통화정책"
+  ],
+  "tags": [
+   "금융당국",
+   "대출",
+   "규제"
+  ],
+  "score": 3,
+  "feed_name": "가계부채·대출규제",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "431d2f42ed7d907a",
+  "title": "농협금융 차기 회장 23일 면접…현 '금감원 2인자'도 참여",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14YkUtWEVMRDhEcGhhcVJrYVE1WTJOSEJDMFVveTExQlg5OWdzQWsyeVQ0cXZtWlFfeEg4LXRzejQ4V0RDaHo0bDFaMFpCeklqN2c?oc=5",
+  "source": "노컷뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-20T01:21:34+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "농협·상호금융",
+  "relevant": true,
+  "companies": [
+   "NH농협금융"
+  ],
+  "orgs": [
+   "금융감독원"
+  ]
+ },
+ {
+  "id": "5e2aaf275311ccc5",
+  "title": "NH농협금융 차기 회장 3파전…금감원 2인자 등판에 관치·이해충돌 논란",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rUVdLanljRmV1cVY0UmVoU0NVMzJqaV95bGYtQVpGN3kyNVZ2bEl3MEp6MFlmV2VpSmtTYzY0NzZuZ1Bwc3ByelBMblRGa2tER3RLd1ZqWnFmZWtDRFFtaEZFdDhNa2JVX0NFN9IBb0FVX3lxTE1LYmFjanBqTHpoQ29CV0tWWWxaNlBwN1o2bGtka1BfZk5YaGc3QU96NTlpUUlqdGRNYmZTQUVKMG9IWjRUYXhvVHRCNjVTVXdDYnhzRlJaLTlTMHZKS0tGNFB3M3NITi1PV2RqNDFUQQ?oc=5",
+  "source": "뉴스로드",
+  "source_type": "media",
+  "published_at": "2026-12-20T01:14:48+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [
+   "은행·금리·통화정책"
+  ],
+  "tags": [],
+  "score": 3,
+  "feed_name": "농협·상호금융",
+  "relevant": true,
+  "companies": [
+   "NH농협금융"
+  ],
+  "orgs": [
+   "금융감독원"
+  ]
+ },
+ {
+  "id": "599e09beabe17044",
+  "title": "대형 변수 넘긴 코스피 저평가 매력 부각",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqQlR0QjRYVi05R081Q2pQSDFuSHBUel94eG5TaDVsSEZiVS02MmNrOXNoUnI0NW9qWTVveGlWMDJzcU9HdnhLVnhvVjFaTmlTZllOV1VmUdIBXEFVX3lxTE95cHlDQzVVaEl3MXh3d1pkaHYySnpiYUtfcGVZVmRGWWVZdWlENDJVaFI5ZERWTEhfeUJsRk81RUpWZ2F0dFp0MWdYMXFtaXhjUldfcmxVcGpETlRj?oc=5",
+  "source": "기독일보",
+  "source_type": "media",
+  "published_at": "2026-12-20T01:13:28+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "증권·자본시장",
+  "sub_categories": [],
+  "tags": [
+   "코스피"
+  ],
+  "score": 3,
+  "feed_name": "대형 증권사",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "975163749eb82dde",
+  "title": "“변화보다 안정”…김태한 BNK경남은행장 연임, 부산은행 통합 논의 주목",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0SHZhY2pJMlU5dGNhNVdvWVRPVkp6NFc2NEd2dlFyWDRINW5FMS1CajJsenJBZFUyQXVsLW0yd29pWnpHYTNfRm5EcFNIVUdrYUo2cDlidkE2Y20xbUU3ZktMN3M?oc=5",
+  "source": "디지털데일리",
+  "source_type": "media",
+  "published_at": "2026-12-20T01:11:26+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "인터넷·지방·국책은행",
+  "relevant": true,
+  "companies": [
+   "BNK금융"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "c1204c136d19a307",
+  "title": "한은 내년 기준금리 가늠자 공개…'긴축'으로 시작할까?",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkQm9lWjZSbTZsQld4SFhhTXRQTXhsejBYMThVZEc3Qk5YWkdUUE00ajlJeVFQRnhJeGlmNHYxcE0wV0hlWFAtNWtyT0JvSVZLallPNFZrdEdoN1B2UFREUGdSR0s2bGFyN0tr?oc=5",
+  "source": "비즈워치",
+  "source_type": "media",
+  "published_at": "2026-12-20T01:00:03+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [
+   "기준금리"
+  ],
+  "score": 4,
+  "feed_name": "한은·기준금리",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
+ },
+ {
+  "id": "739eddb74ce63630",
+  "title": "[이호연의 D톡스] “한은 세종 이전은 심장 떼어내는 격”…전·현직 총재에 노조까지 반발",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mRnJPMC0xZUhsMFFNRi1WZVJ6U1ptSEFWeFJCOXlqQ18xd2tMaVI5dTlzTFBmaDVpNDJHZGZ5aC1kM3dFR3MxUEFIR0RQNTJRMWdnNVBJcVpuZVBzYUpJNXcwdl8?oc=5",
+  "source": "디지털데일리",
+  "source_type": "media",
+  "published_at": "2026-12-20T01:00:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "한은·기준금리",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
+ },
+ {
+  "id": "59d08935cf9acacb",
+  "title": "엔키화이트햇… AI 보안·공시 의무 타고 하반기 IPO 존재감[종목e슈]",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZDlLRmJpSGtmTE5Tb2hPeFNqUWpiTVBWUU9pRnl4eklWcDBJRlBPbFVqLWl0VDdlYl9NM29vTHk1ZnhEbmg1d254SzczZ0EzM1JnOUlsbGpPWTVySTV1N1NGekxCZkEtTEJRV2FxYk11dWxjZzR3aUpBLXY5azd1dQ?oc=5",
+  "source": "이데일리",
+  "source_type": "media",
+  "published_at": "2026-12-20T00:57:18+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "증권·자본시장",
+  "sub_categories": [
+   "핀테크·디지털금융"
+  ],
+  "tags": [
+   "IPO",
+   "AI",
+   "보안"
+  ],
+  "score": 3,
+  "feed_name": "IPO·공모",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "e02edf4ed008b3f0",
+  "title": "농협금융 차기 회장 후보 23일 면접···금감원 현직 수석부원장도 참여",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1ODdqLTQ4LTNTc1lpTWkxdk1EcllhWEN4ak03bVRJcFhGT2pIT1ZRc0ZjQ0liT3N2a0tMaEZDM2dlS1o1T0VneUItZDIzRHgxY0l2dTE1eG5PRFZub3JsTTNwOVRzUFlYMHc?oc=5",
+  "source": "뉴스웨이",
+  "source_type": "media",
+  "published_at": "2026-12-20T00:53:50+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "농협·상호금융",
+  "relevant": true,
+  "companies": [
+   "NH농협금융"
+  ],
+  "orgs": [
+   "금융감독원"
+  ]
+ },
+ {
+  "id": "f2f92d18db046d54",
+  "title": "농협금융 회장 후보 23일 면접···금감원 현직 임원 포함",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yYzM3bHItb3NtSV8yX3hqZlMzUkw5cnBfVDlkSUtVYnNMakZjeG5zcGlOdUxoU1V1cF9GbVI0Y01xVXZPa0ZpT2pJeC1mZnRiTHdieG9EZW9rYzRSU3FuNmxOeWR6ekc5MXc?oc=5",
+  "source": "서울파이낸스",
+  "source_type": "media",
+  "published_at": "2026-12-20T00:52:36+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "대형 증권사",
+  "relevant": true,
+  "companies": [
+   "NH농협금융"
+  ],
+  "orgs": [
+   "금융감독원"
+  ]
+ },
+ {
+  "id": "de0790e31595feb7",
+  "title": "집값 꺾여도 대출규제 유지⋯새해 은행 문턱은 낮아질 듯",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15cW1pcWQwOW1mNTczRUpZSTRQLTFxb2xYMHRGaEkxME5PSWctbkxnZ2NyaGI2b3NIWENnSE1DNjR6MDFVdTljaVIxUks0cGVOUDFaY19Edng?oc=5",
+  "source": "국민일보",
+  "source_type": "media",
+  "published_at": "2026-12-20T00:46:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [
+   "금융정책·감독"
+  ],
+  "tags": [
+   "대출",
+   "규제",
+   "은행"
+  ],
+  "score": 3,
+  "feed_name": "가계부채·대출규제",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "b628c0f2de74043f",
+  "title": "내년 가계부채 증가율 목표 3~4% 관측…당국은 '신호 관리' 고심",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4WU5PS25NYmZQcUk2Q0t1MlM2Z1pQVGRKZE1kM2VkX1lDLWliNkhXRXdVd2U4bmROWGhSZVRyZW1sVU9JcXJKSFJTNGtWbVJoSnMwajRLQWRkcUVBd2xqU1RJV3Z1UHZZeG1CSGVzVncyZw?oc=5",
+  "source": "중앙이코노미뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-20T00:45:59+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [],
+  "tags": [
+   "가계부채",
+   "당국"
+  ],
+  "score": 3,
+  "feed_name": "가계부채·대출규제",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "df47ec3a5022029d",
+  "title": "BIS, 한은 세종 이전설 논란에 \"중앙은행 독립성이 통화정책 보호\"",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOdzl1YVNqako3ajEtSURqSXRBR2ZSR1Z5WGRBNl83d25DSzlDXzkycmRHQ2lYMEtWa05PYm1vSTlDWlRNU2dFSDV4YmMySnFjUE1kcGw4T0dMM0VORnczZkJRTlVUdG8?oc=5",
+  "source": "연합뉴스TV",
+  "source_type": "media",
+  "published_at": "2026-12-20T00:14:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [
+   "금융정책·감독"
+  ],
+  "tags": [
+   "통화정책",
+   "은행",
+   "정책"
+  ],
+  "score": 3,
+  "feed_name": "한은·기준금리",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
+ },
+ {
+  "id": "ccd4cd87281dc8ae",
+  "title": "한은 본점 이전 갈림길…중앙은행 독립성 논란 확산",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wS21zM01Yb3BzaF94NHRPSmhXX291cG1ObHdPcDBpY3FrRmY5YVRYX2YtZkpINEFObDVHRFkzSUhFS2N0cVNtcnctczUtTlktUFhYRXUtVUJ3Rkk1TnA0c05JWWhXdGpWeE1nTw?oc=5",
+  "source": "스페셜경제",
+  "source_type": "media",
+  "published_at": "2026-12-20T00:12:47+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [
+   "은행"
+  ],
+  "score": 2,
+  "feed_name": "한은·기준금리",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
+ },
+ {
+  "id": "40fc1c09f874f14e",
+  "title": "농협금융, 23일 차기 회장 면접…현직 금감원 임원 ’이해충돌’ 논란",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MeE5uUnZkVC0wOFc4a0lpVWg2Um8wOE02bmJpNEJGTV9HaHAwYkNnOGEzQjJYM255bjktbHpRWEF4R3FKcXFqQXliTXdlWHlORTBOR3EtRFZGWk1TY0FWcnNHX1RNOGs?oc=5",
+  "source": "연합뉴스TV",
+  "source_type": "media",
+  "published_at": "2026-12-20T00:11:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "농협·상호금융",
+  "relevant": true,
+  "companies": [
+   "NH농협금융"
+  ],
+  "orgs": [
+   "금융감독원"
+  ]
+ },
+ {
+  "id": "b2a0ee8dfffe44cc",
+  "title": "BIS \"스테이블코인, 송금·틈새결제 그쳐…토큰화자산 결제는 주로 은행예금\"",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaDJXT2hxN0Nub05RZnh1LVU1MlpzUjNtQU9lS1B5SUk0N2JkYU95OGdKMHF6ZTdLazN1R3UzYzlxUjBWSzM4bnVhb2pzUFU4ajlPQUhiTm5mTC03NmU0a3d5WTBMYzNhR0gwcEVVbW1VcDZPT25EU0l2V243UTFzbw?oc=5",
+  "source": "이데일리",
+  "source_type": "media",
+  "published_at": "2026-12-20T00:05:03+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "핀테크·디지털금융",
+  "sub_categories": [
+   "은행·금리·통화정책"
+  ],
+  "tags": [
+   "스테이블코인",
+   "송금",
+   "결제",
+   "은행",
+   "예금"
+  ],
+  "score": 4,
+  "feed_name": "스테이블코인·토큰증권",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "06a8811fbc989068",
+  "title": "‘은둔의 로봇 강자’ 화낙도 달라졌다…日 증시 밸류업 확산",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIZmVKZ285aDBIQjJRVmNTakN3aWYwSFNuOHZTY3BJU2xoNDVMWXR6TVVoLVh4Tmc5QmFMdk1kalBsc2JFcHFyUXZzM1pSVk9EODRHeXlTc1hlZw?oc=5",
+  "source": "한국경제",
+  "source_type": "media",
+  "published_at": "2026-12-20T00:04:15+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "증권·자본시장",
+  "sub_categories": [],
+  "tags": [
+   "증시",
+   "밸류업"
+  ],
+  "score": 5,
+  "feed_name": "자본시장 제도",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "c08212dab5e43937",
+  "title": "美 SEC, 디파이 규제 완화 시사…“디지털자산의 큰 승리”",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42XzdnWGppYTdtV3UtTlhjNm14X0FSQlUycllGVGFLUU5yUnYtMlI1T2Q2ZUo4MVEzc3VJaFhIdGtDemFOR2ROY2VlRFFIM2FReFZRMkFVZUJYUQ?oc=5",
+  "source": "한국경제",
+  "source_type": "media",
+  "published_at": "2026-12-20T00:00:02+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "핀테크·디지털금융",
+  "sub_categories": [
+   "금융정책·감독"
+  ],
+  "tags": [
+   "디지털자산",
+   "규제"
+  ],
+  "score": 3,
+  "feed_name": "가상자산 제도",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "94992786b7e87ca0",
+  "title": "신용공여 이자수익 3조 돌파…빚투 문턱 조정 나선 증권사",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xNlZRSkNpR0VJdHUxUjVsVndqRFNPdERJYXFQWVhheWhuM3Q3Ul9vY2RSZzlCRGp6MEVlbVltNlVUdEJUMHJYQV9yeDRGSkY4MnJqY2dmaUZDeldvOHF0ZlpubkFRUQ?oc=5",
+  "source": "PRESS9",
+  "source_type": "media",
+  "published_at": "2026-12-20T00:00:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "증권·자본시장",
+  "sub_categories": [
+   "은행·금리·통화정책"
+  ],
+  "tags": [
+   "증권사",
+   "이자"
+  ],
+  "score": 3,
+  "feed_name": "대형 증권사",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "c7c57a75542c54d9",
+  "title": "카드사 무이자 할부 줄줄이 축소…보험·병원은 예외",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pNmViZDVFR3RNekdiUHZrTmJNRWc1NU50b2VCel8wSUZlcTZYdlg3dVEycVFjWG04NmUyR3FzckNMSnBSZ0JnRUNNeXdCelBvcmMtaHJ6dTZ3NVE0OWtHaUxqT09XZw?oc=5",
+  "source": "PRESS9",
+  "source_type": "media",
+  "published_at": "2026-12-20T00:00:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [
+   "핀테크·디지털금융"
+  ],
+  "tags": [
+   "카드사",
+   "이자"
+  ],
+  "score": 2,
+  "feed_name": "카드사",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "4b28bd651feb6241",
+  "title": "투자자 편익 증진 및 투자자 피해 예방을 위해, 증권사 디지털 플랫폼 가이드라인을 마련하였습니다.",
+  "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250562&menuNo=200218",
+  "source": "금융감독원",
+  "source_type": "press",
+  "published_at": "2026-12-20T00:00:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "증권·자본시장",
+  "sub_categories": [
+   "핀테크·디지털금융",
+   "금융정책·감독"
+  ],
+  "tags": [
+   "증권사",
+   "투자자",
+   "디지털",
+   "플랫폼",
+   "가이드라인"
+  ],
+  "score": 5,
+  "feed_name": "금융감독원 보도자료",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "금융감독원"
+  ],
+  "department": "금융투자검사1국"
+ },
+ {
+  "id": "169521767815cbbd",
+  "title": "’26년 4분기 혁신금융서비스 지정 정기신청 개시",
+  "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250563&menuNo=200218",
+  "source": "금융감독원",
+  "source_type": "press",
+  "published_at": "2026-12-20T00:00:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "금융감독원 보도자료",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "금융감독원"
+  ],
+  "department": "디지털금융총괄국"
+ },
+ {
+  "id": "de8f6464c052bd87",
+  "title": "고인의 계좌에 등록된 자동납부 내역 금융회사 한 곳에서 한 번에 조회한다",
+  "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250561&menuNo=200218",
+  "source": "금융감독원",
+  "source_type": "press",
+  "published_at": "2026-12-20T00:00:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "금융감독원 보도자료",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "금융감독원"
+  ],
+  "department": "디지털금융총괄국"
+ },
+ {
+  "id": "11e6e399a21fd528",
+  "title": "신한금융, 내부통제 이어 계열사 과반까지… 더 공고해진 ‘진옥동 군단’",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zWWo2dGdXU0FWTWt5b185OUlySWlmeWZrQTdiT0plZjh0a21aRVdFY01OeDNicHhwTVhybEdaSUdpTWhOYXRhS0REbFBPa2ZJUzZrWDkxVGFuTnRCYkVJOXBGUW41QjVK0gFsQVVfeXFMUDV1eFVPV1p6LXdlTm5GQ0JCdGVZQXJfRTAxS0JqeFNUYnhORWg3NkRfekIwbWg3NDJ4UEduTGdITEpTbDVFeTE4N0VCbTZ0a01OSE1WOWZHampka1o3LVlreTRBOEtveHVoVWRU?oc=5",
+  "source": "뉴스W",
+  "source_type": "media",
+  "published_at": "2026-12-19T23:58:58+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [
+   "은행·금리·통화정책"
+  ],
+  "tags": [
+   "내부통제"
+  ],
+  "score": 4,
+  "feed_name": "소비자보호·내부통제",
+  "relevant": true,
+  "companies": [
+   "신한금융"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "042c4becbe06cfbe",
+  "title": "농협금융 차기 회장 23일 면접…금감원 현직 임원 참여에 이해충돌 우려",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfM1RiZkpKVlp4OHVoS2hwcHJrYmYzaDdidklfY2U1bjBucVBaT0UtTlNVYm5PUmNXX3Z6UWFZdU5iTEJRMVprMW1rbHF5OUJ6bE9WeEV2c2VjMmowV25YcmZQTjk?oc=5",
+  "source": "서울경제TV",
+  "source_type": "media",
+  "published_at": "2026-12-19T23:50:06+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "농협·상호금융",
+  "relevant": true,
+  "companies": [
+   "NH농협금융"
+  ],
+  "orgs": [
+   "금융감독원"
+  ]
+ },
+ {
+  "id": "0a90db98c13a6936",
+  "title": "증권사 CEO 14명 중 5명이 68년생…세대교체는 각자대표로 진행 중",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yQkZYX2pyTFFwc2xKb1IzSXBNazBwZUhaa1dvUGVLR1UyR3Jyb3JLaVdiUk9GcjloclJYVGNQc2JqS2dDMFZjcXFRZzBtWkw3RE5OSGJaRUZFdjNJYnZET0Nzd3UwSWVDNl9V?oc=5",
+  "source": "대한데일리",
+  "source_type": "media",
+  "published_at": "2026-12-19T23:48:05+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "증권·자본시장",
+  "sub_categories": [],
+  "tags": [
+   "증권사"
+  ],
+  "score": 3,
+  "feed_name": "대형 증권사",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "2be920ed83606715",
+  "title": "농협금융 회장 후보 23日 면접",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wUnY3cWFJeTM1UzlJeXZYNzhtcF91bUkxcGlscThvV1BpSzBKYVRLQnpjMC1oNFNnd1F3ZVVqMzNrdDNvbURMelF6YVZoT1hiVk5oYTR4aEt5Ym9FQU9vQmpURVczNWdNTmc?oc=5",
+  "source": "전파신문",
+  "source_type": "media",
+  "published_at": "2026-12-19T23:05:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "농협·상호금융",
+  "relevant": true,
+  "companies": [
+   "NH농협금융"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "adaf657afac5d499",
+  "title": "해약환급금준비금 완화 가능성에…보험업계 ‘동상이몽’",
+  "url": "https://biz.heraldcorp.com/article/10974815",
+  "source": "헤럴드경제",
+  "source_type": "media",
+  "published_at": "2026-12-19T23:00:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "헤럴드경제 금융",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "b851715ad331ac07",
+  "title": "안주 없는 이선정…올영, 내년 성장분 78% '온라인'서 나온다",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56bnR6SXpFblJDT2tneURCVHpvdGRpUVFNUDNWTWRUTnVzekxHcUFhcmRFQlpsa1pxSFBpRWkwZERFcGQ0Qkg1UzdJTE5VS2ktTTRCaWVnTklQYUdGeDJaRE1wZ0JLd2ZJ0gFsQVVfeXFMUFdrWmtudWtNRWFVMU1wSVAza1VXS21BWGlLT1N4dk5zUndRSFR0eEZ4R3N6R1pSWUl3VGJ5OXJZX0lGT0dwN3VxX0VXMGZwdG1BeXR1cmJ3TWtja1pzOHlyTWlQYzhhUDV5SHNO?oc=5",
+  "source": "AP신문",
+  "source_type": "media",
+  "published_at": "2026-12-19T23:00:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "대형 증권사",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "d8c253264443ef3b",
+  "title": "농협금융 회장 인선 놓고 이해충돌·관치금융 우려...금감원 수석부원장 도전",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HZ29YUHdVU0FiNW5jS084LWwxN1ZyOXNPUTZVS3NVNElCTTZoRlRlaWdQMHRlTW43TVg0N3lOSi1WRDhMMnpHQ1U2OWpJX2xHcjF6WWpUSFV0Z1RQbVdoZmtkWGxaVVBaOXFyag?oc=5",
+  "source": "생생비즈플러스",
+  "source_type": "media",
+  "published_at": "2026-12-19T22:58:15+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "대형 증권사",
+  "relevant": true,
+  "companies": [
+   "NH농협금융"
+  ],
+  "orgs": [
+   "금융감독원"
+  ]
+ },
+ {
+  "id": "3978db939d318dec",
+  "title": "농협금융 회장 후보 23일 면접…금감원 수석부원장 포함 '이해충돌' 논란",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QOUtCVFU1SnB0dW4tYjB6X1VGNnVSdE9waVMtV2JEekQzYzhic19FaE8tSUNSYVVwNXNkTDVMdkRXanYtdXFmQnd3V1JDSXhwTHo3QTlONnJHWDg1VXNzRUk1QkN4Z3JH?oc=5",
+  "source": "공감신문",
+  "source_type": "media",
+  "published_at": "2026-12-19T22:38:28+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "농협·상호금융",
+  "relevant": true,
+  "companies": [
+   "NH농협금융"
+  ],
+  "orgs": [
+   "금융감독원"
+  ]
+ },
+ {
+  "id": "a3c8ee458c267cff",
+  "title": "집값 하락·성장 전망 상향에도 내년 대출규제 유지 가닥",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBST2JFWE1fak93SF9HYzkxVmpVSmxGTHFKcnFVcmQwWS14cXdhZThtUHMyVDJLS1N4NEJ0LUgyM0VpdlhDT3RTLXc4RTBKUjJfT05kRUJLMlB3WDB6QV83d19qZ3A?oc=5",
+  "source": "Dosya Haber",
+  "source_type": "media",
+  "published_at": "2026-12-19T22:32:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [
+   "은행·금리·통화정책"
+  ],
+  "tags": [
+   "대출",
+   "규제"
+  ],
+  "score": 3,
+  "feed_name": "가계부채·대출규제",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "ef88472d273ae3df",
+  "title": "지금이 저가매수 타이밍?…코스피 4800~5800 [주간 증시 전망]",
+  "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdkpNQzlzMDhvOVo3c25CN0pUdGxHM2NzelFja0p0RExnRmdxRFlpcldQVWNFUUdNbWhvYThpc1NfenAwcDMybjJ3ZGl0MndkXzAwTDM5Ymp6SGx3bmxnUG96WjRNcDl6Q2ctejVvMTh5SkZmQTdOOG0wdEdJSmU1anJVWVozUVRpclRneXc1RE9OaHRoOGRpUDFRRWNZdldHRnRiczcwbW5tb3lhTnZYdGhLRlBVWWR0Q2pxejVSb1p2U1ctQWFWQnlXSjZoc2ZUcTZIVS1oNWdVSGtyZnVlYmJpcmp4VkdtQi1qMkh0bklCY1ZVeVBvdA?oc=5",
+  "source": "데일리안",
+  "source_type": "media",
+  "published_at": "2026-12-19T22:00:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "증권·자본시장",
+  "sub_categories": [],
+  "tags": [
+   "코스피",
+   "증시",
+   "매수"
+  ],
+  "score": 2,
+  "feed_name": "대형 증권사",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "90aec1b1f67919a8",
+  "title": "서울 집값 꺾였는데도…금융당국, 내년 대출 규제 유지",
+  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1YNDZKOHN3MUR4eVc3RkRsOFZTbDA2elJCbFBqSG8ySTZ6dFZ3VnJzc1JudXVlZ1d5bHV0VC0ya25XbHQ2MHdyZ01yRQ?oc=5",
+  "source": "재경일보",
+  "source_type": "media",
+  "published_at": "2026-12-19T21:51:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [
+   "은행·금리·통화정책"
+  ],
+  "tags": [
+   "금융당국",
+   "대출",
+   "규제"
+  ],
+  "score": 4,
+  "feed_name": "가계부채·대출규제",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "1adfb84d4155eaf8",
+  "title": "농협금융 회장 후보 23일 면접…금감원 현직 임원도 참여",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hNUc5MkxaRjAxdFAxV0NTV3FXZ3hkTTFOZFpjME50WlNpbjdYNGhMMExhdmY1SWx5Skswb0xTLW4yQlJRaHdlVTZ2UkFBa0E3MzVnS3FoQUR5WVHSAWBBVV95cUxOak9nZmJoWmEza29hUWpEOWh0LTFJc1hGWDFXa0JJUFlVbklEbUtWbDJkT1hpYV85X3lxbHJoaTNCd01GZ2kzcERScXl1NWNMaXhQcmYwQ1M5ejdfR0FGT3I?oc=5",
+  "source": "연합뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-19T21:45:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "금융감독원",
+  "relevant": true,
+  "companies": [
+   "NH농협금융"
+  ],
+  "orgs": [
+   "금융감독원"
+  ]
+ },
+ {
+  "id": "43f5de56eb50beb4",
+  "title": "농협금융 회장 후보 23일 면접…금감원 현직 임원도 참여",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fclg5MG1FLTJXQk1QZXZNOFd6MmZOS1N3VEJuN3lqOWV0R3B2Q3lvTTE1aG53WERONmc5c2xfc1V3aURGa01neFBHbUJQX1pkaXc?oc=5",
+  "source": "매일경제",
+  "source_type": "media",
+  "published_at": "2026-12-19T21:45:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "금융감독원",
+  "relevant": true,
+  "companies": [
+   "NH농협금융"
+  ],
+  "orgs": [
+   "금융감독원"
+  ]
+ },
+ {
   "id": "b7077a8c81cfdad2",
   "title": "집값 내리고 성장전망 밝은데…내년 대출규제 어떻게",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oREpqQ3BUREhYNEZBUjY1ckxNTlNMSk92dFN1QWhHYW1yd01PazRobmpWa2ZNemRmd1J0YVRsSmtTZTRtTHlEeW5JRmJqZzhtdDNncjFRTTVaRU3SAWBBVV95cUxQMUJ5a3NJSldFSEpidXJrUm1ZM3dnLVVDaUVpbHpxVE8zOEdrNE1FV1RCWW53YnZEZ1Z6alNBbXZVOE9kOXhJYzFQaUdVQnpjUThxdld6ZENXTV9PWlllTFM?oc=5",
@@ -537,6 +3329,31 @@
    "코인원"
   ],
   "orgs": []
+ },
+ {
+  "id": "3ea810ec45890640",
+  "title": "BIS, 한은 세종 이전 논란에 \"중앙은행 독립성, 통화정책 보호\"",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZXhhWXN6cXp3TjlseWQ4VHJsZS1JMlJBSXNSc0pwMTB5YkxCZVA3RW9ZdF9IbzlMTTlXV2ZGakUzZWNDVlh6VkV6a01pSHRJeUozT2c3Ujh2UVRmQ0JRUnJtSDNWcldxaWgxUjBONTNTUjl1Vm0tQUdOYk83NmdBV253?oc=5",
+  "source": "아시아경제",
+  "source_type": "media",
+  "published_at": "2026-12-19T06:29:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [
+   "금융정책·감독"
+  ],
+  "tags": [
+   "통화정책",
+   "은행",
+   "정책"
+  ],
+  "score": 3,
+  "feed_name": "한은·기준금리",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
  },
  {
   "id": "73ced0b7eee6676a",
@@ -1148,6 +3965,47 @@
   "orgs": []
  },
  {
+  "id": "52abb1a0190b0de4",
+  "title": "은행 수신 95조원 늘고 상호금융 22조원 급감 확인하세요. 새마을금고·신협 무슨 일이? > 뉴스",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZRUZ0eFpGekZEcFI3Zl9oNDZJbnc1QVhxa0VXelRGa3Q4VGZ5Zmk2TDBQVV9WTFBnSFVzOFJ0Uktzdm9DSTJRckp0ZzRaUmlVZ3c2NXhrblpwOFMxbS1BZ0JaR1Vuc1NkYWgwbU94dzY5NUNGUHg4S1piVFE?oc=5",
+  "source": "진해신문",
+  "source_type": "media",
+  "published_at": "2026-12-19T00:57:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [
+   "은행",
+   "수신"
+  ],
+  "score": 2,
+  "feed_name": "농협·상호금융",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "868093122370d713",
+  "title": "[속보] ‘한은 지방 이전’ 반발에 李 대통령 “국가정책에 협조하길 바란다”",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9URVF4Tm1pbW4ycldTOF9HQ3RsSUV4ZkVSV05nUFJJa0RUeF9DYjY4OTFoSkRVUmNMRlozZXBMZ3NBdlh2blN1Tnl2bEt3LV9FZ3cwWmd0TXo?oc=5",
+  "source": "세계일보",
+  "source_type": "media",
+  "published_at": "2026-12-19T00:55:57+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "정책"
+  ],
+  "score": 2,
+  "feed_name": "한은·기준금리",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
+ },
+ {
   "id": "1aa4b73ceca69f3a",
   "title": "강호동 농협회장, 신규직원 부모님께 감사 선물 전달",
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VUk52b2NPMC1hVXR0Zk9oZ3EtelRTc2xvUEVYcVhTVVhQY3MteTVkTXJsQ0xIeENFTkpDY2ZoUUx3WnlfNTlTRngzcDVaRFBJdmdha3psSmU4TGxjdXR5N0xrVjIzakl4OGow?oc=5",
@@ -1274,6 +4132,31 @@
   "orgs": []
  },
  {
+  "id": "23ff84a80aeb0f57",
+  "title": "4대 시중은행 해킹 피해 잇따라…금융위, 5대 지주·은행 소집",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzWjg3SXdPVHhfXzFsYldiclhVX01pY0JKd3dMV3RWYUJrRS1kRmh3a2V1WlZMdFlXN2Y4Q2xTVkc0MXFiZTcxZXBzVVNpdmVlSko3RWVHbUFMS0hxeUVXcUcwSXhMeE9oLXpn0gFvQVVfeXFMUGlFd0dmc19OSkFTQWRSY1o5VUhBWWRvVEdCcXRqTUxsSXUyTHZlZzVvT2t1MlZUMFBGSnZET0VDa3ROcmFQbk9xLTZtdUJnMl9JbmxCWXdKa0EzUGF6QWo3bXBENjk3N2VqM0ZwcllR?oc=5",
+  "source": "더퍼블릭",
+  "source_type": "media",
+  "published_at": "2026-12-19T00:05:08+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [
+   "은행·금리·통화정책",
+   "핀테크·디지털금융"
+  ],
+  "tags": [
+   "시중은행",
+   "해킹"
+  ],
+  "score": 3,
+  "feed_name": "5대 은행",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "금융위원회"
+  ]
+ },
+ {
   "id": "96c2b48e67be08fd",
   "title": "[IPO챗] 내주 인터엑스 등 4개사 코스닥 입성",
   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4WGJaLTdtbm03cXpNVmI0OUhkblgzVjltWlY1WGtfdDY2SzA4b2lDZ0Y1SXR4NWp6QXVMaFJXU3pCZkNTT3p1b1hXem1GbkVxS3c?oc=5",
@@ -1392,6 +4275,30 @@
   ]
  },
  {
+  "id": "18a1e16a026b62ca",
+  "title": "우리은행·SC제일은행서도 개인정보 유출...은행권 해킹 피해 확산",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TM2lfc0lBY1piT08zV1RKdVdnSFJBZjVzbmtudWFvdzJnTnVLcDV2SFBwZFNRVzg5SDNkZkc3TFhRdlNKeURBdlJOa0FRdnQtZERnUXBKSl9oRldXZkc2azlDZnBBZTNhaWs00gFvQVVfeXFMUFJzQ0RwbXdKQ0pNWFQ2cDhEN1JxVXVmVXdtU2xOYmV1WGJwdXY3RldVMGg3SXI4YTlVTjdsUkxCNEMtVnloanc5RDhMUVNzc1BuLWF6UXVhQkVhdlBoYUNmcXJYeGJBd3NueFI1OEpJ?oc=5",
+  "source": "더퍼블릭",
+  "source_type": "media",
+  "published_at": "2026-12-18T23:57:20+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [
+   "핀테크·디지털금융"
+  ],
+  "tags": [
+   "해킹"
+  ],
+  "score": 3,
+  "feed_name": "5대 은행",
+  "relevant": true,
+  "companies": [
+   "우리은행",
+   "SC제일은행"
+  ],
+  "orgs": []
+ },
+ {
   "id": "32aeef88dd7dbfed",
   "title": "무안군의회, 농협중앙회 등 공공기관 무안 이전 촉구",
   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ma2E4U0diSkFPaXdQZ3djdU1mMFpNZDhjYnAzckQwSkpWcWE0NGxiWmwyZHBrUGRpOXRkWnJ6Z3FtUXptSjlCb1JjYTRkX3ZTRVBMMTM3U3c1cWl2Vmx2bWZGZm53NF9LNENsbVlzYw?oc=5",
@@ -1444,6 +4351,32 @@
   "feed_name": "헤럴드경제 금융",
   "relevant": false,
   "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "a499d1578f1c00a5",
+  "title": "은행권, '건전성·보안' 이중고… 연체율 10년 만에 최고, 우리은행 1.4만 건 유출",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nQWg3bWtRSmFodVIxZzRKTjJwLTFTWDNTN1g0ckNseV9RbjRFNjc2bFZOTEUweFo1eWgwdTlNMERyV0sxUjk4eV9PMFhFTERacUdFZWc3V3R3eU5XcE5DRXh3ZVB0cTdEd2fSAW5BVV95cUxOTHdDN19udjQ5M05QdVlRUjJJUW9acG5MNXFtbGVhbE1qemFYblNjY0xkM2ZtZnN1SUdfcEkySy1YUDE4Nk9RNWl2OXVVWmZOblh0MlRLQ296SUhMa2xZa3dQVzYtX25IODdUd0xGdw?oc=5",
+  "source": "한국인터넷뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-18T23:21:14+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [
+   "은행·금리·통화정책",
+   "핀테크·디지털금융"
+  ],
+  "tags": [
+   "건전성",
+   "보안",
+   "연체율"
+  ],
+  "score": 2,
+  "feed_name": "5대 은행",
+  "relevant": true,
+  "companies": [
+   "우리은행"
+  ],
   "orgs": []
  },
  {
@@ -1620,6 +4553,25 @@
   ]
  },
  {
+  "id": "0b9e4d897ae0c3eb",
+  "title": "李대통령, 한은 지방이전 집단 반발에 \"예외될 수 없다, 협조하라\"",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CYlJsZVczclVpa2dXS2FTNGNJTGp6QXBHZzVaUGVYam5GYjAxVnJLdGQzNU1JanlvUXY3VDFxbGtWSVRsSHprY1Z0TnBIalVkWXdzWkRVRlhWM1E?oc=5",
+  "source": "뉴스1",
+  "source_type": "media",
+  "published_at": "2026-12-18T19:58:50+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "한은·기준금리",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
+ },
+ {
   "id": "f08cdd15ba942e7d",
   "title": "뉴욕 연은 총재 \"물가 압력, 공급서 수요로…금리 더 높여야\"",
   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhN1JLU2RlZEl1N1VVWkdMbzFWMjZYR0R6Ty1TTm5FaWtDS3B5bV9heXBfa1lYVGRfUEpyZW92RTFNQ0pudG9RTDlNZVJJcDR6aE5iSC10c0JCVTdP?oc=5",
@@ -1658,6 +4610,32 @@
   "feed_name": "한은·기준금리",
   "relevant": true,
   "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "53758535ff0a69fb",
+  "title": "우리금융, 정보보호도 내부통제로…한국씨티은행 출신 보안 전문가 영입",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00REZYR1lSbVdqaUxWaXZOQ3R5MF8yNENDUVcxMVA2UmUyaWZQOW9ZS1JZajhFNlZOeTljdGNwVF9VTWs4S3pVLWF1TVF5c1IzcDFtRHpwTnlLN2hfVGpkM9IBb0FVX3lxTFBXckpQN2tHVjA5SWpzcU55bVBHaUoyNkZ3VlJWRHRoRXIyQXZhbkFPZVBmS2RFSXAxSjBmY3dkSnF6QlZFNEhIUk5Tb1JRM2hkQkltdV9BcHI0Q0ZDTHVWTFRnTjhOamJhcEpGUWhzaw?oc=5",
+  "source": "토요경제",
+  "source_type": "media",
+  "published_at": "2026-12-18T14:08:26+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [
+   "금융정책·감독",
+   "핀테크·디지털금융"
+  ],
+  "tags": [
+   "내부통제",
+   "보안"
+  ],
+  "score": 4,
+  "feed_name": "소비자보호·내부통제",
+  "relevant": true,
+  "companies": [
+   "우리금융",
+   "한국씨티은행"
+  ],
   "orgs": []
  },
  {
@@ -1920,6 +4898,25 @@
   "orgs": []
  },
  {
+  "id": "7dbf84330c0b46bb",
+  "title": "강호동 농협중앙회장, 신규직원 가족 감사 인사",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PRHVPNkxGTUZDbEw0eTM4VG1heU9HSDRKdGtRR1NvcEIwUzVNR2dqWHVvMGdVeHBqTVlsMXlJNjFycDF2MFhJVV9XZFJIei11X3VTNm02YTNUZHh1aHN1endUOS1HeVdw?oc=5",
+  "source": "www.ecojournal.co.kr",
+  "source_type": "media",
+  "published_at": "2026-12-18T11:41:11+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "농협·상호금융",
+  "relevant": true,
+  "companies": [
+   "농협중앙회·상호금융"
+  ],
+  "orgs": []
+ },
+ {
   "id": "f115e4450c884411",
   "title": "강호동 농협회장, 신규직원 부모에 감사 선물…“농협의 새 가족 맞이”",
   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTTlltU1FBSHVtbTNveUJWRHEteWFHQmlBNzdyb3lvNnllTUZsNjhVOWdOaHJNbmE3V3h6ZmJiZVpBNXN4YjgyVmVIbU1FdVZfcWVFazIxWGxqc2RMNHNlaGVUWGFjSERXdWtMTmJuSzNrUm1nQm5UcjcwSy0?oc=5",
@@ -2085,6 +5082,25 @@
   "score": 2,
   "feed_name": "농협·상호금융",
   "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "d189cee426cd1102",
+  "title": "DSR제강, 순천시에 이웃돕기 성금 2억원 기탁…18년간 누적 19억원",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03TGJNcmh0U252dFZXbFBJSlRUaHJRekdFemtXbFdfMTV2WS16WHVzVnNLc1RtbHpZLXJ5LTV6cmw2NERqa09TS2gtV0tIekg5dnpPeWhXMUVMZTRnMjBWRUZzaEhVU1F6OHRvaQ?oc=5",
+  "source": "작은뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-18T11:05:56+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [],
+  "tags": [
+   "DSR"
+  ],
+  "score": 2,
+  "feed_name": "가계부채·대출규제",
+  "relevant": true,
   "companies": [],
   "orgs": []
  },
@@ -2756,6 +5772,25 @@
   ]
  },
  {
+  "id": "7133822b2c9e96a5",
+  "title": "한은 본점 지방 이전 공방…노조 1400명 거리로",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BT2s2RGVodXBGaFFYeEJDUnVNZmVPX0xTZ2xiZkN3czE5X3pENWJXZmVRTHlmTVBOdVpHWnVJMDRkTDlmbjljU3FMdDF5cmVxb0N4RkJuaXBnTHNHeEE?oc=5",
+  "source": "뉴스톱",
+  "source_type": "media",
+  "published_at": "2026-12-18T08:36:32+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "한은·기준금리",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
+ },
+ {
   "id": "a6f4c8975b972ca0",
   "title": "[임종룡 2기 우리금융③] 우리은행 해외법인, 4대 은행 중 홀로 적자…동남아 3곳서 858억 순손실",
   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SSnhDaEh6aVFzNzlXM0NDZ3AwRFpvRDZzUjIwR0xmU3lsYTM1dmRNdnVrUXVIM0dhUWFGUVdOZGxpZkNWSkJqVWoxUXBzWHcyMkYwTmhxYXg?oc=5",
@@ -2791,6 +5826,23 @@
   "score": 2,
   "feed_name": "가계부채·대출규제",
   "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "5f4084b65cd94fc5",
+  "title": "강호동 농협회장, 범농협 신규직원 가족에게 감사의 마음 전해",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53ZWVsOXlhWG5hQW5fSUdBT3MycmJKSnFEay05ZFBfd2NCd1ljaFZrUkZsTkk1U2Z3VmNLbkU2cWVsei14cXdnQk1odWJ3aERTelJseUZCTGJRckI3bWhPctIBWEFVX3lxTFA2X2tKd3NtQjRaX0xuVV8zbHg4REU2VFBpVXhWUUlTTXlIakFUakJ6SHB1WTc2cXNSckRLak1ieWZDQnZXLVo4dURHNzBKTFFucFpaX2pQV0Q?oc=5",
+  "source": "로컬세계",
+  "source_type": "media",
+  "published_at": "2026-12-18T08:32:01+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "농협·상호금융",
+  "relevant": false,
   "companies": [],
   "orgs": []
  },
@@ -3077,6 +6129,68 @@
   "orgs": []
  },
  {
+  "id": "5bb38a6d730b37ec",
+  "title": "[2026 대출시장 리포트(上)] 가계대출 조였다 풀었다…총량규제 1년 성적표",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKV3FjY0tYcGpob0RIeXIxcnFZdWpCcVdvWVJEZzdnZ1NLdnZEZTJkTFA4eFRHb0dLV1E3N09mb2NRcVExUTNtSWRUaC0ycVBWUEFzLXpnMG0wQ0hEUmc?oc=5",
+  "source": "뉴스투데이",
+  "source_type": "media",
+  "published_at": "2026-12-18T08:00:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [
+   "금융정책·감독"
+  ],
+  "tags": [
+   "가계대출",
+   "규제"
+  ],
+  "score": 2,
+  "feed_name": "가계부채·대출규제",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "16d94ba337923cf7",
+  "title": "[파이낸스워치] 국민은행, 리딩뱅크 탈환 실패…세전이익 격차 더 벌어지며 '이환주 호(號)' 시험대",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WUG9rNnpjMlZ3MzBWUTg0bDJFTHM1cXNiSldfT1BYU1hhWjJ4VldzamN6YkpxenlqRTRMdE1FLUwwRGl4emJHY3lDdFFkMTJtbk1LZm9QNzJSbjI4NWlhZUdSaVRRaU9BelhqUGpmVXpHd3ZRR1Aw?oc=5",
+  "source": "이코노미트리뷴",
+  "source_type": "media",
+  "published_at": "2026-12-18T08:00:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "5대 은행",
+  "relevant": true,
+  "companies": [
+   "KB국민은행"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "1f8cf346229e2275",
+  "title": "공공기관 아닌데…한은·과기연·농협중앙회 등 ‘지방 이전 논란’ 확산",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16VFdrc2J2Vy1OVTljb1RuY1JUWTR4dE16S29WWWJNUnpCbk53M082N2JBeUxtQlduaHpmRDRCUXJHNHk3OVNRcU9sS1BZaFkwTHhMSDM3aTNjdw?oc=5",
+  "source": "농민신문",
+  "source_type": "media",
+  "published_at": "2026-12-18T08:00:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "농협·상호금융",
+  "relevant": true,
+  "companies": [
+   "농협중앙회·상호금융"
+  ],
+  "orgs": [
+   "한국은행"
+  ]
+ },
+ {
   "id": "9efbe12a00b1209e",
   "title": "하나증권, 한투 출신 박재현을 각자대표로 택한 이유는 [인사돋보기]",
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CRndSdzVhcm9nYldscXl4N3BPWGJ2Uk9qdGktZ29fT3dtWGkweERjaHJzem1rNzRlX1hfUktfbDJTaFQyX1Y1MGlBaGdvVE53MWc0aG9Na3k4QnpQTlFOT2pReTBmWmZ0Wkxz?oc=5",
@@ -3168,6 +6282,27 @@
   ],
   "score": 2,
   "feed_name": "가계부채·대출규제",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "bc226b58023bc7ab",
+  "title": "은행 대출이 상호금융보다 비싸졌다…? 이번에도 발생한 금리 역전 현상",
+  "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9VOEpZbEdkQjF6M2tfQjUwbWh3THNYSm9JeWtNYV81YXZuMERiaklSMDdRYUljZlJkbXk3eE5zcHNqeEM0bDczNnNn?oc=5",
+  "source": "뉴스N연합",
+  "source_type": "media",
+  "published_at": "2026-12-18T07:52:21+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [
+   "은행",
+   "대출",
+   "금리"
+  ],
+  "score": 3,
+  "feed_name": "농협·상호금융",
   "relevant": true,
   "companies": [],
   "orgs": []
@@ -3751,6 +6886,25 @@
   "orgs": []
  },
  {
+  "id": "d8e4e5141f80f340",
+  "title": "순천 DSR제강 2억 원 기탁…18년간 19억 원 누적, 저소득층 지원",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XeE5YNGRTSDdITVFiR3drOG1qZUlEMGUtbWpscjdXYXd3MmluNHcybVpsMDlhUEU5aTlsM0lZeGtmaHJGWFpVRjBQT0g4UXlfbFY2RUtITUU1ZFV3RTZwd0FuN0tTN3RCbVU5dA?oc=5",
+  "source": "한국사회복지저널",
+  "source_type": "media",
+  "published_at": "2026-12-18T06:44:10+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [],
+  "tags": [
+   "DSR"
+  ],
+  "score": 4,
+  "feed_name": "가계부채·대출규제",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
   "id": "597289edb2239dcf",
   "title": "반도체·AI에 베팅한 대기업…조 단위 빅딜 잇따라",
   "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=03362006645679832",
@@ -3946,6 +7100,27 @@
   "relevant": true,
   "companies": [
    "카카오뱅크"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "f7c4c49c6e4bc0cc",
+  "title": "조달비용 뛰고 대손비용 늘었는데···신한카드는 왜 ‘사잇돌대출’에 먼저 나섰나",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1dWt2VmJtQTRISkNXN1FHQUI2VUhucnptejFzemN4VGdyQWZvTmxfRkkwell1X3JuaWdhM1FXSG9qN1poTkdyTjRSUUtEWTRtWEg2YTk3eFJpWlNLTHZPWU1jUXh0MlljQzRVNTVXbFF2d9IBdkFVX3lxTFBfNV95MHlfdnRTMDQ0OXAyYlVRRkJ0NmJLOGlrOU01Vm1zSnZBSHg1LTJNd1Bwd2xFMm00ZU5wYWNPdDFGbmFiT1doNm5LbGNUbzhJSndpcm9YM3FrYkdPV3A4V1JrUzhIWVFGX2E3WUNlcTNrUEE?oc=5",
+  "source": "시사저널e",
+  "source_type": "media",
+  "published_at": "2026-12-18T06:33:06+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [
+   "대출"
+  ],
+  "score": 2,
+  "feed_name": "카드사",
+  "relevant": true,
+  "companies": [
+   "신한카드"
   ],
   "orgs": []
  },
@@ -4412,6 +7587,25 @@
   "orgs": []
  },
  {
+  "id": "f452ead56fc747eb",
+  "title": "강태영 NH농협은행장 후임 인선 임박…20일께 최종 후보",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03ckNuU2l1UGJGNzhMVy1rVnF4bVVUcE10R3oyUVpJbGdncEhGSGF6cWRjNzJ3SDVoSnROanBVM0V4M0JPYUc4S0YxQWY3SElBQU5Rb19Ydmt2cTBkUjdqQ2lZbE81YknSAWtBVV95cUxPZjNxeTlTTWRKT0VDc2NjWlNocWw4eU9rVEQxMXJESkE0SjBaT29oM1ppMjJVX2kzNmNCcXVCbENPM1FXN3pjVUdqRXBEN1ZoRW0tM0ZUZ3FPWHlQVVRPeVhXc09uckpTa0FZYw?oc=5",
+  "source": "CEO저널",
+  "source_type": "media",
+  "published_at": "2026-12-18T05:36:11+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "농협·상호금융",
+  "relevant": true,
+  "companies": [
+   "NH농협은행"
+  ],
+  "orgs": []
+ },
+ {
   "id": "32507e9a4b3ed0dd",
   "title": "토스증권, 장애인 일자리 창출에 힘…굿윌스토어에 2000만원 기부",
   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YbWpxVXE1RjByNkI2R3ZGdUw5dGJBaVkwSHY4bmV0cVV5YzI5bDJTY0l3SjkxdDZBRWRIdTk3U3lQOUh5TUFnV3lqQ0o3dFlvalE?oc=5",
@@ -4860,6 +8054,26 @@
   ]
  },
  {
+  "id": "baec1a5903d25fcc",
+  "title": "한은 지방이전 집단반발에 재경부 \"파업 언급 과해…공공기관으로서 책임있는 자세 필요\"",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ETUlwdWhTMmpIS3pZR1JYX3A0alpla0hPNnZzdlFiRXlIU0dVN1RnQklnaEx2dUxSc3haaXJNTUZmTmt1MEhiZUg1VUdpUXktaDROSVpTLU0tdw?oc=5",
+  "source": "파이낸셜뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-18T05:00:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "한은·기준금리",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "한국은행",
+   "재정경제부(옛 기획재정부)"
+  ]
+ },
+ {
   "id": "8190c815548891cb",
   "title": "이창용 전 한은 총재, 지방 이전에 우려…\"한은, 금융 중심지에 있어야\"",
   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fR2JUdFFLNnpBMmtuaTBXOXBBOHpoM0l5VGhqb0xHcEYycTlsQWhmUVZhbFN3QWRXZUtfSGVqb3lfdTVkOHp0c25CN25rN0l0QWRIVmtTRjVwaUpyTlNva092TDRLd19WMXdJYVhn?oc=5",
@@ -5189,6 +8403,30 @@
   ]
  },
  {
+  "id": "194e751b16771a1e",
+  "title": "일본은행, 기준금리 1.5%로 상향… 통화정책 정상화 속도",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01d2F4ajU3TkdxNEJCTVhaMi1hc2FVQy1EYnluM21TTFNCUjF1NTJWVlRJeENMX2NQNlVPYUluVlpqTU1SSFFVaW9HVGdENW1kOG1KS3dNVTZ0MWQ2Mk9pMmw5OA?oc=5",
+  "source": "미디어워치",
+  "source_type": "media",
+  "published_at": "2026-12-18T04:01:05+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [
+   "금융정책·감독"
+  ],
+  "tags": [
+   "기준금리",
+   "통화정책",
+   "은행",
+   "정책"
+  ],
+  "score": 5,
+  "feed_name": "한은·기준금리",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
   "id": "ff0e661ef6a85df7",
   "title": "[금융사 해킹 쇼크] 우리은행, 25개 부서 머리 맞댔는데…왜 뚫렸나",
   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCZEdIUV92LXdUZEYya1d2VjNweDBtZElIX0lleVg3NjVzY2pRYVpudFJBT1YxV0JpckFOMExyblpBU0E3VW52QlpFWkJTalhrWkZlc3JmTUJuMWx0NTI5dU1qeDlqLTRj0gFsQVVfeXFMUDRwX05oanhTbS03WnlMUWw2ckRjYVFzcXR4Vk5wb2s1akpfM3QtbGFLMVFSdk5CUkVLRUt3eWpaaHZjbTdweTlqREJhbV9JRXRoel9pRFg4NG4zdGRDc1hNTTVvazhGU2hmamI1?oc=5",
@@ -5373,6 +8611,27 @@
   ]
  },
  {
+  "id": "ef12a320dfdc60f5",
+  "title": "한은·국책은행·농수협 싸잡아 지방으로?... 금융노조 '혹독한 대가' 경고",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtcnhndFNLV2RFNm4tSkZ6R2pfaXVCYUVueTZyYXJqVER3Z2dRSTBXeGtTSjMzaDB4c1dUSEVwN2ItMzk1ajhCOU0tUU96SkN1NExxZF9YQm15b1ZiLURBQnRLcVY1QWNaYVFj?oc=5",
+  "source": "디지털포스트",
+  "source_type": "media",
+  "published_at": "2026-12-18T02:39:57+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [
+   "은행"
+  ],
+  "score": 2,
+  "feed_name": "한은·기준금리",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
+ },
+ {
   "id": "d5415e9599bfa928",
   "title": "현대해상, ‘선박 사이버보험 도입’ 위해 MOU",
   "url": "https://biz.heraldcorp.com/article/10973906",
@@ -5495,6 +8754,27 @@
   ]
  },
  {
+  "id": "26431af027e3da7f",
+  "title": "갑자기 불거진 ‘한은 지방이전설’에…국책은행도 덩달아 '긴장'",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tWmcwOTRJX0U1WW5hbkMtTmwyT3hCaG9UWkhiVjVJZGhYYm5BWFEwUU81aHl3em1tM3ppaURWTUtZM2J2OEFjcHdrNlJRNEF3ZWpHVmRkYUJsYlVDNEE?oc=5",
+  "source": "뉴스투데이",
+  "source_type": "media",
+  "published_at": "2026-12-18T02:25:23+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [
+   "은행"
+  ],
+  "score": 2,
+  "feed_name": "한은·기준금리",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
+ },
+ {
   "id": "0fff05d46cc8647f",
   "title": "NH농협카드, 유니온페이와 해외 결제 최대 10% 할인",
   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlVDBSRzcxaTk0dzZOU3V1VGR3aElKWjVHaHVlY1NlRzUxUnFMUVAwdmp0TjZvWC1HTnVsUl9Yd0ttS0ZUNktyYXJNT2FsUDNlLTNNQmt3UmM0QdIBVEFVX3lxTE1menNjSnlweVRvX1l6WUZ5UmZiOVczUWN2cWN6U2NmdzhpUEVRR3cxYWM0dFQ5d09hY1YydURGS3o5b2tRWXJWRnpwV1NKYUtQSjFPcg?oc=5",
@@ -5601,6 +8881,30 @@
   ]
  },
  {
+  "id": "3198cc75a809bcb3",
+  "title": "우리은행‧SC제일은행 개인정보 유출…은행권 보안 비상",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HRXlRRnR0cF9iNnlOOEx5amZmMzdDeEE1aWdYelJuZ09sUWlhWjR0OVVxemNpZlBwaldXR20ydzlTN21ncGItY0pPSVJHalBLOTlZTWprQ2tuUDZWZGh4b0k2bktWaVlhQ0J5Vnc5dnY3dTJtSzZ2ZdIBckFVX3lxTFBrdjR6NEZjSDVlS3V4d2tMUkVaQWJWWDRXcEwwM3RlMlBUZERpeHR5a2Y4SF8tSU9ySklfaEJvZ3lKNjVXVTlNMU9pZXFxTmNqdlA2SUhnblRLTnJxZGphalNXMTM3bmNDT0xiSktzZVdBQQ?oc=5",
+  "source": "일요주간",
+  "source_type": "media",
+  "published_at": "2026-12-18T02:07:07+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [
+   "핀테크·디지털금융"
+  ],
+  "tags": [
+   "보안"
+  ],
+  "score": 3,
+  "feed_name": "5대 은행",
+  "relevant": true,
+  "companies": [
+   "우리은행",
+   "SC제일은행"
+  ],
+  "orgs": []
+ },
+ {
   "id": "d53b4362f811492e",
   "title": "라이나생명, 국내 보험사 최초 AI 비서 ‘피클’과 협력",
   "url": "https://www.sedaily.com/article/20128361",
@@ -5635,6 +8939,56 @@
   "tags": [
    "보안",
    "은행"
+  ],
+  "score": 3,
+  "feed_name": "5대 은행",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "금융위원회"
+  ]
+ },
+ {
+  "id": "192f586fc7aef473",
+  "title": "AI 해킹에 무너진 은행 보안 공식…4대銀 모두 뚫려, 핵심 DB·금융망도 위태",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYzBLTkE3ODg3R3FmdkxiMUkzdFhZaEhlOXlYeC1FNzhrdFhwZTNWZlVhcXZzRlB3eGIzNjFZLUwzTmJzMzN3cmZhUktkeFRZR2hmbUx1Q2I0d0tNc0kxQkpUMHg3cGJQUVY4LUwzVHBndEQ0ZFo2ZE4zdTljeDlobld3?oc=5",
+  "source": "아시아경제",
+  "source_type": "media",
+  "published_at": "2026-12-18T02:02:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "핀테크·디지털금융",
+  "sub_categories": [
+   "은행·금리·통화정책"
+  ],
+  "tags": [
+   "AI",
+   "해킹",
+   "은행",
+   "보안"
+  ],
+  "score": 3,
+  "feed_name": "5대 은행",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "e79181e64f0ff334",
+  "title": "[S-이슈] KB·신한·하나·우리 해킹 비상에 22일 금융위 소집... 은행권 보안체계 수술대 오른다",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vSHNDcjh0UFA1Vk1kbGtHNWpuc1FoWHpXODhmUzVNVnc3SnkzeE5XVm53SGVxWWpJU2plT01lOGxzY2VITEd6X2t3ci0tVEt4c3Zyc2tDYzZIRDdnSzZ3cFZ3TENwNDBKbXV6dUxR?oc=5",
+  "source": "S저널",
+  "source_type": "media",
+  "published_at": "2026-12-18T02:00:53+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [
+   "핀테크·디지털금융",
+   "은행·금리·통화정책"
+  ],
+  "tags": [
+   "해킹",
+   "은행",
+   "보안"
   ],
   "score": 3,
   "feed_name": "5대 은행",
@@ -5732,6 +9086,28 @@
   "relevant": true,
   "companies": [
    "우리은행"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "b0b4a76c3b2ad4f1",
+  "title": "은행 예적금 금리 줄인상···농협은행도 0.15%p↑",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5veGdNNUdxUkxodzJPMWdZMFBzQURVYTJUZE9SdHdDWVBJSkx6NVNFZjRZRmlvQWFEX2xXaWd0NVgyTDFJSUh3ZnRJTGZWV182Z1AtVUNMQ2ViYlN5UFlIT040RlVPWGpua3c?oc=5",
+  "source": "서울파이낸스",
+  "source_type": "media",
+  "published_at": "2026-12-18T01:59:01+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [
+   "예적금",
+   "금리"
+  ],
+  "score": 3,
+  "feed_name": "농협·상호금융",
+  "relevant": true,
+  "companies": [
+   "NH농협은행"
   ],
   "orgs": []
  },
@@ -6046,6 +9422,25 @@
   "orgs": []
  },
  {
+  "id": "1dc532428a0d35c9",
+  "title": "공영민 고흥군수, 농수산물 4년 연속 1억달러 수출·스마트팜 성과로 ‘2026 농업발전혁신인상’ 영예",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wS1VSVlNOenhkdXEyQTk2QUJvWmQ0Y0htTVRuWW9sQ0Rzc19GeHNRbWo3WmJRSWo0WlhEOHl3eGJCQUNsT0tTSnVaUkVmZFhORHlmUGdLMUFMbklSaExGS0N4UEowVnfSAWtBVV95cUxON211dU1oYkZqZUczZThaUFNZWUt5MkF5WEx6eDlab3VpOVJ5ZVJVY2N0LTQybXpRWEFFWHdEMXhDeTVRRnB4VU1GaUxBcS0wNV9DcTB5Zi1lamVVZVFwb0pxd0QtWGpybTFyWQ?oc=5",
+  "source": "광주일등뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-18T01:38:54+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "달러"
+  ],
+  "score": 2,
+  "feed_name": "농협·상호금융",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
   "id": "ff62283e8ee6ec54",
   "title": "[속보] 한은 지방 이전 반발 확산…직원들 연차 내고 청와대 앞 집회 예고",
   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92WEdfdHphbWFaZGN3TUhCekNSUGh0aDY4MHJrNGdoRnpwOXRwS3lOeGQ4OW4zbW5oLTZoV3VZOWhjczhCVTQ3bHVHVHM1WC10NEpoZDVhRFFEOUZoSzlPSmI1SUtsTnd6?oc=5",
@@ -6083,6 +9478,25 @@
   "relevant": true,
   "companies": [
    "NH농협은행"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "4e056dfc9b101765",
+  "title": "우리은행마저 뚫렸다…임직원 등 1만4천여 건 정보유출",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wOWltY3pqRTVndmxQRzhuQl9ONDltZFdWRmhQVmM2RmQ3TTNqWnhiWjJyai1vXy0wTGd4eHRvYlZYVW9wSVM0Zkc5WkJPRFRmZE15blpCNHZGRXhZRGRxTEhXeHVyaUNIV1E?oc=5",
+  "source": "nbn 시사경제",
+  "source_type": "media",
+  "published_at": "2026-12-18T01:33:58+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "5대 은행",
+  "relevant": true,
+  "companies": [
+   "우리은행"
   ],
   "orgs": []
  },
@@ -6277,6 +9691,27 @@
   "orgs": []
  },
  {
+  "id": "91e12244d9c8593f",
+  "title": "한은 팀·부장도 지방이전 반발…\"오늘 이전 강행하면 내일은 금리 개입\"",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ESnNteEFsNVYzMVRXQjN5RzVTazVVMHhyME8xbjJ1ejMwa0VPcU1ZNXpCNmtzMmxGR2ZyTThIdlpDQXB3Vm5jU1o3UG1zZ08xYlRKVg?oc=5",
+  "source": "뉴스1",
+  "source_type": "media",
+  "published_at": "2026-12-18T01:21:55+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [],
+  "tags": [
+   "금리"
+  ],
+  "score": 2,
+  "feed_name": "한은·기준금리",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
+ },
+ {
   "id": "2ca531b92391aa0c",
   "title": "연임 결정 한 달 만에 해킹 사고…정진완 우리은행장, 무색해진 '내부통제' 자신감",
   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4ySV9YMEU2ekhvSjRiTktIR2N5RjFLVXNfUkJqMU45eEVCUWdXX3c3dzIyMjdEcDFFMTNsZ2Q0cXZtUHh0VDFDRFZmV1BhWHF4SXFxMHYyazdheW9EaUxUc19UNi1jZ9IBakFVX3lxTE1Rc3lWYTZ0Mmg4UDI1XzVZejROcVhmZGlYSHJ3NHpVQi1NYjFIZDdjNl9KTzFZdlJtNnlQNmJLeTBvTWlVZWJpdjcxaDVPZk9HcUItN09WeGR3MzZSMzJ6M3JhaEtvZzBnLWc?oc=5",
@@ -6368,6 +9803,32 @@
   ]
  },
  {
+  "id": "8b4ac93aac3908e2",
+  "title": "4대 시중은행 잇단 해킹 피해…금융위, 5대 금융지주·은행 소집",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wUjdGdjBuWDBabENtSUhPLVNMUDgtRU9MODFlWG9xc1RuRlNYblUxMGFiUWVZLUVCcnMzY2x4NHNqLU1OME5MMkpLNl94RU9DOG90RlFPV0xNczhLeUNFNnQ4dUNaS2gwX0k0bm1sbErSAXRBVV95cUxPMFdhT2hubTJoV1F4OWZqN2V0VDhfYk1WWmhpQWlFTmJGN3hlSFpOZVJBeEYxNGhNMTRtaWJhVE1jODdEczZrcDhvcm4yZmhHYlVXRHR6cWlLMno4SEZSRjhVSXllemRtMDVKOHU1UF9ZZmx3Mw?oc=5",
+  "source": "산경투데이",
+  "source_type": "media",
+  "published_at": "2026-12-18T01:10:26+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [
+   "금융정책·감독",
+   "핀테크·디지털금융"
+  ],
+  "tags": [
+   "시중은행",
+   "해킹",
+   "금융지주"
+  ],
+  "score": 3,
+  "feed_name": "5대 은행",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "금융위원회"
+  ]
+ },
+ {
   "id": "3f9426f09549b592",
   "title": "라이나생명, AI 에이전트 ‘피클’과 맞손…국내 보험사 최초",
   "url": "https://biz.heraldcorp.com/article/10973692",
@@ -6428,6 +9889,30 @@
   "feed_name": "대형 증권사",
   "relevant": true,
   "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "c3e3393d5648965f",
+  "title": "“AI가 뚫었다” 우리은행 1만4000건 유출…금융권 해킹 8곳 확산",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01eGJ1Qk5Vanp4eC1DZF93YmF5dG1CNVVxbk0zZzQ3emFVVmIycHlZUGtfc3I2THNSTkFjMGJUOXNSRzNUOFp1SmVPZFVTNnFFLURN0gFTQVVfeXFMTTV4YnVCTlVqenh4LUNkX3diYXl0bUI1VXFuTTNnNDd6YVVWYjJweVlQa19zcjZMc1JOQWMwYlQ5c1JHM1Q4WnVKZU9kVVM2cUUtRE0?oc=5",
+  "source": "서울경제",
+  "source_type": "media",
+  "published_at": "2026-12-18T00:57:53+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [
+   "핀테크·디지털금융"
+  ],
+  "tags": [
+   "AI",
+   "해킹"
+  ],
+  "score": 2,
+  "feed_name": "5대 은행",
+  "relevant": true,
+  "companies": [
+   "우리은행"
+  ],
   "orgs": []
  },
  {
@@ -6649,6 +10134,25 @@
    "비바리퍼블리카(토스)"
   ],
   "orgs": []
+ },
+ {
+  "id": "ed23a65c7ca1c44e",
+  "title": "한은 세종시 이전계획 반발 … \"정부 맘대로 일방추진 하나\"",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13SGZGVEc2LTktc2JvVFR4ZWl0cGdmaXU4dldYQ2RBS2h0QTFyOEJKOUZuLTZRaDNrcUJDVU82cl9qaGJ2aWo3REVFM3FKUGxBZ2dNaXNpVjRaalZhWUZqVkZPb2YwdWJXSVUwbFBB?oc=5",
+  "source": "이코노미톡뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-18T00:52:52+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "한은·기준금리",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "한국은행"
+  ]
  },
  {
   "id": "26a8a9b1f06ea8f5",
@@ -6896,6 +10400,31 @@
   ]
  },
  {
+  "id": "172f975ec2902afb",
+  "title": "금융위, 22일 5대 금융 소집…은행권 해킹 대응 재점검",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fQVZXa3JWbUZFOFg5azQwWGVibTlVbC1tbGxPY2ZFZXR0SkJNRVRlRUtRQ2VTenNnTi0wVWRvZzFVTTZaNW5VUThyVTNRaGJhejc5SEFURXlKb2xBYUx5UlQ0NHZ5TVXSAWtBVV95cUxNQlIzOTJPeElubXRnWGFSLTR3WUV3Z18wWkRnb09ZRGtIOHhhWUtTZEtnWVlCckQzdE42TlA4NFdsMUN4TmxDUHc0WUNNZVZuTmtYWWVtRkp6MFNyZUV6SjRzQ0lrMzNHRU1SQQ?oc=5",
+  "source": "민주신문",
+  "source_type": "media",
+  "published_at": "2026-12-18T00:32:10+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [
+   "은행·금리·통화정책",
+   "핀테크·디지털금융"
+  ],
+  "tags": [
+   "은행",
+   "해킹"
+  ],
+  "score": 3,
+  "feed_name": "5대 은행",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "금융위원회"
+  ]
+ },
+ {
   "id": "a377cf1a57502bbd",
   "title": "[마켓인] 거래대금 4배로 적자 탈출…카카오페이증권, 단기등급 ‘A2-’ 상향",
   "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=02273046645679832",
@@ -7013,6 +10542,58 @@
   ]
  },
  {
+  "id": "c0695190414fcee6",
+  "title": "은행권 해킹 피해 비상···금융위, 22일 5대 금융지주·은행 소집",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VT2htNm5JWWZUbG5TZW8xY1pKTnFZYk1FZ054RmtVUGg5eXFHU0xBeG1PM2JraFlxME9xbVZBMG12Z1Y1X1VIZFYtY3M1dmVORjY0d3A0R1h4NU96ZWhaenB0VTVtNFFDR2pqNg?oc=5",
+  "source": "스마트비즈",
+  "source_type": "media",
+  "published_at": "2026-12-18T00:25:22+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [
+   "은행·금리·통화정책",
+   "핀테크·디지털금융"
+  ],
+  "tags": [
+   "은행",
+   "해킹",
+   "금융지주"
+  ],
+  "score": 3,
+  "feed_name": "5대 은행",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "금융위원회"
+  ]
+ },
+ {
+  "id": "f2d12413bd70d4c3",
+  "title": "금융위, 22일 5대 지주·은행 소집…잇단 해킹 대책 점검",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnUjZIczRERV9UTWtodHV3dFh0bnpjaGZTU2dZUnhkbWtGdG5hRUR6aGVrZzAtNFBuemlGMVNWaEZVY1lCVDN6U0IzeGU0OVk5NlJzMHUwSml3TWxBUGI4Q2Fhb2dpdHdiWmgwR2Z3Nk_SAXRBVV95cUxOeGh3aktEY2Q5NV9fV1hDb3Y1OTBBVldTaVVILXFBaUdHQVVCLUdObzlnSGJvWmg3a1plQThzX2NZWEN5WGE5bXRqZVp2YTN2UXpMVmNHN1VyejI3QWNjWTdFWUw1OXl6TVhXT0pwd1huTmVuSg?oc=5",
+  "source": "포인트데일리",
+  "source_type": "media",
+  "published_at": "2026-12-18T00:23:05+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [
+   "은행·금리·통화정책",
+   "핀테크·디지털금융"
+  ],
+  "tags": [
+   "은행",
+   "해킹",
+   "대책"
+  ],
+  "score": 3,
+  "feed_name": "5대 은행",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "금융위원회"
+  ]
+ },
+ {
   "id": "87edc7ab4dd1b8dc",
   "title": "금융위, 우리은행마저 뚫리자 5대 금융지주·은행 소집",
   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45UnpTYTA4a1Z5RTRDd1FlOGRkQ1pxajRCVmlSc0lCNG1ic2xUY0VOazdWbGFOY1E1MEQtUktQdkYtVkJfNXN5ZGFVUGVVWWh2WVE?oc=5",
@@ -7075,6 +10656,31 @@
   ],
   "score": 5,
   "feed_name": "대형 증권사",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "b1e496426590d0bd",
+  "title": "4대 시중은행 모두 해킹 피해…금융당국 보안관리 긴급 점검",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkSmlUY1piLTZQOW9SZnk2R3VxZEs3ZElnbDBnd1d3cE9nMlVHaGcyR0ZVY2RMM0syLUJxRTJmZXRzSnlBaDgwQ1I5Y000MHVyUk5ORGc0RVBpemZtN29MVmo0Sk5GY2PSAWtBVV95cUxORnFpRXYxTmc4YTViYm5QWWdQTWtMbEFTQXhZV19WLThxakZLTS1FeFJ4WDVWakVJLXhUczdKT094VFlvSHVLaU9kemw4NVBfcG5DY1R4OWlwWlRURjJOVk9iTFZPWTdxTjNiaw?oc=5",
+  "source": "K뉴스통신",
+  "source_type": "media",
+  "published_at": "2026-12-18T00:18:13+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [
+   "은행·금리·통화정책",
+   "핀테크·디지털금융"
+  ],
+  "tags": [
+   "시중은행",
+   "금융당국",
+   "해킹",
+   "보안"
+  ],
+  "score": 3,
+  "feed_name": "5대 은행",
   "relevant": true,
   "companies": [],
   "orgs": []
@@ -7182,6 +10788,32 @@
   "relevant": true,
   "companies": [],
   "orgs": []
+ },
+ {
+  "id": "adf27f7752d1b3d0",
+  "title": "금융위, 5대 금융지주 소집…은행권 해킹 대응 전면 점검",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXWUxmVnFtLWo3V2lMTGNlUTNoWU1JUHdLbHpqYUdTMHI0MkpPQVJsQ3VOOGY0S2w4aUlCR1BJTTlLTUhDWkctYzhwVnJaSGlLUGN2dmZ2UkU?oc=5",
+  "source": "더트래커",
+  "source_type": "media",
+  "published_at": "2026-12-18T00:08:48+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [
+   "은행·금리·통화정책",
+   "핀테크·디지털금융"
+  ],
+  "tags": [
+   "금융지주",
+   "은행",
+   "해킹"
+  ],
+  "score": 3,
+  "feed_name": "5대 은행",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "금융위원회"
+  ]
  },
  {
   "id": "07596b1426674bc4",
@@ -7471,6 +11103,31 @@
   "orgs": []
  },
  {
+  "id": "ef85b05c1ae5d61f",
+  "title": "직원 정보 다털린 우리은행..금융위, 5대 금융지주·은행 소집",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNdVRzSWxNcjFKSVVTd2tXOXdTTzJOQVBOTUg0MUxYY1dndkt5SFNiWU5WZjYtaW1yNmtYOTFFS25GTmlxY2wzV1RRbzlCZFd1emRlSlJjdUJKbVE3OXg4?oc=5",
+  "source": "스마트투데이",
+  "source_type": "media",
+  "published_at": "2026-12-17T23:56:00+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [
+   "은행·금리·통화정책"
+  ],
+  "tags": [
+   "금융지주"
+  ],
+  "score": 3,
+  "feed_name": "5대 은행",
+  "relevant": true,
+  "companies": [
+   "우리은행"
+  ],
+  "orgs": [
+   "금융위원회"
+  ]
+ },
+ {
   "id": "7f4d74a41c2e6219",
   "title": "NH농협카드, 해외 결제 할인 혜택 확대",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aUVFjRDJueVJmWDV5QW9ZRDAzSWtxVXF4V21MWjRNXzlmWmE2YkVXeWJyVjZCTDIyWnNfYmNFZF94QmtpSldGUWYwLWdXRDhLVTZaNnFsTlJzSW9KdV9aV3VjZDkyd01XVy1jcV9tOXFHUQ?oc=5",
@@ -7646,6 +11303,28 @@
   "orgs": [
    "금융위원회"
   ]
+ },
+ {
+  "id": "66fbdf8594959b75",
+  "title": "[새 행장 탐구 ③ 강성묵 하나은행장] 하나증권 흑자 전환 이끈 위기관리형 CEO",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzVlVWd25fVnloUnRQR2g0QTA0Ujg0UjE5OEJJejZ3akVFS1ZxX0hqblFwYmJpWC1xTjNqQ1NvNmhLUnFINlhrM1JsRTA3cDJMZFBlTVVld0NVbDFPVXRpSWp4b2FEOTZ4M3EwRjNRRFc5TmNNRklfdDZ4Yk0?oc=5",
+  "source": "글로벌에픽",
+  "source_type": "media",
+  "published_at": "2026-12-17T23:35:17+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "은행·금리·통화정책",
+  "sub_categories": [
+   "증권·자본시장"
+  ],
+  "tags": [],
+  "score": 3,
+  "feed_name": "5대 은행",
+  "relevant": true,
+  "companies": [
+   "하나은행",
+   "하나증권"
+  ],
+  "orgs": []
  },
  {
   "id": "b1da9039f6c67909",
@@ -7826,6 +11505,32 @@
   "orgs": []
  },
  {
+  "id": "826c6e7171bb200f",
+  "title": "4대 은행 모두 해킹에 뚫렸다…금융위, 5대 금융지주·은행 소집",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tQmFMQXJ2bFM2dWJPQXplTDUycGhpQ2pOd00yY01KeGx3c0IyTS1mLUZBVmhVX1ltV3FVZml0dFUxcTBreUV6aF93SUM3dnpHMkcwaGpWazlSck5YelUtUtIBeEFVX3lxTE81N0hENHNINTNYT3RqNkxsUG81eTZvS1Q1WGpDRm5vMnRyT0JlZWljQlJGeDAyWjN1VGRZcEx5WlZpWFZQdkE1ZWlqVVVFMVpwZUowanZMeHVHbW9SaE9tN0ZQZjEySHRITl9CbUt5dmo2aVhfaVFLUw?oc=5",
+  "source": "뉴시스",
+  "source_type": "media",
+  "published_at": "2026-12-17T23:18:40+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [
+   "은행·금리·통화정책",
+   "핀테크·디지털금융"
+  ],
+  "tags": [
+   "은행",
+   "해킹",
+   "금융지주"
+  ],
+  "score": 3,
+  "feed_name": "5대 은행",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "금융위원회"
+  ]
+ },
+ {
   "id": "c72cb4982148155e",
   "title": "관세청-IBK기업은행, 수출 중소기업 지원 업무협약 체결",
   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFOVVSaUhIRk9EcTJwTUdxRXFiVEptN3JMYk92Sjg4ODlYTjVvS3JhSmRlOV9hSDV0LXpoYTBlakVLNTVSNXlDNXZMTTQwdHRIZi1jWFM0Mkd6SVg5UU5QNndnTW91ZzQzR09xbko4RVFDYTVqMlNWdTByOA?oc=5",
@@ -7977,6 +11682,29 @@
   ],
   "score": 4,
   "feed_name": "스테이블코인·토큰증권",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "dc1b4947372c8624",
+  "title": "4대 은행 모두 해킹 피해···AI 공격 진화에 금융권 비상",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hNXhfVU5ubXhGNjdtUXRod0U1bFNjbngwVjRXTTdYSjZtSEVIUkpBZEl2ZmFlQjJUS3NYWTV1bVotVkxyRUctTzhMZW5Fdm94VjNfVm4yT2RseUp0cHVkS19pdDFWR0FvQzZN?oc=5",
+  "source": "시사코리아저널",
+  "source_type": "media",
+  "published_at": "2026-12-17T22:05:18+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "핀테크·디지털금융",
+  "sub_categories": [
+   "은행·금리·통화정책"
+  ],
+  "tags": [
+   "은행",
+   "해킹",
+   "AI"
+  ],
+  "score": 2,
+  "feed_name": "5대 은행",
   "relevant": true,
   "companies": [],
   "orgs": []
@@ -9813,6 +13541,25 @@
   "feed_name": "서울경제 금융",
   "relevant": false,
   "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "a3b05bafedcc29ca",
+  "title": "놀유니버스, NOL 현대카드 개편하고 프리미엄 카드 선보여",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmRHdtSXNBbWxJRWVtWTE5UXVEUGRWNlV5U1lQcHdnNk1xZFpPNTFUV2w1RXlxMXA5eGNvTWhzaEV2bHh3M3NydUg3WXZKUElaSTdhejZlNV9ia3FyWGVyaXRpWWZVZ0gzeFhhMkFNWTVMNlVfejBxb3pB?oc=5",
+  "source": "로이슈",
+  "source_type": "media",
+  "published_at": "2026-12-17T09:22:43+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "카드사",
+  "relevant": true,
+  "companies": [
+   "현대카드"
+  ],
   "orgs": []
  },
  {
@@ -16994,6 +20741,28 @@
   "orgs": []
  },
  {
+  "id": "0c0774f6c4768dd4",
+  "title": "불완전판매 감점은 '형식'·위험 커져도 한도는 '관행'… 수협은행 ELT 판매 통제 구멍",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DWUMzVHVId2RpLWF0aUNzZkRjNVVXWFdUU2duU21XM05fMTU3OTNJNTZheEw0VDZSczV4Q2JsQkZTZXJhSU5TSk9aeERLUEF2T1ZDemZKMVR3Sl93QTJ3Vnc2bVZ5SVM2VWIw?oc=5",
+  "source": "데일리시사닷컴",
+  "source_type": "media",
+  "published_at": "2026-12-17T01:28:18+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [
+   "은행·금리·통화정책"
+  ],
+  "tags": [
+   "불완전판매",
+   "은행"
+  ],
+  "score": 2,
+  "feed_name": "소비자보호·내부통제",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
   "id": "5d9b8ac9b570873e",
   "title": "한은 \"부동산 PF 부실, 금융·건설 얽힌 연쇄 충격 대비해야\"",
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13UnBrZ0wxdl82LThpdThvTmxNNXdYcUdXclR6WDladFVaZjdiVWhoSmRQbHZacHUtWG9HNnlDanZDYmxSUlBESTluamVpS3VzYVN4MC15TzlpMTVUUGV3UkdhNU96ZVNVMlBxWA?oc=5",
@@ -17268,6 +21037,25 @@
   "relevant": true,
   "companies": [
    "NH농협금융"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "dc46d9118e14af7b",
+  "title": "“전 품목 20% 통큰 컷”… KB국민카드, 14만 돌파 기념 GS25 25시간 반짝 할인",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rMkhMNU9walQ1MHJ1c3A0dzA2NnVJZk9MMFJGTTVVV2ZHZFMxa2YzVDd1THZ4dVNXY2hLaXZyVlFXN2RlQWhkdExfcl9VakFoM1A3NTJpbDBPWkxmcTZhRW11UGwzNHpaQ1IyT1hiWQ?oc=5",
+  "source": "스마트경제",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:53:28+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "카드사",
+  "relevant": true,
+  "companies": [
+   "KB국민카드"
   ],
   "orgs": []
  },
@@ -20668,6 +24456,23 @@
   "orgs": [
    "한국은행"
   ]
+ },
+ {
+  "id": "6692adce6358db15",
+  "title": "내년도 첩첩산중… 카드업계, 끝나지 않는 ‘혹한기’",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40bUtwSUptdTM1TnZGMzhDdE1zdnNOQ0xTQW9DdVBlT3RHUEhxbnB2eG9VYmFBaU1DcGZ1c0docFNVVnRQaVBfbFlFc282clo4amJvUTJCNW9RdlVRalFCZWxfbU1DX2ljYl9R0gFvQVVfeXFMTm9zV2RQMm56NkFWNTBRbHloMDgzbjZLcHVCOUJRdTBmeDVuUGp2WWZ2VXJUUk84V0hOdEl3S3FLb3ZIZHVyR043VlFkbXdzd0lwdEdQdHhRUGc3WTRzckdHM21tQ0FLMVdHTWx5cUww?oc=5",
+  "source": "시사위크",
+  "source_type": "media",
+  "published_at": "2026-12-16T08:42:36+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "카드사",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
  },
  {
   "id": "1cad02d6d5fa0e0f",
@@ -43299,6 +47104,25 @@
   "companies": [
    "NH투자증권"
   ],
+  "orgs": []
+ },
+ {
+  "id": "2e8e0c62d1e127a1",
+  "title": "정부, 가계부채 목표 달성 '청신호'…3분기 GDP 대비 비율 80.4%",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WdVlsZzI4RndWVkg3NHhfaG5Gdk9sQzBaX0FpQzA5ZV9yMWlZT204RjZpeUtqSG42c1YxNkdSeGlQWEQybVIyYWs1UkpRMWZSV3oxN1M1OVQyRDk4ZEdQZXlhNlRJVTA?oc=5",
+  "source": "경기매일",
+  "source_type": "media",
+  "published_at": "2026-12-14T00:45:31+00:00",
+  "collected_at": "2026-12-20T21:57:33.125139+00:00",
+  "category": "금융정책·감독",
+  "sub_categories": [],
+  "tags": [
+   "가계부채"
+  ],
+  "score": 3,
+  "feed_name": "가계부채·대출규제",
+  "relevant": true,
+  "companies": [],
   "orgs": []
  },
  {
