@@ -1,5 +1,351 @@
 [
  {
+  "id": "3c537ab34678f64c",
+  "title": "\"AI 안전인가, 기술 독점인가\"…앤트로픽의 AI 연구개발 능력 제한이 불러온 초지능 시대의 권력 논쟁",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43324",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-20T08:40:04+00:00",
+  "collected_at": "2026-12-20T08:46:20.835579+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "안전"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "d8f7e04b534c1c00",
+  "title": "AI가 더 강력한 AI를 만드는 시대, 인간의 통제권 지킨다…앤트로픽, 클로드의 AI 연구 역량 제한",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43321",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-20T08:12:03+00:00",
+  "collected_at": "2026-12-20T08:46:20.835579+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "febd72fd56f990f2",
+  "title": "클로드의 1450만줄 수학 증명에 학계 반발...보이콧 촉구에 알푀게 사과",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218660",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-20T07:57:37+00:00",
+  "collected_at": "2026-12-20T08:46:20.835579+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "b7d72cdf1c6070bd",
+  "title": "인공지능 윤리, 선언에서 실천으로…유네스코·LG AI연구원, 글로벌 책임 있는 AI 역량 강화",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43320",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-20T07:20:34+00:00",
+  "collected_at": "2026-12-20T08:46:20.835579+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "윤리"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "LG AI연구원"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "0c5ebae005adeec4",
+  "title": "줌 통화 상대방 목소리에 내 맥이 반응...오픈AI '스카이다이브' 보안 논란",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218652",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-20T03:55:06+00:00",
+  "collected_at": "2026-12-20T08:46:20.835579+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "83c966f4fec70418",
+  "title": "앤트로픽, AI 모델 '바꿔치기' 잡는 기술 개선...처리 속도 30배 향상",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218658",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-20T03:35:59+00:00",
+  "collected_at": "2026-12-20T08:46:20.835579+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "모델"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "b1609788f037d102",
+  "title": "오픈AI \"기존 답변 형식이 AI 활용에 걸림돌\"...UI 생성 기술 공개",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218657",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-20T03:00:49+00:00",
+  "collected_at": "2026-12-20T08:46:20.835579+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "공개"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
+  "id": "43bb6fb789a46080",
+  "title": "구글, AI 코딩 토큰 최대 50% 절감 기술 공개...클로드 코드·코덱스 지원",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218653",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-20T02:36:25+00:00",
+  "collected_at": "2026-12-20T08:46:20.835579+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "공개",
+   "코딩"
+  ],
+  "score": 4,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind",
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 4
+ },
+ {
+  "id": "488638a26f501be1",
+  "title": "AI에 자판기 맡겼더니 다이아몬드 1톤씩 판매...결국 벤치마크 폐지",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218656",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-20T01:58:06+00:00",
+  "collected_at": "2026-12-20T08:46:20.835579+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "벤치마크"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "41aca033ee65de58",
+  "title": "구글, 스마트폰서 의료 영상·진료 기록 검색하는 '임베딩젬마' 출시",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218655",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-20T01:37:52+00:00",
+  "collected_at": "2026-12-20T08:46:20.835579+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "출시"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "28589a79e273bd57",
+  "title": "메타, AI 비서 '뮤즈'와 나눈 과거 대화까지 광고에 활용",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218651",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-20T01:28:42+00:00",
+  "collected_at": "2026-12-20T08:46:20.835579+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "6e44c1099e7b13f2",
+  "title": "콘솔 전용 'GTA 6', 출시 2주 만에 PC서 실행...AI가 불법 복제도 가속",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218654",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-20T00:56:07+00:00",
+  "collected_at": "2026-12-20T08:46:20.835579+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "출시"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "23fa7ab68312e227",
+  "title": "광주 AI 자율주행 실증 확대…무인차 운행구역 바꾸려면 1500km 추가 검증",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218588",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-20T00:25:00+00:00",
+  "collected_at": "2026-12-20T08:46:20.835579+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "실증"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "7e891a0809da6b47",
+  "title": "일본, 폐태양광 패널 재활용 실증 비용 최대 50% 지원",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218595",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-20T00:15:00+00:00",
+  "collected_at": "2026-12-20T08:46:20.835579+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "실증"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "0f8e545a8fa6f44d",
+  "title": "미 FAA, AI에 항공관제 맡기는 방안 추진...내부선 \"여객기 충돌 위험\"",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218650",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-19T22:52:22+00:00",
+  "collected_at": "2026-12-20T08:46:20.835579+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "위험"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "465fdeaa4214cf5b",
+  "title": "앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218649",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-19T22:28:20+00:00",
+  "collected_at": "2026-12-20T08:46:20.835579+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
   "id": "ab0fb5c294ff6c65",
   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
@@ -180,6 +526,26 @@
    "LLM·NLP"
   ],
   "score_v2": 3
+ },
+ {
+  "id": "447aee32dc213da1",
+  "title": "Why Is Meta Renting Out AI Computing Power?",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTGx4NXViMEpNY3RYbV85c01YYUxkQ281QzVnSFNvT1V6ZnBDR2tQcXFCUThSSTVieGpQdm1zODBQdDhoX285TWxhSXF5VktJblRGcE5UbWxLQVRUOExwcGNjNGl5U2ZsSnltUnZCWmxqWnJyQ2Q0MVFDaS1HRU9TaUcyd0Q3RW9oMk84Wg?oc=5",
+  "source": "TechJuice",
+  "source_type": "media",
+  "published_at": "2026-12-19T10:00:44+00:00",
+  "collected_at": "2026-12-20T08:46:20.835579+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [],
+  "score_v2": 2
  },
  {
   "id": "8c44f73b9b23d365",
