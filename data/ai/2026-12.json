@@ -1,5 +1,222 @@
 [
  {
+  "id": "92a6e62c7d0b4266",
+  "title": "Meta Introduces New AI Models to Create and Edit Images and Videos Using Text Prompts",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNDVIMXBpSWZsc2JsWVQwNEJGWU9BaGtCRXJlcFMzTkxFWGx4OTRwYUFUSm42a0IxNUJJalhLbTdJUGEtaWZlTjJreFYwMjB5N19vaFlVelNSVTZvMmdERmREa0Z4cFBqWGFNLTBGMFdNXy01QzNOSmdLVDhMWERZRkJjOFpWZzMwbElLWHZoRGFmcllPQUxmbjZuUWFfcjl2dzU3dnhHc1ZQYTRjbW9vZEhzU3ZfWDNFZWlsdVlpVmw?oc=5",
+  "source": "Arab Times Kuwait News",
+  "source_type": "media",
+  "published_at": "2026-12-20T14:19:14+00:00",
+  "collected_at": "2026-12-20T15:52:00.913875+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "introduce",
+   "model"
+  ],
+  "score": 3,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [],
+  "cluster_id": "c414574a156a1941",
+  "cluster_size": 6,
+  "cluster_sources": 6,
+  "score_v2": 4
+ },
+ {
+  "id": "ab873e5834e15ba1",
+  "title": "앤트로픽, 클로드에 월급 주고 은행 계좌 만들어주는 방안까지 논의",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218666",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-20T10:57:17+00:00",
+  "collected_at": "2026-12-20T15:52:00.913875+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "8431cf4072892680",
+  "title": "AI 과학자 검증 잇따라...실험은 해도 측정 오류·위험 신호 놓쳐",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218665",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-20T10:36:04+00:00",
+  "collected_at": "2026-12-20T15:52:00.913875+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "위험"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "37c258a39d922138",
+  "title": "[AI 이슈트렌드] 조희대 탄핵·이상민 징역 확정 속 '모두의 AI'·미 정부 해킹 화제",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218664",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-20T10:33:17+00:00",
+  "collected_at": "2026-12-20T15:52:00.913875+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "정부"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "203b7ce2ed5e5b71",
+  "title": "오픈AI, 연구·안전 조직 통합 5개월 만에 철회...기술 기밀·안전 검증 놓고 갈등",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218663",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-20T09:40:38+00:00",
+  "collected_at": "2026-12-20T15:52:00.913875+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "안전"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "99f650eda3426e07",
+  "title": "\"AI가 수행한 과학 연구, 인간과 AI가 직접 검증한다\"…UC버클리, 개방형 연구 표준 플랫폼 오픈소스로",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43327",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-20T09:25:59+00:00",
+  "collected_at": "2026-12-20T15:52:00.913875+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "오픈소스"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "17c3c2052c2f022f",
+  "title": "중국 주도 세계AI협력기구 공식 가동...왕이 \"실리콘 커튼 반대\"",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218662",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-20T09:16:44+00:00",
+  "collected_at": "2026-12-20T15:52:00.913875+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "협력"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "f66b26b975623ba9",
+  "title": "LG전자, 990g 대화면 노트북 공개…온디바이스 AI 강화한 2027년형 그램 프로",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43326",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-20T09:04:52+00:00",
+  "collected_at": "2026-12-20T15:52:00.913875+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "공개"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "dfaaef3f693500c1",
+  "title": "아델앤코콘텐츠랩, AI로 공공정책을 디자인하다…한국소비자원 홍보영상 440만 조회 돌파",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43325",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-20T08:59:20+00:00",
+  "collected_at": "2026-12-20T15:52:00.913875+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "정책"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "ed7f065eedfecfad",
+  "title": "[AI 모델 신작] 퍼플렉시티의 다중 에이전트 연구 AI 등 5종",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218661",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-20T08:51:56+00:00",
+  "collected_at": "2026-12-20T15:52:00.913875+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "모델"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "cluster_id": "4ce9ca20bb12a8ba",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 3
+ },
+ {
   "id": "3c537ab34678f64c",
   "title": "\"AI 안전인가, 기술 독점인가\"…앤트로픽의 AI 연구개발 능력 제한이 불러온 초지능 시대의 권력 논쟁",
   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43324",
@@ -412,8 +629,8 @@
    "비전·멀티모달"
   ],
   "cluster_id": "c414574a156a1941",
-  "cluster_size": 5,
-  "cluster_sources": 5,
+  "cluster_size": 6,
+  "cluster_sources": 6,
   "score_v2": 4
  },
  {
@@ -1100,8 +1317,8 @@
   ],
   "orgs": [],
   "cluster_id": "8427eefc33bbaff6",
-  "cluster_size": 2,
-  "cluster_sources": 2,
+  "cluster_size": 3,
+  "cluster_sources": 3,
   "score_v2": 4
  },
  {
@@ -1128,10 +1345,9 @@
   ],
   "orgs": [],
   "cluster_id": "8427eefc33bbaff6",
-  "cluster_size": 2,
-  "cluster_sources": 2,
-  "score_v2": 4,
-  "cluster_lead": true
+  "cluster_size": 3,
+  "cluster_sources": 3,
+  "score_v2": 4
  },
  {
   "id": "4f5141162926b656",
@@ -1218,6 +1434,32 @@
    "LLM·NLP"
   ],
   "score_v2": 4
+ },
+ {
+  "id": "b2d2ef3e00a81068",
+  "title": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvX19hSEpkOE1kQklndTdEUjhUankycWRINnlfbE10eTQzN2hPQkcySGRtWkNIa3RCS2FQS29wZGtSWTVZWHlmZ0lYZ0hTNURvOG5reGJxTUdhQQ?oc=5",
+  "source": "Meta",
+  "source_type": "media",
+  "published_at": "2026-12-18T21:07:33+00:00",
+  "collected_at": "2026-12-20T15:52:00.913875+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "model"
+  ],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "cluster_id": "8427eefc33bbaff6",
+  "cluster_size": 3,
+  "cluster_sources": 3,
+  "score_v2": 4,
+  "cluster_lead": true
  },
  {
   "id": "fa60cc525b0186ad",
@@ -2892,6 +3134,24 @@
   "score_v2": 2
  },
  {
+  "id": "5dc2e23e4ac41ad3",
+  "title": "AI’s talent rush left a Princeton researcher two Ph.D. students short, report says",
+  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5ib19icHNPTzBmNUxRUmJMdEdjR1dBcDgxeWNUbWNlNlVzZC1BMkpUM1JwRnA0TzJpajJLRFFKa28zTW1p?oc=5",
+  "source": "Digg",
+  "source_type": "media",
+  "published_at": "2026-12-17T18:01:54+00:00",
+  "collected_at": "2026-12-20T15:52:00.913875+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
   "id": "628f07185602d7a6",
   "title": "Meta’s Muse wants to be the voice of your app",
   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
@@ -3154,8 +3414,8 @@
    "LLM·NLP"
   ],
   "cluster_id": "c414574a156a1941",
-  "cluster_size": 5,
-  "cluster_sources": 5,
+  "cluster_size": 6,
+  "cluster_sources": 6,
   "score_v2": 4
  },
  {
@@ -3180,7 +3440,11 @@
   "orgs": [
    "LLM·NLP"
   ],
-  "score_v2": 3
+  "score_v2": 3,
+  "cluster_id": "4ce9ca20bb12a8ba",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "cluster_lead": true
  },
  {
   "id": "098af86daacef5a7",
@@ -4048,8 +4312,8 @@
   ],
   "orgs": [],
   "cluster_id": "c414574a156a1941",
-  "cluster_size": 5,
-  "cluster_sources": 5,
+  "cluster_size": 6,
+  "cluster_sources": 6,
   "score_v2": 1
  },
  {
@@ -4236,8 +4500,8 @@
   ],
   "orgs": [],
   "cluster_id": "c414574a156a1941",
-  "cluster_size": 5,
-  "cluster_sources": 5,
+  "cluster_size": 6,
+  "cluster_sources": 6,
   "score_v2": 1
  },
  {
@@ -4694,8 +4958,8 @@
   ],
   "orgs": [],
   "cluster_id": "c414574a156a1941",
-  "cluster_size": 5,
-  "cluster_sources": 5,
+  "cluster_size": 6,
+  "cluster_sources": 6,
   "score_v2": 4,
   "cluster_lead": true
  },
