@@ -1,5 +1,556 @@
 [
  {
+  "id": "eae2c236766b85ec",
+  "title": "AI 시대 국내 일자리 명암...수혜 직종도 20대 후반 고용 10% 감소",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218725",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-21T19:42:21+00:00",
+  "collected_at": "2026-12-21T19:58:05.966261+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "e1a98478fe0a78e7",
+  "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
+  "source": "Anthropic",
+  "source_type": "press",
+  "published_at": "2026-12-21T19:42:14+00:00",
+  "collected_at": "2026-12-21T19:58:05.966261+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "introducing"
+  ],
+  "score": 5,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "cluster_id": "185177abc14da3a3",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 4,
+  "cluster_lead": true
+ },
+ {
+  "id": "185177abc14da3a3",
+  "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+  "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-21T19:30:00+00:00",
+  "collected_at": "2026-12-21T19:58:05.966261+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "release",
+   "model"
+  ],
+  "score": 3,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [],
+  "cluster_id": "185177abc14da3a3",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 4
+ },
+ {
+  "id": "573baa22f4c74270",
+  "title": "Another AI employee leaves Google over frontier pacing concerns",
+  "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-21T18:13:37+00:00",
+  "collected_at": "2026-12-21T19:58:05.966261+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "67626c11204e8ab4",
+  "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+  "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-21T18:12:39+00:00",
+  "collected_at": "2026-12-21T19:58:05.966261+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "0160cfa9012b528e",
+  "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+  "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-21T18:05:35+00:00",
+  "collected_at": "2026-12-21T19:58:05.966261+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "업계·투자 동향"
+  ],
+  "tags": [
+   "partner",
+   "model"
+  ],
+  "score": 3,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "d325f789aeda29f2",
+  "title": "Updating Claude’s constitution",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
+  "source": "Anthropic",
+  "source_type": "press",
+  "published_at": "2026-12-21T18:03:22+00:00",
+  "collected_at": "2026-12-21T19:58:05.966261+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "4e9aa7f8bfd3f0e5",
+  "title": "Anthropic’s alignment training interventions",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlQk9zaWJpd2lTa0NOWlJYMkd6UTgtSXBORjY0ZkZvOUxYd0dKR0l6NG9DZ2JCMjdIVUU2ZEFPMnMxcHRzczlWNGx6bEY4VVRqRjBPNGR0QUpDQ2hycjYwNUQ5bWN5QQ?oc=5",
+  "source": "Anthropic Alignment Blog",
+  "source_type": "press",
+  "published_at": "2026-12-21T17:57:35+00:00",
+  "collected_at": "2026-12-21T19:58:05.966261+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "alignment"
+  ],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "513503d428b8c6f9",
+  "title": "Sharing our current approach to aligning Claude",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DUUp6UUxRWFQwX0x3SGhuZ2VKZTFQUHRQZUhIeUIwcUR5aDI1V1drM2VGSWtmeHZkdFlDc2EtU2tGcHBJekkyTkRXdlhRMF9RY1N1dWJ1X0NaNGtPYmhj?oc=5",
+  "source": "Anthropic",
+  "source_type": "press",
+  "published_at": "2026-12-21T17:54:12+00:00",
+  "collected_at": "2026-12-21T19:58:05.966261+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "c6d64de5bb3f069b",
+  "title": "Training process",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBYTGZFbUlFYWFzOFZwLU5YUXJEZUZUVUxpTEZrQVNUb2JhSGNXSUJqLWVnT2k4TTVYYVM5Ty16ZTlmT2tUZ0pWbjdqcHpvTW9VWUxr?oc=5",
+  "source": "Anthropic Alignment Blog",
+  "source_type": "press",
+  "published_at": "2026-12-21T17:47:31+00:00",
+  "collected_at": "2026-12-21T19:58:05.966261+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "b2c1c3eca715260e",
+  "title": "Proton takes on Google Translate with a privacy-focused translation service",
+  "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-21T17:42:29+00:00",
+  "collected_at": "2026-12-21T19:58:05.966261+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "privacy"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "52890464b930b8e6",
+  "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+  "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+  "source": "Hugging Face",
+  "source_type": "press",
+  "published_at": "2026-12-21T17:08:49+00:00",
+  "collected_at": "2026-12-21T19:58:05.966261+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Hugging Face Blog",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP",
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "03c0ca85acbc4827",
+  "title": "Earendil releases Pi Roam, an open source agentic operating system",
+  "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-21T17:00:00+00:00",
+  "collected_at": "2026-12-21T19:58:05.966261+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "release",
+   "open source"
+  ],
+  "score": 3,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "817078e406db368b",
+  "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+  "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-21T16:42:11+00:00",
+  "collected_at": "2026-12-21T19:58:05.966261+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [
+   "업계·투자 동향"
+  ],
+  "tags": [
+   "agent",
+   "chip"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "d0d62d9c79f15de0",
+  "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+  "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-21T14:52:36+00:00",
+  "collected_at": "2026-12-21T19:58:05.966261+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "agent"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "Amazon"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "cc28d28f073806ac",
+  "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+  "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-21T14:34:10+00:00",
+  "collected_at": "2026-12-21T19:58:05.966261+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "643fe93391faf51f",
+  "title": "Muse AI is now in India, it is good at a lot of things, but here is what you need to be careful of",
+  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOU1BIWmUzeVg1MTZwTURvRWF5aHJCODlsMXktc01UX295ZzE5ZzdSa1BKdm9kV09aWWpiMlRhMWdxaXNMNjN3UXZIOVpNSXFlOTY1TXAzN0NZVmVGZk9RRVBtb1lmTUtxSlV1NXVpRWhCTm9sNTVjb09QSi1HUlR4azBMakYtaWtZbXhsWWpQeV9wcG4tMnRZdUE1T05VS1pFczF6MHhZb0pTZFRfaTdOUnMzYWEyaEFkMTdib1ltYU5YbjhLc0tDbnRpLVpFeUwxUHB3aTdJdU54bEU0RzRZSkI3QnE5S3RKVU96bVpKbkREVHJ5NG5sZGU0b9IBgAJBVV95cUxPZ19mVC1tbWdSQzROZllXeF9hM09uR2s5dmkxem9PYjh3MFRGcVYyc2VZcU1Ubk9VVThwNExNbHdBZUtFSTA5SlJJUk9nZVdtX0RnOENlR0NDYk5nQ0RGTVI4X0dYQUl5cDl0SVUtd19oV1NzdEdWaUp3WG5RelNqcVdxWmZOeHU0RUNtcnhLS1YzVTIzU0pkdTFJdTMzeWN0aTNyd1lBX2xwOGRzT0l5TlVlUHY4Ukl2VjMxeDZGdHVMTGNfNV8wdFB1UGxVbnVhSWt5THE1MkplSnpvMVNreEpoZW41SUF5SFExci1TNTFtckdjbDFBM3h4NnVTTHU3?oc=5",
+  "source": "India Today",
+  "source_type": "media",
+  "published_at": "2026-12-21T14:14:08+00:00",
+  "collected_at": "2026-12-21T19:58:05.966261+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "9935b53850acd722",
+  "title": "Introducing OpenAI Voyager",
+  "url": "https://openai.com/index/voyager",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-21T14:00:00+00:00",
+  "collected_at": "2026-12-21T19:58:05.966261+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "introducing"
+  ],
+  "score": 4,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
+  "id": "a43559492a98676d",
+  "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+  "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-12-21T12:00:51+00:00",
+  "collected_at": "2026-12-21T19:58:05.966261+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "data center"
+  ],
+  "score": 2,
+  "feed_name": "Ars Technica AI",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "d6eea8fec8adc022",
+  "title": "영국, 우크라이나와 국방 소버린 AI 인프라 구축…군사 데이터 주권 확보 나선다",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43348",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-21T11:56:06+00:00",
+  "collected_at": "2026-12-21T19:58:05.966261+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "2a4f245efcec3d32",
+  "title": "Meta Releases Muse Glimmer 1.5, an Open 30B Model for Local AI Agents",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTk1rWVhLV1pwT1hxTm15Rk5VN2I3MTVmM05ZTnliaGdKazNlakI4N1ozWTN2VEpNakVsckRrUElqWmhZTUEtbW04VUZidW92SjkxNzRiMzRiLVBBLUJwTnp4WkNyQzUwcndKN2VtVTB5dXZ4TTVJWDh1bUpDc2pvcDJjTkdxOVNMOWJIRDFoelo5bFlKeDVPbm1jYW0?oc=5",
+  "source": "Technology Org",
+  "source_type": "media",
+  "published_at": "2026-12-21T11:49:00+00:00",
+  "collected_at": "2026-12-21T19:58:05.966261+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "release",
+   "model",
+   "agent"
+  ],
+  "score": 3,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "cluster_id": "8427eefc33bbaff6",
+  "cluster_size": 4,
+  "cluster_sources": 4,
+  "score_v2": 5
+ },
+ {
+  "id": "82ff84880e7f7a85",
+  "title": "외교부·반크, 디지털 메타버스 AI 외교관 양성…차세대 공공외교 인재 육성",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43347",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-21T11:22:47+00:00",
+  "collected_at": "2026-12-21T19:58:05.966261+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "육성"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "e63073e62bf13ada",
+  "title": "UNIST 학생창업기업, 첫 상장... AI 자율제조 기업 '인터엑스' 코스닥 입성",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43346",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-21T10:04:13+00:00",
+  "collected_at": "2026-12-21T19:58:05.966261+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "상장"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "853b8aa81d0d50d3",
+  "title": "NIA, 국내 최초 엔비디아 ARC-PRO 기반 AI-RAN 실증망 가동…피지컬 AI 검증 가속화",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43345",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-21T09:56:27+00:00",
+  "collected_at": "2026-12-21T19:58:05.966261+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "실증"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "4958c94bf10868bd",
+  "title": "중앙대, 기말고사 AI 부정행위 적발…의심 학생 대상 검증시험 진행",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43344",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-21T09:50:28+00:00",
+  "collected_at": "2026-12-21T19:58:05.966261+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
   "id": "785522f0bcafea73",
   "title": "오픈AI, 자체 목표 추구하기 시작한 AI 에이전트 가동 중단",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=218684",
@@ -422,6 +973,26 @@
   "score_v2": 4
  },
  {
+  "id": "446ffdd3202a17c5",
+  "title": "GPT-Ada helps physicists make progress on decades-old problems",
+  "url": "https://openai.com/index/gpt-ada-physics",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-21T06:00:00+00:00",
+  "collected_at": "2026-12-21T19:58:05.966261+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
   "id": "177d8f797169c329",
   "title": "Dense vs MoE on Real GPU Work: SelfForge-30B-Dense vs SelfForge-35B — Joshua Warren",
   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE91RnE0cFp6MjZIQTdia0hVU2tKVEpqM0ppeFhWVzRPTnNEekNYYlZUZzJPZFR3d1Zyamd3?oc=5",
@@ -437,6 +1008,24 @@
   "score": 2,
   "feed_name": "Meta AI(검색)",
   "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "7686e777aa8296aa",
+  "title": "The next generation of game development",
+  "url": "https://openai.com/index/next-generation-game-development",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-21T05:44:00+00:00",
+  "collected_at": "2026-12-21T19:58:05.966261+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "OpenAI News",
+  "relevant": true,
   "companies": [],
   "orgs": [],
   "score_v2": 2
@@ -2590,9 +3179,9 @@
   ],
   "orgs": [],
   "cluster_id": "8427eefc33bbaff6",
-  "cluster_size": 3,
-  "cluster_sources": 3,
-  "score_v2": 4
+  "cluster_size": 4,
+  "cluster_sources": 4,
+  "score_v2": 5
  },
  {
   "id": "8427eefc33bbaff6",
@@ -2618,9 +3207,9 @@
   ],
   "orgs": [],
   "cluster_id": "8427eefc33bbaff6",
-  "cluster_size": 3,
-  "cluster_sources": 3,
-  "score_v2": 4
+  "cluster_size": 4,
+  "cluster_sources": 4,
+  "score_v2": 5
  },
  {
   "id": "4f5141162926b656",
@@ -2729,9 +3318,9 @@
    "LLM·NLP"
   ],
   "cluster_id": "8427eefc33bbaff6",
-  "cluster_size": 3,
-  "cluster_sources": 3,
-  "score_v2": 4,
+  "cluster_size": 4,
+  "cluster_sources": 4,
+  "score_v2": 5,
   "cluster_lead": true
  },
  {
