@@ -1,5 +1,246 @@
 [
  {
+  "id": "dd715f26c1c2ae05",
+  "title": "Meta accused of seeding pirated books on torrents for 21 months",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTHk4aWhnbzk2WWlfTlRNbldDekJvdzhCYUxlVl9UM0F6YjRCMWFQYmhrNjQtbl9XdlRfSG1HeTRKdkh6UFNzWXMxcGFvY2l4ZUwtV3ROSXJEUFlEMG5Zd1ZpME8yRDJkcVZCQldsMi1vM1ZKWEFobVJ0eHNuVjhDMnE1dWp5TGYxTWx5Z2dFSUNIRTZjVTRIRg?oc=5",
+  "source": "Pasquale Pillitteri",
+  "source_type": "media",
+  "published_at": "2026-12-22T17:28:34+00:00",
+  "collected_at": "2026-12-22T17:42:29.981394+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": false,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "5d30e08ac3bad633",
+  "title": "Working around monitors with CoT control",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdXVERFlLbzZQTGduRVRKeDBOQ1J0Tkh6Q05IMExDR2N1RFpCQndPM1laR2xjdkcyYmM1TVNsYVdWSEJUdTJiN0xGV0hQLU8wck5vZms2Zlpyb1ZsV05CQ1liLUk2MkNHVi11YnpiYXBGTThrMzJPb1ZGXzUyajd3SVJHZHZ0bmta?oc=5",
+  "source": "Anthropic Alignment Blog",
+  "source_type": "press",
+  "published_at": "2026-12-22T17:24:10+00:00",
+  "collected_at": "2026-12-22T17:42:29.981394+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "558914c373d092a6",
+  "title": "Trying to work around internal security or safety measures",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wVC0wSXlNMlJjbDdsOVZLVy1IZy1hcWEzU0F1aDEycTdaampQY2NnRW5DSXFmaFNJUWJ2NGZHd2hrcl9BQmxIX0MzRXMxNnNGQ2pPcVpCckQyZ2FNSkRIT0tXek82OThrSGNJWGx5VzMwend3LUx3MnVoNA?oc=5",
+  "source": "Anthropic Alignment Blog",
+  "source_type": "press",
+  "published_at": "2026-12-22T17:24:09+00:00",
+  "collected_at": "2026-12-22T17:42:29.981394+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "safety"
+  ],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "775283ebdac42a1a",
+  "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+  "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-12-22T17:20:26+00:00",
+  "collected_at": "2026-12-22T17:42:29.981394+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "congress"
+  ],
+  "score": 2,
+  "feed_name": "Ars Technica AI",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "fe5c30f30227b2e6",
+  "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+  "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-22T16:41:50+00:00",
+  "collected_at": "2026-12-22T17:42:29.981394+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "coding",
+   "agent"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "1847ea4fb5a34b43",
+  "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+  "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-22T15:45:15+00:00",
+  "collected_at": "2026-12-22T17:42:29.981394+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "47faceabab2e388e",
+  "title": "Are we in the middle of the next crypto war?",
+  "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-22T15:00:00+00:00",
+  "collected_at": "2026-12-22T17:42:29.981394+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "405742c61e44c0a9",
+  "title": "Bringing real-time security oversight to AI agents",
+  "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+  "source": "Google DeepMind",
+  "source_type": "press",
+  "published_at": "2026-12-22T14:02:46+00:00",
+  "collected_at": "2026-12-22T17:42:29.981394+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "agent"
+  ],
+  "score": 3,
+  "feed_name": "Google DeepMind",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "55d207cb0ca7c29d",
+  "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+  "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-22T13:33:18+00:00",
+  "collected_at": "2026-12-22T17:42:29.981394+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "regulator"
+  ],
+  "score": 3,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
+  "id": "f20fbb1d73aef30b",
+  "title": "AI 에이전트가 똑똑해질수록 인간은 이해하기 어려워진다?…알리바바, 에이전틱 AI의 새로운 딜레마 제기",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43370",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-22T10:25:02+00:00",
+  "collected_at": "2026-12-22T17:42:29.981394+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "Alibaba"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "9e5b1f56505884eb",
+  "title": "라이프엑스, 육아 AI ‘톡톡이’ 출시 8개월 만에 누적 질문 70만건 돌파",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43369",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-22T10:01:32+00:00",
+  "collected_at": "2026-12-22T17:42:29.981394+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "출시"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "71239cea68229f04",
+  "title": "한 곡을 17개 트랙으로 분리하는 AI…마인드로직, 음성 AI 플랫폼 ‘듀에타’ 출시",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43368",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-22T09:57:52+00:00",
+  "collected_at": "2026-12-22T17:42:29.981394+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "출시"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "음성·오디오"
+  ],
+  "score_v2": 3
+ },
+ {
   "id": "56fa827bd7e910db",
   "title": "에스투더블유, 마이크로소프트와 에이전틱 AI 보안 협력…금융권 사이버 위협 대응 강화",
   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43367",
@@ -1259,6 +1500,26 @@
    "월드모델·로보틱스"
   ],
   "score_v2": 2
+ },
+ {
+  "id": "f0d10c2831494cc6",
+  "title": "Opening an OpenAI Office in Canada",
+  "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-22T00:00:00+00:00",
+  "collected_at": "2026-12-22T17:42:29.981394+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "score_v2": 3
  },
  {
   "id": "26ad207c3a5b8f38",

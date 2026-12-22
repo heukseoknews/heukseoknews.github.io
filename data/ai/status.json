@@ -1,9 +1,9 @@
 {
  "last_run": {
-  "started_at": "2026-12-22T09:36:13.917264+00:00",
-  "finished_at": "2026-12-22T09:36:17.800579+00:00",
+  "started_at": "2026-12-22T17:42:29.981394+00:00",
+  "finished_at": "2026-12-22T17:42:33.532815+00:00",
   "candidates": 302,
-  "added": 55,
+  "added": 13,
   "failed": [],
   "noted": [],
   "blocked": {}
@@ -11,20 +11,20 @@
  "sources": {
   "OpenAI News": {
    "ok": true,
-   "last_run_at": "2026-12-22T09:36:13.917264+00:00",
-   "last_success_at": "2026-12-22T09:36:13.917264+00:00",
+   "last_run_at": "2026-12-22T17:42:29.981394+00:00",
+   "last_success_at": "2026-12-22T17:42:29.981394+00:00",
    "consecutive_failures": 0,
-   "entries": 1487,
-   "kept": 65,
+   "entries": 1488,
+   "kept": 66,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "too_old": 35
+    "too_old": 34
    },
    "filtered": [],
-   "oldest": "2026-11-13T08:00:00+00:00",
-   "newest": "2026-12-21T14:00:00+00:00",
+   "oldest": "2026-11-13T15:00:00+00:00",
+   "newest": "2026-12-22T00:00:00+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -33,20 +33,20 @@
   },
   "Google DeepMind": {
    "ok": true,
-   "last_run_at": "2026-12-22T09:36:13.917264+00:00",
-   "last_success_at": "2026-12-22T09:36:13.917264+00:00",
+   "last_run_at": "2026-12-22T17:42:29.981394+00:00",
+   "last_success_at": "2026-12-22T17:42:29.981394+00:00",
    "consecutive_failures": 0,
    "entries": 100,
-   "kept": 14,
+   "kept": 15,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "too_old": 86
+    "too_old": 85
    },
    "filtered": [],
-   "oldest": "2026-03-25T16:01:39+00:00",
-   "newest": "2026-12-16T20:03:38+00:00",
+   "oldest": "2026-03-25T16:46:20+00:00",
+   "newest": "2026-12-22T14:02:46+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -55,8 +55,8 @@
   },
   "Hugging Face Blog": {
    "ok": true,
-   "last_run_at": "2026-12-22T09:36:13.917264+00:00",
-   "last_success_at": "2026-12-22T09:36:13.917264+00:00",
+   "last_run_at": "2026-12-22T17:42:29.981394+00:00",
+   "last_success_at": "2026-12-22T17:42:29.981394+00:00",
    "consecutive_failures": 0,
    "entries": 100,
    "kept": 35,
@@ -77,8 +77,8 @@
   },
   "NVIDIA Blog": {
    "ok": true,
-   "last_run_at": "2026-12-22T09:36:13.917264+00:00",
-   "last_success_at": "2026-12-22T09:36:13.917264+00:00",
+   "last_run_at": "2026-12-22T17:42:29.981394+00:00",
+   "last_success_at": "2026-12-22T17:42:29.981394+00:00",
    "consecutive_failures": 0,
    "entries": 18,
    "kept": 18,
@@ -108,22 +108,24 @@
   },
   "TechCrunch AI": {
    "ok": true,
-   "last_run_at": "2026-12-22T09:36:13.917264+00:00",
-   "last_success_at": "2026-12-22T09:36:13.917264+00:00",
+   "last_run_at": "2026-12-22T17:42:29.981394+00:00",
+   "last_success_at": "2026-12-22T17:42:29.981394+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 2
+    "low_relevance": 4
    },
    "filtered": [
+    "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+    "Are we in the middle of the next crypto war?",
     "Proton takes on Google Translate with a privacy-focused translation service",
     "US Senate passes new chip export controls"
    ],
-   "oldest": "2026-12-18T22:19:44+00:00",
-   "newest": "2026-12-21T21:55:48+00:00",
+   "oldest": "2026-12-20T16:10:00+00:00",
+   "newest": "2026-12-22T16:41:50+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -132,23 +134,24 @@
   },
   "Ars Technica AI": {
    "ok": true,
-   "last_run_at": "2026-12-22T09:36:13.917264+00:00",
-   "last_success_at": "2026-12-22T09:36:13.917264+00:00",
+   "last_run_at": "2026-12-22T17:42:29.981394+00:00",
+   "last_success_at": "2026-12-22T17:42:29.981394+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 3
+    "low_relevance": 4
    },
    "filtered": [
+    "Congress just made it a lot harder for Trump to keep his trade truce with China",
     "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
     "“The answer is no”: What comes next after Americans voted against data centers?",
     "Drone swarm talks like dolphins to hide military comms while hunting subs"
    ],
-   "oldest": "2026-12-10T17:25:57+00:00",
-   "newest": "2026-12-21T21:44:38+00:00",
+   "oldest": "2026-12-10T19:48:22+00:00",
+   "newest": "2026-12-22T17:20:26+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -157,8 +160,8 @@
   },
   "AI타임스": {
    "ok": true,
-   "last_run_at": "2026-12-22T09:36:13.917264+00:00",
-   "last_success_at": "2026-12-22T09:36:13.917264+00:00",
+   "last_run_at": "2026-12-22T17:42:29.981394+00:00",
+   "last_success_at": "2026-12-22T17:42:29.981394+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
@@ -189,8 +192,8 @@
   },
   "인공지능신문": {
    "ok": true,
-   "last_run_at": "2026-12-22T09:36:13.917264+00:00",
-   "last_success_at": "2026-12-22T09:36:13.917264+00:00",
+   "last_run_at": "2026-12-22T17:42:29.981394+00:00",
+   "last_success_at": "2026-12-22T17:42:29.981394+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
@@ -203,8 +206,8 @@
     "\"전산망 교체도 영업 중단도 없다\"…밸류엑스, 인도네시아 유통기업 AX 기반 구축",
     "한미, 자율주행차 상용화 위한 공동 표준화 로드맵 발간…북미시장 진출 기반 마련"
    ],
-   "oldest": "2026-12-19T01:50:00+00:00",
-   "newest": "2026-12-22T09:30:09+00:00",
+   "oldest": "2026-12-19T02:43:41+00:00",
+   "newest": "2026-12-22T10:25:02+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -213,17 +216,17 @@
   },
   "Anthropic 공식(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-22T09:36:13.917264+00:00",
-   "last_success_at": "2026-12-22T09:36:13.917264+00:00",
+   "last_run_at": "2026-12-22T17:42:29.981394+00:00",
+   "last_success_at": "2026-12-22T17:42:29.981394+00:00",
    "consecutive_failures": 0,
-   "entries": 33,
-   "kept": 24,
+   "entries": 32,
+   "kept": 23,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "junk_title": 7,
-    "too_old": 2
+    "too_old": 2,
+    "junk_title": 7
    },
    "filtered": [
     "[노이즈 제목] - Anthropic",
@@ -235,7 +238,7 @@
     "[노이즈 제목] - Anthropic"
    ],
    "oldest": "2026-01-21T16:14:50+00:00",
-   "newest": "2026-12-22T07:32:03+00:00",
+   "newest": "2026-12-22T17:24:10+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -244,22 +247,23 @@
   },
   "Meta AI(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-22T09:36:13.917264+00:00",
-   "last_success_at": "2026-12-22T09:36:13.917264+00:00",
+   "last_run_at": "2026-12-22T17:42:29.981394+00:00",
+   "last_success_at": "2026-12-22T17:42:29.981394+00:00",
    "consecutive_failures": 0,
-   "entries": 6,
-   "kept": 6,
+   "entries": 5,
+   "kept": 5,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 2
+    "low_relevance": 3
    },
    "filtered": [
-    "Have You Noticed This New Icon on WhatsApp? You Won't Believe What It Can Do!",
-    "Meta Muse models in Foundry enter public preview"
+    "Meta accused of seeding pirated books on torrents for 21 months",
+    "Microsoft brings three Meta Muse models to Foundry public preview",
+    "Have You Noticed This New Icon on WhatsApp? You Won't Believe What It Can Do!"
    ],
-   "oldest": "2026-12-19T10:00:44+00:00",
-   "newest": "2026-12-22T05:30:00+00:00",
+   "oldest": "2026-12-20T14:19:14+00:00",
+   "newest": "2026-12-22T17:28:34+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
