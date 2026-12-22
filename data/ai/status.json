@@ -1,9 +1,9 @@
 {
  "last_run": {
-  "started_at": "2026-12-22T01:02:22.630565+00:00",
-  "finished_at": "2026-12-22T01:02:26.018420+00:00",
-  "candidates": 304,
-  "added": 21,
+  "started_at": "2026-12-22T09:36:13.917264+00:00",
+  "finished_at": "2026-12-22T09:36:17.800579+00:00",
+  "candidates": 302,
+  "added": 55,
   "failed": [],
   "noted": [],
   "blocked": {}
@@ -11,19 +11,19 @@
  "sources": {
   "OpenAI News": {
    "ok": true,
-   "last_run_at": "2026-12-22T01:02:22.630565+00:00",
-   "last_success_at": "2026-12-22T01:02:22.630565+00:00",
+   "last_run_at": "2026-12-22T09:36:13.917264+00:00",
+   "last_success_at": "2026-12-22T09:36:13.917264+00:00",
    "consecutive_failures": 0,
-   "entries": 1486,
-   "kept": 64,
+   "entries": 1487,
+   "kept": 65,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "too_old": 36
+    "too_old": 35
    },
    "filtered": [],
-   "oldest": "2026-11-12T20:00:00+00:00",
+   "oldest": "2026-11-13T08:00:00+00:00",
    "newest": "2026-12-21T14:00:00+00:00",
    "at_limit": true,
    "needs_split": false,
@@ -33,8 +33,8 @@
   },
   "Google DeepMind": {
    "ok": true,
-   "last_run_at": "2026-12-22T01:02:22.630565+00:00",
-   "last_success_at": "2026-12-22T01:02:22.630565+00:00",
+   "last_run_at": "2026-12-22T09:36:13.917264+00:00",
+   "last_success_at": "2026-12-22T09:36:13.917264+00:00",
    "consecutive_failures": 0,
    "entries": 100,
    "kept": 14,
@@ -55,8 +55,8 @@
   },
   "Hugging Face Blog": {
    "ok": true,
-   "last_run_at": "2026-12-22T01:02:22.630565+00:00",
-   "last_success_at": "2026-12-22T01:02:22.630565+00:00",
+   "last_run_at": "2026-12-22T09:36:13.917264+00:00",
+   "last_success_at": "2026-12-22T09:36:13.917264+00:00",
    "consecutive_failures": 0,
    "entries": 100,
    "kept": 35,
@@ -77,8 +77,8 @@
   },
   "NVIDIA Blog": {
    "ok": true,
-   "last_run_at": "2026-12-22T01:02:22.630565+00:00",
-   "last_success_at": "2026-12-22T01:02:22.630565+00:00",
+   "last_run_at": "2026-12-22T09:36:13.917264+00:00",
+   "last_success_at": "2026-12-22T09:36:13.917264+00:00",
    "consecutive_failures": 0,
    "entries": 18,
    "kept": 18,
@@ -108,8 +108,8 @@
   },
   "TechCrunch AI": {
    "ok": true,
-   "last_run_at": "2026-12-22T01:02:22.630565+00:00",
-   "last_success_at": "2026-12-22T01:02:22.630565+00:00",
+   "last_run_at": "2026-12-22T09:36:13.917264+00:00",
+   "last_success_at": "2026-12-22T09:36:13.917264+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
@@ -132,8 +132,8 @@
   },
   "Ars Technica AI": {
    "ok": true,
-   "last_run_at": "2026-12-22T01:02:22.630565+00:00",
-   "last_success_at": "2026-12-22T01:02:22.630565+00:00",
+   "last_run_at": "2026-12-22T09:36:13.917264+00:00",
+   "last_success_at": "2026-12-22T09:36:13.917264+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
@@ -157,28 +157,30 @@
   },
   "AI타임스": {
    "ok": true,
-   "last_run_at": "2026-12-22T01:02:22.630565+00:00",
-   "last_success_at": "2026-12-22T01:02:22.630565+00:00",
+   "last_run_at": "2026-12-22T09:36:13.917264+00:00",
+   "last_success_at": "2026-12-22T09:36:13.917264+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 8
+    "low_relevance": 12
    },
    "filtered": [
-    "머스크, 80조에 커서 인수했지만...그록 사용 비중 석 달 만에 반토막",
-    "정부, 사이버침해 대응 TF 출범...국가핵심기술 보유기업 집중 점검",
-    "내년 공공 SW·ICT장비 사업 7.3조…AX 투자 확대에 22% 증가",
-    "AMD, 7630억 매개변수 '딥시크 V4.1'을 PC 한 대로 구동",
-    "아틀라스, 현대차 공장서 부품 배치 98% 성공...상용화 속도전",
-    "로빈후드, 그록에 사람 승인 없는 주식 매매 허용...\"손실은 투자자 책임\"",
-    "브라질 태양광 모듈 수입량 41% 감소…가격은 18% 상승",
-    "폴란드 태양광 설비용량, 내년 석탄화력 추월 전망"
+    "미스트랄, 음성 모델 '복스트랄 3.1' 출시...성능 높이고 가격 유지",
+    "업스테이지도 해킹 피해...고객 정보 유출 \"재발 방지 최선\"",
+    "피클, 알토스벤처스 등서 투자 유치…누적 1000억원",
+    "피클, KT·LGU+와 잇달아 제휴...통신사 협력 확대",
+    "\"피클, 제일 싼 거 골라줘\" 안 통했다...가격보다 '신뢰' 먼저 봤다",
+    "한컴, 3년간 잉여현금 45% 이상 주주환원…2030년 매출 1조 목표",
+    "머스크·스페이스X, 미국 어린이 920만명에게 주식 2주씩 기부",
+    "미 의회, 반도체 수출통제 강화법 만장일치 통과...트럼프 서명만 남아",
+    "엔비디아의 17조 허깅페이스 인수, 미국·EU 반독점 심사대에",
+    "젠슨 황, 직원들에게 재차 사과...주주들은 이사회 감독 강화 요구"
    ],
-   "oldest": "2026-12-20T08:51:56+00:00",
-   "newest": "2026-12-22T00:00:00+00:00",
+   "oldest": "2026-12-21T08:42:15+00:00",
+   "newest": "2026-12-22T09:08:06+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -187,8 +189,8 @@
   },
   "인공지능신문": {
    "ok": true,
-   "last_run_at": "2026-12-22T01:02:22.630565+00:00",
-   "last_success_at": "2026-12-22T01:02:22.630565+00:00",
+   "last_run_at": "2026-12-22T09:36:13.917264+00:00",
+   "last_success_at": "2026-12-22T09:36:13.917264+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
@@ -201,8 +203,8 @@
     "\"전산망 교체도 영업 중단도 없다\"…밸류엑스, 인도네시아 유통기업 AX 기반 구축",
     "한미, 자율주행차 상용화 위한 공동 표준화 로드맵 발간…북미시장 진출 기반 마련"
    ],
-   "oldest": "2026-12-18T02:40:05+00:00",
-   "newest": "2026-12-22T00:56:56+00:00",
+   "oldest": "2026-12-19T01:50:00+00:00",
+   "newest": "2026-12-22T09:30:09+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -211,17 +213,17 @@
   },
   "Anthropic 공식(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-22T01:02:22.630565+00:00",
-   "last_success_at": "2026-12-22T01:02:22.630565+00:00",
+   "last_run_at": "2026-12-22T09:36:13.917264+00:00",
+   "last_success_at": "2026-12-22T09:36:13.917264+00:00",
    "consecutive_failures": 0,
-   "entries": 34,
-   "kept": 26,
+   "entries": 33,
+   "kept": 24,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "too_old": 1,
-    "junk_title": 7
+    "junk_title": 7,
+    "too_old": 2
    },
    "filtered": [
     "[노이즈 제목] - Anthropic",
@@ -233,7 +235,7 @@
     "[노이즈 제목] - Anthropic"
    ],
    "oldest": "2026-01-21T16:14:50+00:00",
-   "newest": "2026-12-22T00:03:23+00:00",
+   "newest": "2026-12-22T07:32:03+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -242,23 +244,22 @@
   },
   "Meta AI(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-22T01:02:22.630565+00:00",
-   "last_success_at": "2026-12-22T01:02:22.630565+00:00",
+   "last_run_at": "2026-12-22T09:36:13.917264+00:00",
+   "last_success_at": "2026-12-22T09:36:13.917264+00:00",
    "consecutive_failures": 0,
-   "entries": 7,
-   "kept": 7,
+   "entries": 6,
+   "kept": 6,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 3
+    "low_relevance": 2
    },
    "filtered": [
-    "Dense vs MoE on Real GPU Work: SelfForge-30B-Dense vs SelfForge-35B — Joshua Warren",
-    "Meta Muse models in Foundry enter public preview",
-    "Have You Noticed This New Icon on WhatsApp? You Won't Believe What It Can Do!"
+    "Have You Noticed This New Icon on WhatsApp? You Won't Believe What It Can Do!",
+    "Meta Muse models in Foundry enter public preview"
    ],
    "oldest": "2026-12-19T10:00:44+00:00",
-   "newest": "2026-12-21T14:14:08+00:00",
+   "newest": "2026-12-22T05:30:00+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
