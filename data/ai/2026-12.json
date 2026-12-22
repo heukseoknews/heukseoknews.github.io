@@ -1,5 +1,332 @@
 [
  {
+  "id": "fd1dd549232ecb20",
+  "title": "KB금융, 오픈AI와 금융 AX 협력 확대…보안 특화 AI ‘데이브레이크’ 도입",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43352",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-22T00:56:56+00:00",
+  "collected_at": "2026-12-22T01:02:22.630565+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "협력",
+   "AX",
+   "도입"
+  ],
+  "score": 4,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "39ad7b8d518cf3ad",
+  "title": "기존 AI가 놓친 뇌 이상 소견 31건, 또 다른 AI가 모두 찾아냈다…서울아산병원, 협업형 AI '브레인CT-클립' 공개",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43351",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-22T00:41:12+00:00",
+  "collected_at": "2026-12-22T01:02:22.630565+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "공개"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "ff51bb670797638c",
+  "title": "How AI is changing AI research",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zZ2NoMEF3bzF6cDlfZFFZaF9fMUlnSExMMDJYSTUtMGllRnp2dm5LeW9tZk5oVUVTSHlzRFhYNTRObHpZY2oxLTlYYlNIVDR1YmFnb1l0MjZiaHI3YkNyMnFBYk1JLVFWQ3c?oc=5",
+  "source": "Anthropic",
+  "source_type": "press",
+  "published_at": "2026-12-22T00:03:23+00:00",
+  "collected_at": "2026-12-22T01:02:22.630565+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "2a797e4634ae86e9",
+  "title": "[AI리더의 서가] 피지컬 AI - 보고 이해하고 움직이는 AI",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218562",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-22T00:00:00+00:00",
+  "collected_at": "2026-12-22T01:02:22.630565+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "26ad207c3a5b8f38",
+  "title": "Piloting a speed limit on AI self-improvement",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5",
+  "source": "Anthropic",
+  "source_type": "press",
+  "published_at": "2026-12-21T23:57:16+00:00",
+  "collected_at": "2026-12-22T01:02:22.630565+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "bf389aee1f61e0a1",
+  "title": "\"전산망 교체도 영업 중단도 없다\"…밸류엑스, 인도네시아 유통기업 AX 기반 구축",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43350",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-21T23:54:20+00:00",
+  "collected_at": "2026-12-22T01:02:22.630565+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "AX"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "486fe361b7b4c1d2",
+  "title": "\"AI, 전 세계 식물의 탄소 흡수량 1시간 단위로 추적\"…UNIST, 광합성 추정 AI 개발",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43349",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-21T23:33:28+00:00",
+  "collected_at": "2026-12-22T01:02:22.630565+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "b969394a4a991573",
+  "title": "[12월21일] 구글, 제미나이에서 숫자 빼고 원소 이름만 남긴 이유",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218681",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-21T22:00:00+00:00",
+  "collected_at": "2026-12-22T01:02:22.630565+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "4c4137f7e110523a",
+  "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+  "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-21T21:55:48+00:00",
+  "collected_at": "2026-12-22T01:02:22.630565+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "ceo"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "Microsoft"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "9b6ca99f803bfb2d",
+  "title": "오픈AI, 미공개 내부 모델 'GPT-에이다' 기업에 제한 개방",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218727",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-21T21:52:30+00:00",
+  "collected_at": "2026-12-22T01:02:22.630565+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "공개",
+   "모델"
+  ],
+  "score": 5,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 4
+ },
+ {
+  "id": "f680862713cb64f8",
+  "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+  "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-12-21T21:44:38+00:00",
+  "collected_at": "2026-12-22T01:02:22.630565+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Ars Technica AI",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "84fa61836dd1ca8c",
+  "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+  "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-21T21:35:40+00:00",
+  "collected_at": "2026-12-22T01:02:22.630565+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "model"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "e38ddb4ae88d827a",
+  "title": "When AI can outthink us, what still makes humans special?",
+  "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-12-21T21:08:03+00:00",
+  "collected_at": "2026-12-22T01:02:22.630565+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Ars Technica AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "edc66082573bace0",
+  "title": "앤트로픽, '오퍼스·소네트 5.6' 출시...성능 높이고 가격은 그대로",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218726",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-21T20:56:20+00:00",
+  "collected_at": "2026-12-22T01:02:22.630565+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "출시"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
+  "id": "400b2fc5afa9f723",
+  "title": "Robots build solar farms as US solar power growth faces labor shortage",
+  "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-12-21T20:29:59+00:00",
+  "collected_at": "2026-12-22T01:02:22.630565+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Ars Technica AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "ac92d9bcd184c0b2",
+  "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+  "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-21T20:14:47+00:00",
+  "collected_at": "2026-12-22T01:02:22.630565+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
   "id": "eae2c236766b85ec",
   "title": "AI 시대 국내 일자리 명암...수혜 직종도 20대 후반 고용 10% 감소",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=218725",
@@ -156,6 +483,55 @@
   "orgs": [
    "LLM·NLP"
   ],
+  "score_v2": 3,
+  "cluster_id": "17577206f2a51149",
+  "cluster_size": 2,
+  "cluster_sources": 1
+ },
+ {
+  "id": "17577206f2a51149",
+  "title": "Claude’s Constitution",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxTXZseTF4cWRDRXdERGtCNzhHWmdjOVB6RGhSdHRSaFo1SWZaTHB6RGpXdmtqZlpuT3RkSk1HNjBmcE1uQXZzWjVQbnZ6Nm9vX1dR?oc=5",
+  "source": "Anthropic",
+  "source_type": "press",
+  "published_at": "2026-12-21T17:59:34+00:00",
+  "collected_at": "2026-12-22T01:02:22.630565+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "cluster_id": "17577206f2a51149",
+  "cluster_size": 2,
+  "cluster_sources": 1,
+  "score_v2": 3,
+  "cluster_lead": true
+ },
+ {
+  "id": "7cb1821d6b1330cb",
+  "title": "An update on inoculation prompting",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GSVlpam5KYkdib3REOXFIcFpweWpmY0FNdVJFTHdLN1UxbnYxRUtQUGZsQnI4MlhMbFdQUWtScTBoQVdKbXdZM0x6MThSQUhFWnVOcy1CdFUyMjhXWDNCSVFEeTY4WWpIYS1vTnVocGhpSlJhby12RzFXTE4?oc=5",
+  "source": "Anthropic Alignment Blog",
+  "source_type": "press",
+  "published_at": "2026-12-21T17:57:55+00:00",
+  "collected_at": "2026-12-22T01:02:22.630565+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "update"
+  ],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
   "score_v2": 3
  },
  {
@@ -166,6 +542,28 @@
   "source_type": "press",
   "published_at": "2026-12-21T17:57:35+00:00",
   "collected_at": "2026-12-21T19:58:05.966261+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "alignment"
+  ],
+  "score": 3,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "d060f771106ecd8b",
+  "title": "Anthropic’s alignment evaluations",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xdjI1ZngzTktFZUV6WDdGOTdRNHptSDJMdDlzTXFYZm1oOFg1RkRxWDltWlRJTVp1WTlzTXJ6QTJYdXBBaDFYak1oNFNRVEtzcmIyM0lNbDMyLTdKanBsVXJZSQ?oc=5",
+  "source": "Anthropic Alignment Blog",
+  "source_type": "press",
+  "published_at": "2026-12-21T17:56:14+00:00",
+  "collected_at": "2026-12-22T01:02:22.630565+00:00",
   "category": "정책·규제·안전",
   "sub_categories": [],
   "tags": [
@@ -1754,6 +2152,29 @@
   "companies": [],
   "orgs": [],
   "score_v2": 2
+ },
+ {
+  "id": "7bcfd617ed679f32",
+  "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+  "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-21T00:00:00+00:00",
+  "collected_at": "2026-12-22T01:02:22.630565+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "introducing",
+   "model"
+  ],
+  "score": 5,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 4
  },
  {
   "id": "0862516e6ecb2380",
@@ -11361,7 +11782,10 @@
   "orgs": [
    "LLM·NLP"
   ],
-  "score_v2": 3
+  "score_v2": 3,
+  "cluster_id": "aa149d83f937d6ab",
+  "cluster_size": 2,
+  "cluster_sources": 2
  },
  {
   "id": "aa149d83f937d6ab",
@@ -11387,7 +11811,11 @@
   "orgs": [
    "LLM·NLP"
   ],
-  "score_v2": 3
+  "score_v2": 3,
+  "cluster_id": "aa149d83f937d6ab",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "cluster_lead": true
  },
  {
   "id": "efa3fc98fad32e37",
@@ -17804,6 +18232,26 @@
   "companies": [],
   "orgs": [],
   "score_v2": 3
+ },
+ {
+  "id": "cb335a570ca5c6d2",
+  "title": "Firmware Vulnerability Research With Codex",
+  "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-10T00:00:00+00:00",
+  "collected_at": "2026-12-22T01:02:22.630565+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 2
  },
  {
   "id": "33f4653d5f03f30e",
