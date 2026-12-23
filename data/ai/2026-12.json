@@ -1,5 +1,152 @@
 [
  {
+  "id": "8c559124acce8f6a",
+  "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+  "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-12-23T17:22:03+00:00",
+  "collected_at": "2026-12-23T17:36:22.197091+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "chip"
+  ],
+  "score": 2,
+  "feed_name": "Ars Technica AI",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "208aef7a332faa93",
+  "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+  "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-23T16:43:29+00:00",
+  "collected_at": "2026-12-23T17:36:22.197091+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "fee685afe811fd49",
+  "title": "US AI regulations, from principles to (a lack of) actions",
+  "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-12-23T16:01:07+00:00",
+  "collected_at": "2026-12-23T17:36:22.197091+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "regulation"
+  ],
+  "score": 3,
+  "feed_name": "Ars Technica AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
+  "id": "11c24fddc04f52af",
+  "title": "\"휴머노이드 400대, 5분마다 집단학습!\"…피규어AI, 실세계 강화학습 시설 ‘더 루프’ 공개",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43400",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-23T10:08:25+00:00",
+  "collected_at": "2026-12-23T17:36:22.197091+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "공개"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "월드모델·로보틱스",
+   "통계·ML·시계열"
+  ],
+  "cluster_id": "e9f110091a13ac35",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 3
+ },
+ {
+  "id": "347151323a0d0ae9",
+  "title": "맞춤형 AI 칩 출하량 내년 GPU 추월...구글 HBM 수요 엔비디아 육박",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218789",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-23T09:17:58+00:00",
+  "collected_at": "2026-12-23T17:36:22.197091+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "gpu"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind",
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "de03cde7920e1fe0",
+  "title": "도시바, 보안·데이터 관리 강화한 시스템 제어용 마이크로컨트롤러 양산",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43399",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-23T09:15:50+00:00",
+  "collected_at": "2026-12-23T17:36:22.197091+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "59dd824a9ca24943",
+  "title": "앤트로픽 \"클로드 오퍼스 5.6에는 작업 방법 대신 목표를 제시하라\"",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218794",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-23T08:59:27+00:00",
+  "collected_at": "2026-12-23T17:36:22.197091+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
   "id": "7d71e417e7eaa5bb",
   "title": "구글, AI 에이전트 감시하는 AI 개발...프롬프트 인젝션 성공률 3분의 1로",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=218813",
@@ -212,7 +359,11 @@
   "orgs": [
    "월드모델·로보틱스"
   ],
-  "score_v2": 3
+  "score_v2": 3,
+  "cluster_id": "e9f110091a13ac35",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "cluster_lead": true
  },
  {
   "id": "f3173bb52dd79e02",
@@ -1295,6 +1446,24 @@
   "companies": [
    "Apple"
   ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "7c825765ca7384c2",
+  "title": "Animating worlds",
+  "url": "https://openai.com/index/animating-worlds",
+  "source": "OpenAI",
+  "source_type": "press",
+  "published_at": "2026-12-23T00:00:00+00:00",
+  "collected_at": "2026-12-23T17:36:22.197091+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "OpenAI News",
+  "relevant": true,
+  "companies": [],
   "orgs": [],
   "score_v2": 2
  },
