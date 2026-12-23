@@ -1,5 +1,154 @@
 [
  {
+  "id": "d725068dc77236ae",
+  "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+  "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-23T22:19:38+00:00",
+  "collected_at": "2026-12-23T23:32:49.464078+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "safety",
+   "government"
+  ],
+  "score": 3,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "75f6fd5265463f8a",
+  "title": "[12월23일] AI 경쟁, '잘 만드는 것'을 넘어 '잘 쓰게 하는 것'으로",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218783",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-23T22:00:00+00:00",
+  "collected_at": "2026-12-23T23:32:49.464078+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "351b860b53c246e4",
+  "title": "Loyal AI Releases Open Weights Loyal Puli 30B Model With A \"No Anthropic\" License",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUU5TU3hzS0Z0YTFRcWcxMnA3MkY2SVNhVFZlYk5oT09HcHk0dHlKU1BTSVpOZzJxX245QTYwbVBCRFVKbnE1T3FCY2VGQVlOT2o0VlFRQ1VidFY3Ym1mU1JtU3RtR3pyYjlBaFdfWVl2V1RWYWdhR1NMSk82NVJWQ21mRUxSeE4zaW1EY3hwZ2FuM2dveUwtVXNPMFJFc2pER2VjNnBMRzJ3dw?oc=5",
+  "source": "OfficeChai",
+  "source_type": "media",
+  "published_at": "2026-12-23T21:11:07+00:00",
+  "collected_at": "2026-12-23T23:32:49.464078+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [
+   "모델·제품 출시"
+  ],
+  "tags": [
+   "release",
+   "open weights",
+   "open-weight",
+   "model"
+  ],
+  "score": 4,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
+  "id": "0791e9190e82b969",
+  "title": "Tools for building a golden library for all of mathematics",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PYTBJcUhWZ2Jlel85TmhwRl9ya2pZMVBURms4R0Z3LXh2N3Y1LU9aakpYVXVHZ0RnTVkxS3ZNTmpFNUlxR2FfdUpHVU9tSEQtRno0c3ZWM1NSSE83ajh5bks1MDNMXzZCR1VmYnZn?oc=5",
+  "source": "Anthropic",
+  "source_type": "press",
+  "published_at": "2026-12-23T20:49:09+00:00",
+  "collected_at": "2026-12-23T23:32:49.464078+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "library",
+   "tool"
+  ],
+  "score": 4,
+  "feed_name": "Anthropic 공식(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "826455f18df17233",
+  "title": "Meta Muse AI: The Personal Assistant Redefining How People Interact with Technology",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdk9GZDBYOVNFVWFYR0dHcGpUZG1ZMnhUU3BhcDhTbkhGWWZFTHJTQ2d1UGxtOXo2TkhZem44UjFzTW9jdDRUOGpTaUxZaUdMbFFlOGV3WnlUeHI5VldTbjdydWxyeW1kMnpreW5lT25hMGJZdUExaFBsM3dLM0dRNnlsUkJUZm5VcmxsXzQteFRBeDFOY2FzclRYSGJqakN3WFItN1NjclE?oc=5",
+  "source": "Roastbrief US",
+  "source_type": "media",
+  "published_at": "2026-12-23T19:13:48+00:00",
+  "collected_at": "2026-12-23T23:32:49.464078+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "e6b031edacd42ec5",
+  "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+  "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-23T18:51:10+00:00",
+  "collected_at": "2026-12-23T23:32:49.464078+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "agent"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "576ea6697707df7b",
+  "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+  "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-12-23T18:30:32+00:00",
+  "collected_at": "2026-12-23T23:32:49.464078+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Ars Technica AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
   "id": "8c559124acce8f6a",
   "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
   "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
