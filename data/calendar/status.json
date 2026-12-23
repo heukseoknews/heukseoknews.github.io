@@ -1,7 +1,7 @@
 {
  "sources": {
   "ccfddl": {
-   "last_attempt_at": "2026-12-22T23:36:31.649008+00:00",
+   "last_attempt_at": "2026-12-23T23:34:45.051160+00:00",
    "validators": {
     "AI/nips.yml": {
      "etag": "W/\"85dbb95df3c065e18c64008ea37c6046b79d9eb93e32d2eb6b8b2777c9322222\"",
@@ -40,7 +40,7 @@
      "v": 2
     },
     "AI/iccv.yml": {
-     "etag": "W/\"8a9448f4792d48be138b364e2a00b58947463fa95d5ec0a4f584d389bf3d299c\"",
+     "etag": "W/\"95ad1efd2094d77e7d36c90ab0336154243854c80c7f0dc5d748df89d0f070f2\"",
      "v": 2
     },
     "AI/eccv.yml": {
@@ -54,18 +54,18 @@
    },
    "errors": [],
    "ok": true,
-   "last_success_at": "2026-12-22T23:36:31.649008+00:00",
-   "count": 99,
+   "last_success_at": "2026-12-23T23:34:45.051160+00:00",
+   "count": 102,
    "channel": "ai"
   },
   "kidi": {
-   "last_attempt_at": "2026-12-22T23:36:31.649008+00:00",
+   "last_attempt_at": "2026-12-23T23:34:45.051160+00:00",
    "ok": true,
    "last_error_at": "2026-12-07T00:43:14.999773+00:00",
    "channel": "insurance",
-   "last_success_at": "2026-12-22T23:36:31.649008+00:00",
+   "last_success_at": "2026-12-23T23:34:45.051160+00:00",
    "count": 12
   }
  },
- "updated_at": "2026-12-22T23:36:31.649008+00:00"
+ "updated_at": "2026-12-23T23:34:45.051160+00:00"
 }
