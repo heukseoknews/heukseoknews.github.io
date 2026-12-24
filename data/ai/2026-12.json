@@ -1,5 +1,156 @@
 [
  {
+  "id": "f04b1baec72bcfd8",
+  "title": "Why tech made us feel insane this year",
+  "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-24T16:01:28+00:00",
+  "collected_at": "2026-12-24T17:27:41.745021+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "a185b8617d747410",
+  "title": "Popular to-do app Things now works with ChatGPT and Claude",
+  "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-24T15:00:00+00:00",
+  "collected_at": "2026-12-24T17:27:41.745021+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "app"
+  ],
+  "score": 3,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "OpenAI",
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "01eee1dacf875858",
+  "title": "Academic publishers’ book quotes to Meta revealed",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OckZvNHdTeUJDWTRpTGNsc3lEMFNvVlQ2cGJ1Mld5SjRZODN6dUFxZ1VORmNIOTdkTnpseGwwUWdzX1VCVm1UM0ZEemxQSUpTdG1VUFhwZlZjbzZOTGx2dWxaUXBwUW5yMFB6RkxPMA?oc=5",
+  "source": "CASRAI",
+  "source_type": "media",
+  "published_at": "2026-12-24T13:56:24+00:00",
+  "collected_at": "2026-12-24T17:27:41.745021+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": false,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "cae36f6a0873027c",
+  "title": "KB금융, AI 기능조직을 사업조직으로 전환…AI플랫폼부문총괄 신설",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43425",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-24T10:22:46+00:00",
+  "collected_at": "2026-12-24T17:27:41.745021+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "기능"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "c52423d9d5ee7f19",
+  "title": "中 즈푸AI, 루프 트랜스포머 기반 ‘GLM-5.4’ 오픈 웨이트 공개…차세대 AI 모델 경쟁",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43424",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-24T10:19:24+00:00",
+  "collected_at": "2026-12-24T17:27:41.745021+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "공개",
+   "모델"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "f18bdddec3bcb56f",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 4
+ },
+ {
+  "id": "283864424817b298",
+  "title": "골드만삭스, 티맵모빌리티 경영권 6000억원에 인수…AI 모빌리티 사업 확대",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43423",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-24T09:49:38+00:00",
+  "collected_at": "2026-12-24T17:27:41.745021+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "인수"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "3d9dc53bd26b2308",
+  "title": "Meta FAIR Opens Memor, a 6B Spatial Intelligence Foundation Model Scaling to 1,024-View Scene Memory",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmNpaEJSakFtR0ExUFRQcGdxM1BVd2JmN2N1OGZIWGx3aEVGMngtVEFSQmU1LW00Sl9JR1k1TTljNDlIRFFHSGx3dUZ1QzNwRVdHbVRMWDNPSk1CRm9LQnppWEZWbzFwejBnM1JDMUkxOHBBSmo5UHc5VmczT1JENVp0bFdvMmtEZ2tpN2duQVN0YzRtVFk1dF9Uc0I3Tklpemh1OA?oc=5",
+  "source": "AI Weekly",
+  "source_type": "media",
+  "published_at": "2026-12-24T09:27:39+00:00",
+  "collected_at": "2026-12-24T17:27:41.745021+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "model"
+  ],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
   "id": "5da147f9901880b5",
   "title": "일본은행 가즈오 총재 “AI, 금리 인상 시기와 속도 결정하는 주요 변수”…글로벌 AI 투자 확대에 금융시장 위험도 경고",
   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43422",
@@ -333,7 +484,11 @@
    "NVIDIA"
   ],
   "orgs": [],
-  "score_v2": 4
+  "score_v2": 4,
+  "cluster_id": "f18bdddec3bcb56f",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "cluster_lead": true
  },
  {
   "id": "43c2dc4115dfc955",
