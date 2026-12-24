@@ -1,5 +1,109 @@
 [
  {
+  "id": "125c1291bcb99fb7",
+  "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+  "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-24T22:32:42+00:00",
+  "collected_at": "2026-12-24T23:17:04.160016+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "agent"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "c8a65c9aca7ed532",
+  "title": "[12월24일] 크리스마스에 다시 불거진 AI 슬롭...음식은 다르다",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218829",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-24T22:00:00+00:00",
+  "collected_at": "2026-12-24T23:17:04.160016+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "8331fa5b5b6b990d",
+  "title": "오픈AI 'AI 결혼식'의 전말...안전장치 고의 제거에 오페라 제작까지",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218857",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-24T21:51:03+00:00",
+  "collected_at": "2026-12-24T23:17:04.160016+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "안전"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "60355ecd455a28d2",
+  "title": "메타, 네덜란드서 스마트 안경 판매 금지...사생활 침해 이유",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218856",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-24T21:12:13+00:00",
+  "collected_at": "2026-12-24T23:17:04.160016+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "b76a377ac4ea7c6d",
+  "title": "트럼프, AI 칩 중국 수출 규제법 서명키로...보복 경고에도 강행",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218855",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-24T20:52:55+00:00",
+  "collected_at": "2026-12-24T23:17:04.160016+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "규제"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
   "id": "f04b1baec72bcfd8",
   "title": "Why tech made us feel insane this year",
   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
