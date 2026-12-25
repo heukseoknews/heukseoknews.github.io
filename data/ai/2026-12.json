@@ -1,5 +1,308 @@
 [
  {
+  "id": "98e197cf7fab7949",
+  "title": "오픈AI, 첫 AI 기기 오프라인 판매 준비...한국서도 인력 채용",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218871",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-25T09:01:36+00:00",
+  "collected_at": "2026-12-25T09:33:05.807271+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "4d69e59ce459f11c",
+  "title": "MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218870",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-25T08:24:56+00:00",
+  "collected_at": "2026-12-25T09:33:05.807271+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "공개"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "6fa44cbffc27c16f",
+  "title": "[AI 이슈트렌드] 조희대 탄핵 반발 속 공공기관 지방 이전·에일리 이혼 주목",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218854",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-25T07:15:00+00:00",
+  "collected_at": "2026-12-25T09:33:05.807271+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "d2f838cf74d70d04",
+  "title": "클로드 코드, 실행 시간 95%는 대기...메모리 최대 84% 절감 가능",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218860",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-25T07:09:07+00:00",
+  "collected_at": "2026-12-25T09:33:05.807271+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "07a6e3540f91e308",
+  "title": "애플, 맥북서 3초 만에 3D 객체 생성...AI와 가상 공간 제작까지",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218868",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-25T06:45:53+00:00",
+  "collected_at": "2026-12-25T09:33:05.807271+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Apple"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "63dbac7bab0f5a5f",
+  "title": "뉴욕주, AI 학습 데이터 공개 의무화...내년 1월1일까지",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218866",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-25T03:00:20+00:00",
+  "collected_at": "2026-12-25T09:33:05.807271+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "공개"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "5a9dca4713dd7bfd",
+  "title": "구글, 3D 디지털 휴먼 기술 오픈소스로 공개...깃허브 인기 1위",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218865",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-25T02:47:08+00:00",
+  "collected_at": "2026-12-25T09:33:05.807271+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "오픈소스",
+   "공개",
+   "깃허브"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "5818499ffda417f9",
+  "title": "EU AI 과학자문단 \"AI의 재귀적 자기개선 막을 국제 협약 필요\"",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218867",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-25T02:23:40+00:00",
+  "collected_at": "2026-12-25T09:33:05.807271+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "eu"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "51ba8f6212999566",
+  "title": "코그니션, 아이폰·아이패드용 '데빈' 출시...이동 중에도 코딩 작업 관리",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218862",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-25T01:54:02+00:00",
+  "collected_at": "2026-12-25T09:33:05.807271+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "출시",
+   "코딩"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "d2d11e8dd1d7b168",
+  "title": "미국, 빅테크 AI 스타트업 우회 인수에 제동...기술·인력도 신고 대상",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218859",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-25T01:41:58+00:00",
+  "collected_at": "2026-12-25T09:33:05.807271+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "인수",
+   "스타트업"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "cb803483487c05ab",
+  "title": "오픈AI, 챗GPT·코덱스에 사운드 생성 AI 도입...게임·영상에 음향까지",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218864",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-25T01:28:37+00:00",
+  "collected_at": "2026-12-25T09:33:05.807271+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "업계·투자 동향"
+  ],
+  "tags": [
+   "도입"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "9b2fd257e3b0bbee",
+  "title": "오픈AI, 내부 모델 7종 성능 공개...드러나는 '내부 AI' 경쟁",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218861",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-25T00:45:35+00:00",
+  "collected_at": "2026-12-25T09:33:05.807271+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "공개",
+   "모델"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
+  "id": "8b42d56af5c683b9",
+  "title": "달리는 열차에서 AI로 철도시설물 이상 탐지…투아이시스, 약 490억원 계약·수주",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218804",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-25T00:10:00+00:00",
+  "collected_at": "2026-12-25T09:33:05.807271+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "통계·ML·시계열"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "e1b4e6ada0b4ba91",
+  "title": "[AI리더의 서가] 하네스 엔지니어링 클로드 코드로 내 일을 대신하는 AI 에이전트 만들기",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218565",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-25T00:00:00+00:00",
+  "collected_at": "2026-12-25T09:33:05.807271+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 2
+ },
+ {
   "id": "125c1291bcb99fb7",
   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
