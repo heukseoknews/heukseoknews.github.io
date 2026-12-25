@@ -1,8 +1,8 @@
 {
  "last_run": {
-  "started_at": "2026-12-25T17:24:21.696148+00:00",
-  "finished_at": "2026-12-25T17:24:25.498299+00:00",
-  "candidates": 290,
+  "started_at": "2026-12-25T23:13:49.624245+00:00",
+  "finished_at": "2026-12-25T23:13:53.642492+00:00",
+  "candidates": 289,
   "added": 3,
   "failed": [],
   "noted": [],
@@ -11,8 +11,8 @@
  "sources": {
   "OpenAI News": {
    "ok": true,
-   "last_run_at": "2026-12-25T17:24:21.696148+00:00",
-   "last_success_at": "2026-12-25T17:24:21.696148+00:00",
+   "last_run_at": "2026-12-25T23:13:49.624245+00:00",
+   "last_success_at": "2026-12-25T23:13:49.624245+00:00",
    "consecutive_failures": 0,
    "entries": 1492,
    "kept": 62,
@@ -33,8 +33,8 @@
   },
   "Google DeepMind": {
    "ok": true,
-   "last_run_at": "2026-12-25T17:24:21.696148+00:00",
-   "last_success_at": "2026-12-25T17:24:21.696148+00:00",
+   "last_run_at": "2026-12-25T23:13:49.624245+00:00",
+   "last_success_at": "2026-12-25T23:13:49.624245+00:00",
    "consecutive_failures": 0,
    "entries": 100,
    "kept": 13,
@@ -55,8 +55,8 @@
   },
   "Hugging Face Blog": {
    "ok": true,
-   "last_run_at": "2026-12-25T17:24:21.696148+00:00",
-   "last_success_at": "2026-12-25T17:24:21.696148+00:00",
+   "last_run_at": "2026-12-25T23:13:49.624245+00:00",
+   "last_success_at": "2026-12-25T23:13:49.624245+00:00",
    "consecutive_failures": 0,
    "entries": 100,
    "kept": 33,
@@ -77,8 +77,8 @@
   },
   "NVIDIA Blog": {
    "ok": true,
-   "last_run_at": "2026-12-25T17:24:21.696148+00:00",
-   "last_success_at": "2026-12-25T17:24:21.696148+00:00",
+   "last_run_at": "2026-12-25T23:13:49.624245+00:00",
+   "last_success_at": "2026-12-25T23:13:49.624245+00:00",
    "consecutive_failures": 0,
    "entries": 18,
    "kept": 18,
@@ -108,8 +108,8 @@
   },
   "TechCrunch AI": {
    "ok": true,
-   "last_run_at": "2026-12-25T17:24:21.696148+00:00",
-   "last_success_at": "2026-12-25T17:24:21.696148+00:00",
+   "last_run_at": "2026-12-25T23:13:49.624245+00:00",
+   "last_success_at": "2026-12-25T23:13:49.624245+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
@@ -134,8 +134,8 @@
   },
   "Ars Technica AI": {
    "ok": true,
-   "last_run_at": "2026-12-25T17:24:21.696148+00:00",
-   "last_success_at": "2026-12-25T17:24:21.696148+00:00",
+   "last_run_at": "2026-12-25T23:13:49.624245+00:00",
+   "last_success_at": "2026-12-25T23:13:49.624245+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
@@ -161,8 +161,8 @@
   },
   "AI타임스": {
    "ok": true,
-   "last_run_at": "2026-12-25T17:24:21.696148+00:00",
-   "last_success_at": "2026-12-25T17:24:21.696148+00:00",
+   "last_run_at": "2026-12-25T23:13:49.624245+00:00",
+   "last_success_at": "2026-12-25T23:13:49.624245+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
@@ -172,17 +172,17 @@
     "low_relevance": 8
    },
    "filtered": [
+    "구글, '안티그래비티' 기능 대폭 강화...한국어 등 30개 언어 지원",
     "아마존, 600억원 들인 '알트먼 영화' 배급 포기...재시 CEO가 관람 후 논의",
     "구글, 3D 디지털 휴먼 기술 오픈소스로 공개...깃허브 인기 1위",
     "코그니션, 아이폰·아이패드용 '데빈' 출시...이동 중에도 코딩 작업 관리",
     "메타, 네덜란드서 스마트 안경 판매 금지...사생활 침해 이유",
     "월드랩스, 이미지 한 장으로 도시 규모 3D 공간 생성...텐센트도 가세",
     "테슬라, 첫 '사이버캡' 개인 고객에 인도...차량 4000만원·월 40만원",
-    "중국 기업, 규제 대상 엔비디아 칩 6800억 구매 계약...공시에 드러나",
-    "문샷, 플래그십급 지능에 출력 가격 8분의 1 '키미 플래시' 출시...텐센트도 가세"
+    "중국 기업, 규제 대상 엔비디아 칩 6800억 구매 계약...공시에 드러나"
    ],
-   "oldest": "2026-12-23T08:37:47+00:00",
-   "newest": "2026-12-25T10:04:19+00:00",
+   "oldest": "2026-12-23T09:17:58+00:00",
+   "newest": "2026-12-25T22:59:52+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -191,8 +191,8 @@
   },
   "인공지능신문": {
    "ok": true,
-   "last_run_at": "2026-12-25T17:24:21.696148+00:00",
-   "last_success_at": "2026-12-25T17:24:21.696148+00:00",
+   "last_run_at": "2026-12-25T23:13:49.624245+00:00",
+   "last_success_at": "2026-12-25T23:13:49.624245+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
@@ -221,8 +221,8 @@
   },
   "Anthropic 공식(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-25T17:24:21.696148+00:00",
-   "last_success_at": "2026-12-25T17:24:21.696148+00:00",
+   "last_run_at": "2026-12-25T23:13:49.624245+00:00",
+   "last_success_at": "2026-12-25T23:13:49.624245+00:00",
    "consecutive_failures": 0,
    "entries": 24,
    "kept": 17,
@@ -242,7 +242,7 @@
     "[노이즈 제목] - Anthropic"
    ],
    "oldest": "2026-01-21T16:14:50+00:00",
-   "newest": "2026-12-25T14:48:42+00:00",
+   "newest": "2026-12-25T21:58:17+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -251,23 +251,22 @@
   },
   "Meta AI(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-25T17:24:21.696148+00:00",
-   "last_success_at": "2026-12-25T17:24:21.696148+00:00",
+   "last_run_at": "2026-12-25T23:13:49.624245+00:00",
+   "last_success_at": "2026-12-25T23:13:49.624245+00:00",
    "consecutive_failures": 0,
-   "entries": 7,
-   "kept": 7,
+   "entries": 6,
+   "kept": 6,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 4
+    "low_relevance": 3
    },
    "filtered": [
     "Academic publishers’ book quotes to Meta revealed",
     "WorldFlow Generates Video States Before Pixels",
-    "Paper Reports WorldFlow Cuts FVD to 83.57 in Two Stages",
-    "Meta accused of seeding pirated books on torrents for 21 months"
+    "Paper Reports WorldFlow Cuts FVD to 83.57 in Two Stages"
    ],
-   "oldest": "2026-12-22T17:28:34+00:00",
+   "oldest": "2026-12-23T05:04:07+00:00",
    "newest": "2026-12-24T13:56:24+00:00",
    "at_limit": false,
    "needs_split": false,
