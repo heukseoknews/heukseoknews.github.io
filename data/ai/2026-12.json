@@ -1,5 +1,190 @@
 [
  {
+  "id": "d8cad50ab5ab6f4c",
+  "title": "CoWTracker2 Point Tracking Model",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96OHBYSVNnVHBNWHlSMFpUakF5U1Q0alUxZkl3dHkzLURMUTVTRlo3RzRfcG16bWJicFhMbEZUZ2R4UEdGcUN2S1hWakVGRVRvMjA3ZThDajlxRFc0c2h0M3NfMFF4cENqeFVHQkhvdE9LdGs0?oc=5",
+  "source": "App Developer Magazine",
+  "source_type": "media",
+  "published_at": "2026-12-26T16:01:00+00:00",
+  "collected_at": "2026-12-26T16:40:22.997366+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "model"
+  ],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "427cc53db67fce1c",
+  "title": "텍사스, AI 결혼·재산 소유 금지 추진...\"인간 아닌 제품\"",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218891",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-26T11:52:36+00:00",
+  "collected_at": "2026-12-26T16:40:22.997366+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "fcda21fceb2a7f96",
+  "title": "젠슨 황 \"네모트론으로 특화 AI 공략...범용 모델과 차별화\"",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218890",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-26T11:33:58+00:00",
+  "collected_at": "2026-12-26T16:40:22.997366+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "모델"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "29e8bc8b4482e35d",
+  "title": "4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218889",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-26T11:12:05+00:00",
+  "collected_at": "2026-12-26T16:40:22.997366+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "9d3c1817034f5baa",
+  "title": "아마존, 오픈AI·메타와 쇼핑 제휴 협상...AI 차단 전략 바꾼다",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218888",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-26T10:58:25+00:00",
+  "collected_at": "2026-12-26T16:40:22.997366+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "제휴"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Amazon",
+   "OpenAI",
+   "Meta"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "94674e7a6c84cf7c",
+  "title": "'오픈AI 올인' 소프트뱅크, 데이터센터 자회사 상장 보류...차입 부담 커져",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218887",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-26T10:46:47+00:00",
+  "collected_at": "2026-12-26T16:40:22.997366+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "상장",
+   "데이터센터"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
+  "id": "aa7ece049a864216",
+  "title": "클레이 연구소, AI 해법 나온 밀레니엄 난제 3개 '미해결' 목록서 제외",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218886",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-26T10:22:31+00:00",
+  "collected_at": "2026-12-26T16:40:22.997366+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "e99a7b0d857d37a5",
+  "title": "클로드, 7700만줄로 양자 위상수학 체계화...AI 증명 검증 체계 구축",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218885",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-26T09:38:07+00:00",
+  "collected_at": "2026-12-26T16:40:22.997366+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "7bfad5adef36f2bc",
+  "title": "클로드, 58년 전 아폴로 사진 분석...\"중국 핵폭발 포착한 듯\"",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218880",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-26T08:53:02+00:00",
+  "collected_at": "2026-12-26T16:40:22.997366+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
   "id": "3baf11937295c88e",
   "title": "한컴, AI 직원 12명이 부른 크리스마스 캐럴…‘노마디안’ 이색 마케팅",
   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43432",
