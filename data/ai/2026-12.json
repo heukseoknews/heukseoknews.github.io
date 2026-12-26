@@ -1,5 +1,352 @@
 [
  {
+  "id": "3baf11937295c88e",
+  "title": "한컴, AI 직원 12명이 부른 크리스마스 캐럴…‘노마디안’ 이색 마케팅",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43432",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-26T08:49:06+00:00",
+  "collected_at": "2026-12-26T09:07:49.584295+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "b49f6f0a2558a8c1",
+  "title": "환자가 반박하자 안전한 의료 조언마저 포기한 AI…하버드대·코넬대, 챗봇의 동조 편향 경고",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43431",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-26T08:39:38+00:00",
+  "collected_at": "2026-12-26T09:07:49.584295+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "안전"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "01a76cc06f485e26",
+  "title": "MS, AI에 윈도우 사진 앱 개발 맡겨...사람은 검증·승인",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218877",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-26T08:38:06+00:00",
+  "collected_at": "2026-12-26T09:07:49.584295+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "4c4969631d82c117",
+  "title": "미니맥스 'M4', 중국산 설계 도구로 AI 가속기 설계·검증 완료",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218881",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-26T08:25:24+00:00",
+  "collected_at": "2026-12-26T09:07:49.584295+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "도구"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "6b88a9b210c6f67d",
+  "title": "中 딥시크, 검색 API에 멀티모달 검색 기능 추가...AI 에이전트의 검색 능력, 이미지로 확",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43430",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-26T08:10:47+00:00",
+  "collected_at": "2026-12-26T09:07:49.584295+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "api",
+   "기능"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "DeepSeek"
+  ],
+  "orgs": [
+   "비전·멀티모달",
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "288a22000a88b76d",
+  "title": "코히어, 독일 '알레프 알파' 합병 완료…대서양 잇는 ‘소버린 AI’ 기업 탄생",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43429",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-26T08:02:34+00:00",
+  "collected_at": "2026-12-26T09:07:49.584295+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "합병"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "434c2a5d6b9ad1e4",
+  "title": "AI가 만든 콘텐츠, 출처부터 명확하게…中, 챗봇·업무용 AI 콘텐츠 표시 표준 추진",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43428",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-26T07:49:25+00:00",
+  "collected_at": "2026-12-26T09:07:49.584295+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "599d0a15da3dcd01",
+  "title": "앤트그룹, 오픈 모델 지능 지수 2위...중국 AI 강자로 부상",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218884",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-26T07:48:14+00:00",
+  "collected_at": "2026-12-26T09:07:49.584295+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "모델"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "766aca1292436722",
+  "title": "일본, 독자 피지컬 AI 모델 개발에 7조원 편성...전년의 2.2배",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218883",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-26T06:55:14+00:00",
+  "collected_at": "2026-12-26T09:07:49.584295+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "모델"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "83276bd096e8edb4",
+  "title": "클로드, 연간 웹 방문 508% 급증...제미나이 턱밑 추격",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218882",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-26T02:41:02+00:00",
+  "collected_at": "2026-12-26T09:07:49.584295+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Anthropic",
+   "Google·DeepMind"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "edf5908ad1cca0d5",
+  "title": "유니트리, 무술·춤 넘어 자동차 부품 공장 진출...산업용 시장 공략",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218879",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-26T02:06:03+00:00",
+  "collected_at": "2026-12-26T09:07:49.584295+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "시장"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "77fa44c69d0f8958",
+  "title": "MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218878",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-26T01:49:14+00:00",
+  "collected_at": "2026-12-26T09:07:49.584295+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [
+   "코딩"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "4dfdd8817c1321d3",
+  "title": "텐센트, 2200억 파라미터 ‘하이4.1 플래시’ 오픈 웨이트 공개…사무 업무부터 컴퓨터 제어까지",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43427",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-26T01:47:44+00:00",
+  "collected_at": "2026-12-26T09:07:49.584295+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "공개"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "6a1ac1ec8111e1fa",
+  "title": "[AI카툰] Bob, Senior IT guy - 밥, 대AI에이전트 시대 그의 선택은",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218869",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-26T01:00:00+00:00",
+  "collected_at": "2026-12-26T09:07:49.584295+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "920cd9cb7a4964b9",
+  "title": "[내면 지도 그리기] 48 Inner Mapping: 나를 찾는 지도",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218847",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-26T01:00:00+00:00",
+  "collected_at": "2026-12-26T09:07:49.584295+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "9afa591d827b691d",
+  "title": "2027년 AI는 어디로 향하는가?…스스로 진화하는 지능, 재편되는 산업, 시험대에 오른 인간의 통제권",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43426",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-26T00:56:51+00:00",
+  "collected_at": "2026-12-26T09:07:49.584295+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "b41328d61c54e820",
+  "title": "2026 was the year AI pace-quitting became a thing",
+  "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-25T23:25:29+00:00",
+  "collected_at": "2026-12-26T09:07:49.584295+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
   "id": "04129b44290d7faa",
   "title": "구글, '안티그래비티' 기능 대폭 강화...한국어 등 30개 언어 지원",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=218876",
@@ -570,6 +917,33 @@
   ],
   "orgs": [],
   "score_v2": 1
+ },
+ {
+  "id": "5a28525970d2a008",
+  "title": "Meta bought Conductor — a startup for working with AI agents",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb1BIZGM3YWJzQ2FHcFhWWEhkeTVfekZ1NmRyaktRWl9rV1pMQ1l4YjdSdFlqR0pfWHhoNHA5NnFMaEozYWl5RnFza0ZZVTN1N2daOTVBdGwxS05zQUxGNWNpUFNnNUoyckhhdU5COUZnVWo3ZGloNXpjZFBLSTRFcUxSUjJXdUNGb0RBamZYZ20ydTMzcGpORG50azFUSGpz0gGiAUFVX3lxTFBWYThyaG1CTldlVUtoX2ctdERKX3NjTm1uRDc3RmVVVUwtQmRLR2czRnlGYlVuY1dkZGljbDFGWUNxUTF1MHNzNmU1VEs2QVE5WUpPN1gySmdZOHFJVHlETGFaejc4S3RuVk94RFBST1ljWVdESWdrQzIxMGZWU3BFXzlvekxXek95UHlzdi0tZVJ0amtWNlZuR2YtaGZBbVBCQQ?oc=5",
+  "source": "MY.UA",
+  "source_type": "media",
+  "published_at": "2026-12-24T11:29:08+00:00",
+  "collected_at": "2026-12-26T09:07:49.584295+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [
+   "오픈소스·개발 도구"
+  ],
+  "tags": [
+   "startup",
+   "agent"
+  ],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
  },
  {
   "id": "cae36f6a0873027c",
