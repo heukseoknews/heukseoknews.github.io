@@ -1,5 +1,117 @@
 [
  {
+  "id": "626a9cf1fa76876d",
+  "title": "Dedicated cryptanalysis safeguards for Gemini",
+  "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+  "source": "Google DeepMind",
+  "source_type": "press",
+  "published_at": "2026-12-27T14:50:31+00:00",
+  "collected_at": "2026-12-27T17:07:41.083198+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "Google DeepMind",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "3f115999efaabc22",
+  "title": "클로드, 하네스 스스로 고쳐 성능 향상...AI 7종 모두 자기개선 성공",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218905",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-27T10:47:27+00:00",
+  "collected_at": "2026-12-27T17:07:41.083198+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "b9c565c15c10f73a",
+  "title": "가와사키 CEO \"공장 양산용 휴머노이드 경쟁은 거의 무의미\"",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218904",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-27T10:20:02+00:00",
+  "collected_at": "2026-12-27T17:07:41.083198+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "ceo"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "6aa4dea7c9f0c2b1",
+  "title": "SK하이닉스, 차세대 AI 메모리 ‘HBM4E’ 조기 양산…핀당 16Gbps 이상 구현",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43436",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-27T10:00:14+00:00",
+  "collected_at": "2026-12-27T17:07:41.083198+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "ef181dcc42250d91",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 2,
+  "cluster_lead": true
+ },
+ {
+  "id": "0ce9d574cf5bb249",
+  "title": "EU 독자 AI '유로파' 수개월 내 공개...미중 최첨단 모델 경쟁 도전",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218903",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-27T09:46:39+00:00",
+  "collected_at": "2026-12-27T17:07:41.083198+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [
+   "정책·규제·안전"
+  ],
+  "tags": [
+   "공개",
+   "eu",
+   "모델"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
   "id": "11c230b8f3759918",
   "title": "[AI 모델 신작] 텐센트의 업무용 오픈 모델·이미지 레이어 분리 AI 등 6종",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=218901",
@@ -191,7 +303,10 @@
   "relevant": false,
   "companies": [],
   "orgs": [],
-  "score_v2": 1
+  "score_v2": 1,
+  "cluster_id": "ef181dcc42250d91",
+  "cluster_size": 2,
+  "cluster_sources": 2
  },
  {
   "id": "0146833da6a0651a",
