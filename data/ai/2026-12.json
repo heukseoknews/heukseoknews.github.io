@@ -1,5 +1,66 @@
 [
  {
+  "id": "7f526381658765fe",
+  "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+  "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-27T22:15:00+00:00",
+  "collected_at": "2026-12-27T22:41:13.501013+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "bill",
+   "chip"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "20ffc8394e1413d4",
+  "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+  "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-27T19:32:22+00:00",
+  "collected_at": "2026-12-27T22:41:13.501013+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "c35754e170ee6053",
+  "title": "Asia-Pacific ends 2026 on high cyber alert",
+  "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-27T17:00:00+00:00",
+  "collected_at": "2026-12-27T22:41:13.501013+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
   "id": "626a9cf1fa76876d",
   "title": "Dedicated cryptanalysis safeguards for Gemini",
   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
@@ -18,6 +79,28 @@
   ],
   "orgs": [
    "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "2780f5689e0e7bcd",
+  "title": "World Models Overnight Hackathon",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeXV5NWJVN2dtTEpSd0RnM1VhY3p6cmpPTnFwajFsRS1kdk83SnRkSGw2QV96QlFjZERoX1RhNXR5REdmekEtUWZiRl9Rb1hIRWpVSmR1SG5XRWF4bVNtUHJGR0JsYzZLTU9MVHMxdnNBME9NQkh2dTdkc09LZGJscGo2MnV2aVhJSnJ6YjN0cG5HcDd2N0FxbmU0S1pGNy1oZ2JQYldyQQ?oc=5",
+  "source": "Superpower Daily",
+  "source_type": "media",
+  "published_at": "2026-12-27T12:44:21+00:00",
+  "collected_at": "2026-12-27T22:41:13.501013+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "model"
+  ],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "월드모델·로보틱스"
   ],
   "score_v2": 3
  },
@@ -1059,6 +1142,26 @@
   "companies": [],
   "orgs": [],
   "score_v2": 3
+ },
+ {
+  "id": "6616a4587816db7f",
+  "title": "Meta Shares Slip After Star AI Researcher Andrew Tulloch Abruptly Exits",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMSE92WVAxRFExTmVjaUJqRDJFRDh6WUx5NER1S2Ywbmo1aUJ4RWI0MmQ1RmVPanhna095UzBqRVZaNXVEM2xBUi1VekU2aW1CNHNwbWlNZE84MGNWNHVaQS12c2U3TVEzS0MzTTNzZVRVejZLMkE?oc=5",
+  "source": "BigGo Finance",
+  "source_type": "media",
+  "published_at": "2026-12-25T18:33:01+00:00",
+  "collected_at": "2026-12-27T22:41:13.501013+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [],
+  "score_v2": 2
  },
  {
   "id": "2927be95416bfa8d",
