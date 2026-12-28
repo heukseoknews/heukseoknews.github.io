@@ -1,5 +1,46 @@
 [
  {
+  "id": "20ef8f16fc8bf761",
+  "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+  "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-28T20:33:01+00:00",
+  "collected_at": "2026-12-28T21:10:52.745894+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "ef8ec742d78d6dd3",
+  "title": "2026 was the year that AI changed security forever",
+  "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+  "source": "Ars Technica",
+  "source_type": "media",
+  "published_at": "2026-12-28T13:00:38+00:00",
+  "collected_at": "2026-12-28T21:10:52.745894+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Ars Technica AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "cluster_id": "b41328d61c54e820",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 2
+ },
+ {
   "id": "1f2b4a0630adf2af",
   "title": "오픈AI, 밀레니엄 난제 'BSD 추측' 완전 증명 주장...검증 진행 중",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=218912",
@@ -182,6 +223,24 @@
    "LLM·NLP"
   ],
   "score_v2": 4
+ },
+ {
+  "id": "f1ea883f120616cf",
+  "title": "Can a word-guessing game keep AI under control?",
+  "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-28T08:55:00+00:00",
+  "collected_at": "2026-12-28T21:10:52.745894+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
  },
  {
   "id": "d42833526c8d0e81",
@@ -2267,7 +2326,11 @@
   "relevant": true,
   "companies": [],
   "orgs": [],
-  "score_v2": 2
+  "score_v2": 2,
+  "cluster_id": "b41328d61c54e820",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "cluster_lead": true
  },
  {
   "id": "04129b44290d7faa",
