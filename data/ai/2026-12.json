@@ -1,5 +1,130 @@
 [
  {
+  "id": "38c697830291ac26",
+  "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+  "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-29T23:23:56+00:00",
+  "collected_at": "2026-12-29T23:57:12.798279+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "8732c3104ae96689",
+  "title": "Who is Alexandr Wang? Meta's 29-year-old AI chief behind the leaked retreat recording",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONlUwT29QVUxlakFUeVNuMDRhN1BlREVKLXlIdU1JUEtkUGhRVXY5OGtzN1ZBVGVKTEwxbktFeTRVNWRMd1YtcWc0cGlqT1R3VGdOSnJDcTVZeEN2bHBjbFUzcERBQkpRQVRSLW5xZ1BlcTRxZkxlYTA5UHY0eFdFZUVvVTMtazVNOUIwQmMyUnNTTVplRGMwS3o1bFF3OWVYRkFEUEI5Vnc2Y3Rqb3RrYzJ2UDM?oc=5",
+  "source": "Nacionale",
+  "source_type": "media",
+  "published_at": "2026-12-29T22:43:23+00:00",
+  "collected_at": "2026-12-29T23:57:12.798279+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [],
+  "cluster_id": "4a6fbffae7ed588f",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 2
+ },
+ {
+  "id": "b41be5c457ad14e4",
+  "title": "구글, 해킹으로 제미나이 2종 코드 유출...'가중치' 탈취 여부 미공개",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218989",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-29T21:52:10+00:00",
+  "collected_at": "2026-12-29T23:57:12.798279+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "공개"
+  ],
+  "score": 4,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 4
+ },
+ {
+  "id": "824e54f134d98347",
+  "title": "[12월29일] 2026년 AI 결산 : 예상을 앞지른 기술, 시험대에 오른 산업",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218957",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-29T21:50:00+00:00",
+  "collected_at": "2026-12-29T23:57:12.798279+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "b2a690d8f4cb5acb",
+  "title": "Meta AI chief calls humans ‘retards,’ says tech renders them obsolete in 45-minute rant: report",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbXE4Mi1VdXFjaEpPTEZscF9DV3FtWXk2MG02QUlhTXI4NzJ5dVRkY3M4QVNES3ZzaEVFUnpVQUlLQXlDRkUwVFhsN2tyU0hPNEdSYVpld3VoaW9fcXRUYjBJRVE2bExOMk9FellfVVhhd1pzVzNxSHE2YnFVLW1HVUxNbnFLRW83dnJMWlA2RWJhX2VZWHNqSWtUaTNFSWJTOGVncFhmNG56TkNldnZwY2lZVlNtUlRsMlhiS0RacjdSbTlpVVpJOUc1SQ?oc=5",
+  "source": "New York Post",
+  "source_type": "media",
+  "published_at": "2026-12-29T21:16:00+00:00",
+  "collected_at": "2026-12-29T23:57:12.798279+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "05ae997afa853400",
+  "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+  "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-29T20:15:00+00:00",
+  "collected_at": "2026-12-29T23:57:12.798279+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "ceo"
+  ],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 2
+ },
+ {
   "id": "1b541ee49c9594c2",
   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
@@ -1243,6 +1368,32 @@
   "companies": [],
   "orgs": [],
   "score_v2": 2
+ },
+ {
+  "id": "4a6fbffae7ed588f",
+  "title": "Alexandr Wang Leaked Audio: What Meta's AI Chief Said",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMllWc05zYWhGMVJzWVFIMjZiLWlvQXNlTUZxNkY4VjloQXNlRUNZS05sRTh5aHVqajgwYVZiYjBZdE1sbkhiNFE1bWQtRFBVWmpiTlA2RDVzZXZRTHZnUzVJd0JyVjhqbHlMMnVETHZCMmRQOHJCTXdkcEFLcUdvbFVhU0RrQl9HM0VjVEtuMTFCWXpoclpERFh5bWs1M29wck1qcWVETW5INGVwN2VYaVRpTklBWDZ3cDNKelNKd0JOa2ptT09RNkdaWQ?oc=5",
+  "source": "explainx.ai",
+  "source_type": "media",
+  "published_at": "2026-12-29T00:00:00+00:00",
+  "collected_at": "2026-12-29T23:57:12.798279+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [
+   "음성·오디오"
+  ],
+  "cluster_id": "4a6fbffae7ed588f",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 2,
+  "cluster_lead": true
  },
  {
   "id": "d7a84cb59d02c448",
