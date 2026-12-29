@@ -1,18 +1,20 @@
 {
  "last_run": {
-  "started_at": "2026-12-28T21:10:52.745894+00:00",
-  "finished_at": "2026-12-28T21:10:56.409041+00:00",
-  "candidates": 274,
-  "added": 3,
-  "failed": [],
+  "started_at": "2026-12-29T02:06:00.464242+00:00",
+  "finished_at": "2026-12-29T02:06:03.639843+00:00",
+  "candidates": 266,
+  "added": 11,
+  "failed": [
+   "Anthropic 공식(검색)"
+  ],
   "noted": [],
   "blocked": {}
  },
  "sources": {
   "OpenAI News": {
    "ok": true,
-   "last_run_at": "2026-12-28T21:10:52.745894+00:00",
-   "last_success_at": "2026-12-28T21:10:52.745894+00:00",
+   "last_run_at": "2026-12-29T02:06:00.464242+00:00",
+   "last_success_at": "2026-12-29T02:06:00.464242+00:00",
    "consecutive_failures": 0,
    "entries": 1492,
    "kept": 62,
@@ -33,8 +35,8 @@
   },
   "Google DeepMind": {
    "ok": true,
-   "last_run_at": "2026-12-28T21:10:52.745894+00:00",
-   "last_success_at": "2026-12-28T21:10:52.745894+00:00",
+   "last_run_at": "2026-12-29T02:06:00.464242+00:00",
+   "last_success_at": "2026-12-29T02:06:00.464242+00:00",
    "consecutive_failures": 0,
    "entries": 100,
    "kept": 14,
@@ -55,8 +57,8 @@
   },
   "Hugging Face Blog": {
    "ok": true,
-   "last_run_at": "2026-12-28T21:10:52.745894+00:00",
-   "last_success_at": "2026-12-28T21:10:52.745894+00:00",
+   "last_run_at": "2026-12-29T02:06:00.464242+00:00",
+   "last_success_at": "2026-12-29T02:06:00.464242+00:00",
    "consecutive_failures": 0,
    "entries": 100,
    "kept": 29,
@@ -77,8 +79,8 @@
   },
   "NVIDIA Blog": {
    "ok": true,
-   "last_run_at": "2026-12-28T21:10:52.745894+00:00",
-   "last_success_at": "2026-12-28T21:10:52.745894+00:00",
+   "last_run_at": "2026-12-29T02:06:00.464242+00:00",
+   "last_success_at": "2026-12-29T02:06:00.464242+00:00",
    "consecutive_failures": 0,
    "entries": 18,
    "kept": 18,
@@ -108,25 +110,24 @@
   },
   "TechCrunch AI": {
    "ok": true,
-   "last_run_at": "2026-12-28T21:10:52.745894+00:00",
-   "last_success_at": "2026-12-28T21:10:52.745894+00:00",
+   "last_run_at": "2026-12-29T02:06:00.464242+00:00",
+   "last_success_at": "2026-12-29T02:06:00.464242+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 5
+    "low_relevance": 4
    },
    "filtered": [
     "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
     "Asia-Pacific ends 2026 on high cyber alert",
     "Why tech made us feel insane this year",
-    "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-    "Are we in the middle of the next crypto war?"
+    "Have your Muse talk to my Muse, and we’ll get something on the calendar"
    ],
-   "oldest": "2026-12-22T15:00:00+00:00",
-   "newest": "2026-12-28T20:33:01+00:00",
+   "oldest": "2026-12-22T15:45:15+00:00",
+   "newest": "2026-12-28T22:30:28+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -135,8 +136,8 @@
   },
   "Ars Technica AI": {
    "ok": true,
-   "last_run_at": "2026-12-28T21:10:52.745894+00:00",
-   "last_success_at": "2026-12-28T21:10:52.745894+00:00",
+   "last_run_at": "2026-12-29T02:06:00.464242+00:00",
+   "last_success_at": "2026-12-29T02:06:00.464242+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
@@ -162,15 +163,15 @@
   },
   "AI타임스": {
    "ok": true,
-   "last_run_at": "2026-12-28T21:10:52.745894+00:00",
-   "last_success_at": "2026-12-28T21:10:52.745894+00:00",
+   "last_run_at": "2026-12-29T02:06:00.464242+00:00",
+   "last_success_at": "2026-12-29T02:06:00.464242+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 14
+    "low_relevance": 13
    },
    "filtered": [
     "오픈 모델, 재학습 없이 PC 실시간 조작...'스카이다이브'보다 빠른 반응",
@@ -184,8 +185,8 @@
     "코람코 컨소, 4조 춘천 AIDC 짓는다…240MW 사업계획 통과",
     "머스크, '그록 4.8' 성능 공개...종합 지능 순위 26위서 6위로 껑충"
    ],
-   "oldest": "2026-12-26T11:52:36+00:00",
-   "newest": "2026-12-28T09:32:46+00:00",
+   "oldest": "2026-12-27T01:33:23+00:00",
+   "newest": "2026-12-29T00:55:00+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -194,15 +195,15 @@
   },
   "인공지능신문": {
    "ok": true,
-   "last_run_at": "2026-12-28T21:10:52.745894+00:00",
-   "last_success_at": "2026-12-28T21:10:52.745894+00:00",
+   "last_run_at": "2026-12-29T02:06:00.464242+00:00",
+   "last_success_at": "2026-12-29T02:06:00.464242+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 8
+    "low_relevance": 6
    },
    "filtered": [
     "박민우 포티투닷 대표 “2027년은 자율주행 가속의 해, 개발 속도와 완성도에 모든 역량 집중”",
@@ -210,12 +211,10 @@
     "티머니모빌리티, 서울 자율주행택시 호출 서비스 개시…최대 6개월 무료 이용",
     "국내 벤처기업 매출 251조원·고용 84만명…기술혁신과 경제성장 견인",
     "이스트소프트, 파일 미리보기·변환 통합 유틸리티 ‘알퀵뷰’ 출시",
-    "텐센트, 2200억 파라미터 ‘하이4.1 플래시’ 오픈 웨이트 공개…사무 업무부터 컴퓨터 제어까지",
-    "혜인, 카카오엔터프라이즈와 295억원 규모 데이터센터 공급계약…전력 인프라 사업 확대",
-    "카카오맵, 서울 버스 위치 초 단위로 제공…내년 1월 4일까지 시범 운영"
+    "텐센트, 2200억 파라미터 ‘하이4.1 플래시’ 오픈 웨이트 공개…사무 업무부터 컴퓨터 제어까지"
    ],
-   "oldest": "2026-12-24T01:50:51+00:00",
-   "newest": "2026-12-28T09:32:25+00:00",
+   "oldest": "2026-12-24T03:39:07+00:00",
+   "newest": "2026-12-29T02:04:30+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -223,39 +222,26 @@
    "kind": "rss"
   },
   "Anthropic 공식(검색)": {
-   "ok": true,
-   "last_run_at": "2026-12-28T21:10:52.745894+00:00",
+   "ok": false,
+   "last_run_at": "2026-12-29T02:06:00.464242+00:00",
    "last_success_at": "2026-12-28T21:10:52.745894+00:00",
-   "consecutive_failures": 0,
-   "entries": 15,
-   "kept": 8,
-   "skipped": {
-    "no_link": 0,
-    "no_date": 0,
-    "low_relevance": 0,
-    "junk_title": 7
-   },
-   "filtered": [
-    "[노이즈 제목] - Anthropic",
-    "[노이즈 제목] - Anthropic",
-    "[노이즈 제목] Reports",
-    "[노이즈 제목] - Anthropic",
-    "[노이즈 제목] - Anthropic",
-    "[노이즈 제목] - Anthropic",
-    "[노이즈 제목] - Anthropic"
-   ],
-   "oldest": "2026-12-16T00:22:43+00:00",
-   "newest": "2026-12-28T19:52:47+00:00",
+   "consecutive_failures": 1,
+   "entries": 0,
+   "kept": 0,
+   "skipped": {},
+   "filtered": [],
+   "oldest": null,
+   "newest": null,
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
-   "error": null,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: <url>",
    "kind": "search"
   },
   "Meta AI(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-28T21:10:52.745894+00:00",
-   "last_success_at": "2026-12-28T21:10:52.745894+00:00",
+   "last_run_at": "2026-12-29T02:06:00.464242+00:00",
+   "last_success_at": "2026-12-29T02:06:00.464242+00:00",
    "consecutive_failures": 0,
    "entries": 3,
    "kept": 3,

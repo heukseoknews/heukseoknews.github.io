@@ -1,5 +1,236 @@
 [
  {
+  "id": "fb8fcae61f6f445a",
+  "title": "中, 인공지능 기본법 제정 본격화…81개 조항에 산업 육성부터 안전관리·법적 책임까지",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43465",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-29T02:04:30+00:00",
+  "collected_at": "2026-12-29T02:06:00.464242+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [
+   "업계·투자 동향"
+  ],
+  "tags": [
+   "기본법",
+   "육성",
+   "안전"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
+  "id": "7ca48dd4b00ea9f2",
+  "title": "\"처음부터 학습할 필요 없다\"…AMD, 범용 AI를 국가별 언어·문화 특화 모델로 전환",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43464",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-29T01:44:53+00:00",
+  "collected_at": "2026-12-29T02:06:00.464242+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "모델"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "8f5750dc6c818429",
+  "title": "코드 작성 넘어 소프트웨어 구조까지 재설계…알리바바, AI 코딩 에이전트 고도화",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43463",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-29T01:35:17+00:00",
+  "collected_at": "2026-12-29T02:06:00.464242+00:00",
+  "category": "오픈소스·개발 도구",
+  "sub_categories": [
+   "업계·투자 동향"
+  ],
+  "tags": [
+   "고도화",
+   "코딩"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "Alibaba"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "7e64d845811cf6ea",
+  "title": "하이퍼엑셀, 삼성 4나노 AI 추론 반도체 양산 추진…태국 실증으로 글로벌 시장 공략",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43462",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-29T01:10:13+00:00",
+  "collected_at": "2026-12-29T02:06:00.464242+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "실증",
+   "반도체",
+   "시장"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "1adfd361d91601ed",
+  "title": "함저협, AI 활용 음악 등록 기준 마련…“AI 기업도 학습에 사용한 음악 밝혀야”",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218942",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-29T00:55:00+00:00",
+  "collected_at": "2026-12-29T02:06:00.464242+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "27224bb7283a77ed",
+  "title": "엔비디아, 반도체 공급 넘어 AI 인프라 직접 투자…인도 기가와트급 AI 팩토리 구축 나선다",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43461",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-29T00:53:53+00:00",
+  "collected_at": "2026-12-29T02:06:00.464242+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "투자",
+   "AI 팩토리",
+   "반도체"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "fddfd32d6b0c1bbc",
+  "title": "가상 도로서 3만 번 운전하며 스스로 진화한 자율주행 AI…KAIST, 엔비디아 국제대회 혁신상",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43460",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-29T00:23:25+00:00",
+  "collected_at": "2026-12-29T02:06:00.464242+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "NVIDIA"
+  ],
+  "orgs": [
+   "월드모델·로보틱스"
+  ],
+  "score_v2": 2
+ },
+ {
+  "id": "154179a061daf478",
+  "title": "[AI리더의 서가] AI를 어떻게 통제할 것인가",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218776",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-29T00:00:00+00:00",
+  "collected_at": "2026-12-29T02:06:00.464242+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "d7a84cb59d02c448",
+  "title": "AI 답변의 근거를 원기록까지 추적한다…와이와이소프트, 과기정통부 ICT 혁신제품 지정",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43458",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-28T23:36:05+00:00",
+  "collected_at": "2026-12-29T02:06:00.464242+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "과기정통부"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "758f553da310a2db",
+  "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+  "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-28T22:30:28+00:00",
+  "collected_at": "2026-12-29T02:06:00.464242+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "40881f7715b30c88",
+  "title": "[12월28일] \"AI가 발전하는 동안 잠이나 자라\"...'대수면 이론'이 화제인 이유",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218913",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2026-12-28T22:00:00+00:00",
+  "collected_at": "2026-12-29T02:06:00.464242+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
   "id": "20ef8f16fc8bf761",
   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
