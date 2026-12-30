@@ -1,9 +1,9 @@
 {
  "last_run": {
-  "started_at": "2026-12-30T09:56:21.683177+00:00",
-  "finished_at": "2026-12-30T09:56:25.088595+00:00",
-  "candidates": 276,
-  "added": 68,
+  "started_at": "2026-12-30T18:05:03.792727+00:00",
+  "finished_at": "2026-12-30T18:05:07.886292+00:00",
+  "candidates": 277,
+  "added": 6,
   "failed": [],
   "noted": [],
   "blocked": {}
@@ -11,8 +11,8 @@
  "sources": {
   "OpenAI News": {
    "ok": true,
-   "last_run_at": "2026-12-30T09:56:21.683177+00:00",
-   "last_success_at": "2026-12-30T09:56:21.683177+00:00",
+   "last_run_at": "2026-12-30T18:05:03.792727+00:00",
+   "last_success_at": "2026-12-30T18:05:03.792727+00:00",
    "consecutive_failures": 0,
    "entries": 1492,
    "kept": 59,
@@ -33,8 +33,8 @@
   },
   "Google DeepMind": {
    "ok": true,
-   "last_run_at": "2026-12-30T09:56:21.683177+00:00",
-   "last_success_at": "2026-12-30T09:56:21.683177+00:00",
+   "last_run_at": "2026-12-30T18:05:03.792727+00:00",
+   "last_success_at": "2026-12-30T18:05:03.792727+00:00",
    "consecutive_failures": 0,
    "entries": 100,
    "kept": 14,
@@ -55,16 +55,16 @@
   },
   "Hugging Face Blog": {
    "ok": true,
-   "last_run_at": "2026-12-30T09:56:21.683177+00:00",
-   "last_success_at": "2026-12-30T09:56:21.683177+00:00",
+   "last_run_at": "2026-12-30T18:05:03.792727+00:00",
+   "last_success_at": "2026-12-30T18:05:03.792727+00:00",
    "consecutive_failures": 0,
    "entries": 100,
-   "kept": 29,
+   "kept": 27,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0,
-    "too_old": 71
+    "too_old": 73
    },
    "filtered": [],
    "oldest": "2026-08-21T00:00:00+00:00",
@@ -77,8 +77,8 @@
   },
   "NVIDIA Blog": {
    "ok": true,
-   "last_run_at": "2026-12-30T09:56:21.683177+00:00",
-   "last_success_at": "2026-12-30T09:56:21.683177+00:00",
+   "last_run_at": "2026-12-30T18:05:03.792727+00:00",
+   "last_success_at": "2026-12-30T18:05:03.792727+00:00",
    "consecutive_failures": 0,
    "entries": 18,
    "kept": 18,
@@ -108,8 +108,8 @@
   },
   "TechCrunch AI": {
    "ok": true,
-   "last_run_at": "2026-12-30T09:56:21.683177+00:00",
-   "last_success_at": "2026-12-30T09:56:21.683177+00:00",
+   "last_run_at": "2026-12-30T18:05:03.792727+00:00",
+   "last_success_at": "2026-12-30T18:05:03.792727+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
@@ -124,8 +124,8 @@
     "Asia-Pacific ends 2026 on high cyber alert",
     "Why tech made us feel insane this year"
    ],
-   "oldest": "2026-12-23T18:12:10+00:00",
-   "newest": "2026-12-30T00:02:26+00:00",
+   "oldest": "2026-12-23T18:51:10+00:00",
+   "newest": "2026-12-30T15:27:00+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -134,8 +134,8 @@
   },
   "Ars Technica AI": {
    "ok": true,
-   "last_run_at": "2026-12-30T09:56:21.683177+00:00",
-   "last_success_at": "2026-12-30T09:56:21.683177+00:00",
+   "last_run_at": "2026-12-30T18:05:03.792727+00:00",
+   "last_success_at": "2026-12-30T18:05:03.792727+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
@@ -161,8 +161,8 @@
   },
   "AI타임스": {
    "ok": true,
-   "last_run_at": "2026-12-30T09:56:21.683177+00:00",
-   "last_success_at": "2026-12-30T09:56:21.683177+00:00",
+   "last_run_at": "2026-12-30T18:05:03.792727+00:00",
+   "last_success_at": "2026-12-30T18:05:03.792727+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
@@ -190,25 +190,24 @@
   },
   "인공지능신문": {
    "ok": true,
-   "last_run_at": "2026-12-30T09:56:21.683177+00:00",
-   "last_success_at": "2026-12-30T09:56:21.683177+00:00",
+   "last_run_at": "2026-12-30T18:05:03.792727+00:00",
+   "last_success_at": "2026-12-30T18:05:03.792727+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 5
+    "low_relevance": 4
    },
    "filtered": [
     "\"500번 옷 바꿔도 모나리자의 미소는 그대로\"…알리바바, ‘큐웬 이미지 3.5’ 공개",
-    "100번 수정해도 이미지 일관성 유지…알리바바, 시각 지능 강화한 ‘큐웬 이미지 3.5’ 공개",
     "딥테크 사업화 이끌 민간 연구개발 거점 육성…과기정통부, 우수 기업부설연구소 30곳 지정",
     "어드밴텍·인하대, 글로벌 산학협력 ‘이노웍스’ 2026년 하반기 과정 성료",
     "박민우 포티투닷 대표 “2027년은 자율주행 가속의 해, 개발 속도와 완성도에 모든 역량 집중”"
    ],
    "oldest": "2026-12-28T08:08:05+00:00",
-   "newest": "2026-12-30T09:53:28+00:00",
+   "newest": "2026-12-30T10:24:15+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -217,8 +216,8 @@
   },
   "Anthropic 공식(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-30T09:56:21.683177+00:00",
-   "last_success_at": "2026-12-30T09:56:21.683177+00:00",
+   "last_run_at": "2026-12-30T18:05:03.792727+00:00",
+   "last_success_at": "2026-12-30T18:05:03.792727+00:00",
    "consecutive_failures": 0,
    "entries": 7,
    "kept": 1,
@@ -237,7 +236,7 @@
     "[노이즈 제목] - Anthropic"
    ],
    "oldest": "2026-12-16T00:22:43+00:00",
-   "newest": "2026-12-30T08:17:33+00:00",
+   "newest": "2026-12-30T17:15:36+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -246,11 +245,11 @@
   },
   "Meta AI(검색)": {
    "ok": true,
-   "last_run_at": "2026-12-30T09:56:21.683177+00:00",
-   "last_success_at": "2026-12-30T09:56:21.683177+00:00",
+   "last_run_at": "2026-12-30T18:05:03.792727+00:00",
+   "last_success_at": "2026-12-30T18:05:03.792727+00:00",
    "consecutive_failures": 0,
-   "entries": 15,
-   "kept": 15,
+   "entries": 18,
+   "kept": 18,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
@@ -260,8 +259,8 @@
     "Paper: Code2Pref Builds Image Reward Data From SVG Code",
     "Leaked Audio Catches Meta’s Alexandr Wang Calling Humans “Stupid”"
    ],
-   "oldest": "2026-12-27T12:44:21+00:00",
-   "newest": "2026-12-30T08:38:11+00:00",
+   "oldest": "2026-12-29T04:52:10+00:00",
+   "newest": "2026-12-30T14:17:00+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,

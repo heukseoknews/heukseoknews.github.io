@@ -1,5 +1,96 @@
 [
  {
+  "id": "fd4f1e2541cf0cd0",
+  "title": "How to get the AI pop-ups in your Google Docs to go away",
+  "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+  "source": "TechCrunch",
+  "source_type": "media",
+  "published_at": "2026-12-30T15:27:00+00:00",
+  "collected_at": "2026-12-30T18:05:03.792727+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "TechCrunch AI",
+  "relevant": true,
+  "companies": [
+   "Google·DeepMind"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "8b2c1af96f6ff4a9",
+  "title": "AI Will Replace Human ‘Retards’: Mullet-Sporting Meta Exec Goes On Profanity-Laced Tirade At Private Retreat",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNR0tBTHpRWlFwNmZ0cEtxM2VmYlFtTHZ4WUdHLXRHM3FnOXZvQ0xVT1J1SXlTdWxOUm1EQTNtbWdtVlAwamJ2cFZORjJoSmhOYmYwM2tJR2dyOGZHczdNeFRmazNFWWw4VXA1TGliR055UTVHMlBTM0NWeFI2dDc5TC1WOFNyNEdDU2k3WlpvY2lZbGdRTDdjTl9fLVZuMjc5MTJhX1FxRklUNGxQM3ZiLVY5QWQ0bUsxaTA0bHczTEMtVUcxdnBPY0FjTk9qUTEwOWpnRmp3dF9wMjBlMUFKdHREVDFid0NRWDI5RFUwbzJ0Y1k?oc=5",
+  "source": "The Daily Caller",
+  "source_type": "media",
+  "published_at": "2026-12-30T14:17:00+00:00",
+  "collected_at": "2026-12-30T18:05:03.792727+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "93206bf0976bb846",
+  "title": "Meta AI chief Alexandr Wang calls humans “retarded” in leaked audio",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRjN0Ny1oY3Z1OWw4S2Vqa3NSNFBRU1g0ZGRUOWkwUjRLZlg3Z2t5dHp3S3RTUU5KZTBaWXhKa2ZIQTF5VS1FQ3NQSU1TTGlBRnZ6dXZDemFwaVJxS3FiNWtIZDFDODRFOTlVS2U0akE3d3hBdF90bjRsYVRybldXYUZOTGpGLWstTE9pQ2tHWVFxTUxKZXfSAZYBQVVfeXFMT0YzdDctaGN2dTlsOEtlamtzUjRQUVNYNGRkVDlpMFI0S2ZYN2dreXR6d0t0U1FOSmUwWll4SmtmSEExeVUtRUNzUElNU0xpQUZ2enV2Q3phcGlScUtxYjVrSGQxQzg0RTk5VUtlNGpBN3d4QXRfdG40bGFUcm5XV2FGTkxqRi1rLUxPaUNrR1lRcU1MSmV3?oc=5",
+  "source": "Harici",
+  "source_type": "media",
+  "published_at": "2026-12-30T11:44:37+00:00",
+  "collected_at": "2026-12-30T18:05:03.792727+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [
+   "음성·오디오"
+  ],
+  "cluster_id": "4a6fbffae7ed588f",
+  "cluster_size": 15,
+  "cluster_sources": 15,
+  "score_v2": 3
+ },
+ {
+  "id": "af511e5977fe5038",
+  "title": "여러 토큰을 한 번에 생성·검증한다…래블업, 독자 디퓨전 언어모델 ‘미르’ 공개",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43499",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-12-30T10:24:15+00:00",
+  "collected_at": "2026-12-30T18:05:03.792727+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "공개",
+   "모델"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "cluster_id": "12b6680eec91f8fa",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "score_v2": 3
+ },
+ {
   "id": "55ce7ebbeda68214",
   "title": "\"500번 옷 바꿔도 모나리자의 미소는 그대로\"…알리바바, ‘큐웬 이미지 3.5’ 공개",
   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43498",
@@ -252,8 +343,8 @@
   ],
   "orgs": [],
   "cluster_id": "4a6fbffae7ed588f",
-  "cluster_size": 12,
-  "cluster_sources": 12,
+  "cluster_size": 15,
+  "cluster_sources": 15,
   "score_v2": 3
  },
  {
@@ -369,8 +460,8 @@
    "음성·오디오"
   ],
   "cluster_id": "4a6fbffae7ed588f",
-  "cluster_size": 12,
-  "cluster_sources": 12,
+  "cluster_size": 15,
+  "cluster_sources": 15,
   "score_v2": 3
  },
  {
@@ -392,6 +483,29 @@
   "companies": [],
   "orgs": [],
   "score_v2": 1
+ },
+ {
+  "id": "24f85e391198dde6",
+  "title": "Meta AI chief Alexandr Wang apologizes over leaked slur and job-replacement claims",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV0JaemNyTzhOUGRENzdtMUFOTF9iaTNOOUl4bEVnX1dRMUVpSGh0T3ZLUWpzM3R3MHkxN0FFbHlyeW84VV9XOGZMNmZvNEhwRjE5THA1eGJfdWJIM0VDc3F4Ty1iY0NLUnFaU2FSTTQyY2JzQVA3czRNM1Q1VUZfbjJqS0hIR2w0b29GeXZ3UE9IVWZ1OGhmUzVIYUozc3JkNU1lVkJ3ci1HaU5FMWxVTHVPRHZ6dWM?oc=5",
+  "source": "Jang",
+  "source_type": "media",
+  "published_at": "2026-12-30T08:00:19+00:00",
+  "collected_at": "2026-12-30T18:05:03.792727+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [],
+  "cluster_id": "4a6fbffae7ed588f",
+  "cluster_size": 15,
+  "cluster_sources": 15,
+  "score_v2": 3
  },
  {
   "id": "2e3b121e6593f972",
@@ -457,8 +571,33 @@
   ],
   "orgs": [],
   "cluster_id": "4a6fbffae7ed588f",
-  "cluster_size": 12,
-  "cluster_sources": 12,
+  "cluster_size": 15,
+  "cluster_sources": 15,
+  "score_v2": 3
+ },
+ {
+  "id": "11c403e75f398508",
+  "title": "Alexandr Wang Apologises After Calling Humans ‘Stupid’ in Leaked Meta AI Audio",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa0xqenFrUnVubVJkQ2NKN1Q1ZVd2dFZvc29zaVdJUUR2RlpNOW9meHMzMWNFdHZ1NFpMWENJaTBIb25PMXBSSkZTRi1jX1B5eTY2SlEyb0kwWG1oV254UWhHam1XOXlMOVdqMW5nV0xaY1h4U0JxbHZ5YnZaanczY2s0bjFpOXFRWTZUcjE2SGtPVjczS2xYYlFiN2RRbGNFVVVkTXdfd0VOTlAwQnpucmFvYnluMEdJMlHSAcIBQVVfeXFMUGppRGZuS3dnanBLRExuOEoyby16Slk5c09RbW52YmtWdjBCNG1HR2RCVkk5bmN3UDlDWGQ2aXVrQ2RHQ2lkWHJZYUZsT0RMeTZ6LTVIdVJoT0U0VTdKX2dBWTA0R2hYRmF1U1Q1MFB2dUxNWVVhdlU5T0tqSGJia1FrVTVZdC14b0xHMjZlcTlTYmZETWxyZDhTZ2lFNWtNN2I3OElRbGJFOThROWlDNHc2X1ZyOEVvM3dmVWZianBFeEE?oc=5",
+  "source": "within nigeria",
+  "source_type": "media",
+  "published_at": "2026-12-30T07:42:35+00:00",
+  "collected_at": "2026-12-30T18:05:03.792727+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "Meta AI(검색)",
+  "relevant": true,
+  "companies": [
+   "Meta"
+  ],
+  "orgs": [
+   "음성·오디오"
+  ],
+  "cluster_id": "4a6fbffae7ed588f",
+  "cluster_size": 15,
+  "cluster_sources": 15,
   "score_v2": 3
  },
  {
@@ -536,8 +675,8 @@
   ],
   "orgs": [],
   "cluster_id": "4a6fbffae7ed588f",
-  "cluster_size": 12,
-  "cluster_sources": 12,
+  "cluster_size": 15,
+  "cluster_sources": 15,
   "score_v2": 3
  },
  {
@@ -708,8 +847,8 @@
   ],
   "orgs": [],
   "cluster_id": "4a6fbffae7ed588f",
-  "cluster_size": 12,
-  "cluster_sources": 12,
+  "cluster_size": 15,
+  "cluster_sources": 15,
   "score_v2": 3
  },
  {
@@ -755,8 +894,8 @@
    "음성·오디오"
   ],
   "cluster_id": "4a6fbffae7ed588f",
-  "cluster_size": 12,
-  "cluster_sources": 12,
+  "cluster_size": 15,
+  "cluster_sources": 15,
   "score_v2": 1
  },
  {
@@ -800,8 +939,8 @@
   ],
   "orgs": [],
   "cluster_id": "4a6fbffae7ed588f",
-  "cluster_size": 12,
-  "cluster_sources": 12,
+  "cluster_size": 15,
+  "cluster_sources": 15,
   "score_v2": 3
  },
  {
@@ -968,7 +1107,11 @@
   "orgs": [
    "LLM·NLP"
   ],
-  "score_v2": 3
+  "score_v2": 3,
+  "cluster_id": "12b6680eec91f8fa",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "cluster_lead": true
  },
  {
   "id": "a54b6beb881ef6d7",
@@ -1323,8 +1466,8 @@
    "음성·오디오"
   ],
   "cluster_id": "4a6fbffae7ed588f",
-  "cluster_size": 12,
-  "cluster_sources": 12,
+  "cluster_size": 15,
+  "cluster_sources": 15,
   "score_v2": 3
  },
  {
@@ -1366,8 +1509,8 @@
   ],
   "orgs": [],
   "cluster_id": "4a6fbffae7ed588f",
-  "cluster_size": 12,
-  "cluster_sources": 12,
+  "cluster_size": 15,
+  "cluster_sources": 15,
   "score_v2": 3
  },
  {
@@ -1447,8 +1590,8 @@
   ],
   "orgs": [],
   "cluster_id": "4a6fbffae7ed588f",
-  "cluster_size": 12,
-  "cluster_sources": 12,
+  "cluster_size": 15,
+  "cluster_sources": 15,
   "score_v2": 3
  },
  {
@@ -1488,8 +1631,8 @@
   ],
   "orgs": [],
   "cluster_id": "4a6fbffae7ed588f",
-  "cluster_size": 12,
-  "cluster_sources": 12,
+  "cluster_size": 15,
+  "cluster_sources": 15,
   "score_v2": 3
  },
  {
@@ -2850,8 +2993,8 @@
    "음성·오디오"
   ],
   "cluster_id": "4a6fbffae7ed588f",
-  "cluster_size": 12,
-  "cluster_sources": 12,
+  "cluster_size": 15,
+  "cluster_sources": 15,
   "score_v2": 3,
   "cluster_lead": true
  },
