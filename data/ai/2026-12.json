@@ -7719,7 +7719,10 @@
    "LLM·NLP",
    "월드모델·로보틱스"
   ],
-  "score_v2": 3
+  "score_v2": 3,
+  "cluster_id": "84bb60ced1614eb2",
+  "cluster_size": 2,
+  "cluster_sources": 2
  },
  {
   "id": "5c276514667b6100",
@@ -7907,7 +7910,11 @@
   "relevant": true,
   "companies": [],
   "orgs": [],
-  "score_v2": 3
+  "score_v2": 3,
+  "cluster_id": "84bb60ced1614eb2",
+  "cluster_size": 2,
+  "cluster_sources": 2,
+  "cluster_lead": true
  },
  {
   "id": "3c915f9cef09bf34",
