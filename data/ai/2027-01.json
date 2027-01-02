@@ -1,5 +1,334 @@
 [
  {
+  "id": "7a80bc7b090142a2",
+  "title": "세계 최대 AI 데이터센터는 머스크의 '콜로서스 2'...오픈AI·메타 추격",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=219117",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2027-01-02T08:47:27+00:00",
+  "collected_at": "2027-01-02T09:38:08.737025+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "데이터센터"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI",
+   "Meta"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "5ff2e25520fa4afc",
+  "title": "소비자용 SSD 가격 1분기 하락 전망...D램·PC 가격은 상승세",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=219115",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2027-01-02T08:21:57+00:00",
+  "collected_at": "2027-01-02T09:38:08.737025+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
+  "id": "5d18b3fb2491a476",
+  "title": "10년 전 GPU 4개로 딥시크 최신 모델 구동...CUDA 없이 추론",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=219108",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2027-01-02T07:38:08+00:00",
+  "collected_at": "2027-01-02T09:38:08.737025+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "신모델",
+   "cuda",
+   "gpu"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [
+   "DeepSeek"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "15aec6f58832bf2d",
+  "title": "지능은 국경을 넘고 부는 소수 국가에 쌓인다…AI 시대 과세 주권 전쟁",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43529",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2027-01-02T07:25:35+00:00",
+  "collected_at": "2027-01-02T09:38:08.737025+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "46fb94b5b4465191",
+  "title": "'AI 녹음기' 플라우드 해킹...사용자 녹음·녹취록·AI 요약 노출",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=219110",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2027-01-02T07:18:40+00:00",
+  "collected_at": "2027-01-02T09:38:08.737025+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "394bb89e3a575512",
+  "title": "리플렉션, AI 성능 99% 유지하며 추론 GPU 절반으로 줄여",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=219113",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2027-01-02T07:03:32+00:00",
+  "collected_at": "2027-01-02T09:38:08.737025+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "gpu"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "9ce892481dc06a04",
+  "title": "인공지능의 인간 통제권, 기술적 약속에서 법적 의무로...프런티어 AI 안전 규제의 새로운 국면",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43528",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2027-01-02T06:40:59+00:00",
+  "collected_at": "2027-01-02T09:38:08.737025+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "규제",
+   "안전"
+  ],
+  "score": 3,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
+  "id": "bfc8d8f77717b438",
+  "title": "아르시, 19일 만에 학습한 4260억 매개변수 오픈 모델 공개",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=219111",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2027-01-02T06:22:53+00:00",
+  "collected_at": "2027-01-02T09:38:08.737025+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "공개",
+   "모델"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "cb9fed32da98baa9",
+  "title": "“게임이 초지능 발전을 이끌 것”…마이크로소프트 Xbox 샤르마 CEO, AI로 게임 제작 장벽 붕괴",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=43527",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2027-01-02T06:19:44+00:00",
+  "collected_at": "2027-01-02T09:38:08.737025+00:00",
+  "category": "업계·투자 동향",
+  "sub_categories": [],
+  "tags": [
+   "ceo"
+  ],
+  "score": 2,
+  "feed_name": "인공지능신문",
+  "relevant": true,
+  "companies": [
+   "Microsoft"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "3d007969fdebdcd1",
+  "title": "중국, AI 기본법 초안 공개...위험 AI 가동 중단·파기 권한",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=219106",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2027-01-02T02:03:52+00:00",
+  "collected_at": "2027-01-02T09:38:08.737025+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [
+   "모델·제품 출시"
+  ],
+  "tags": [
+   "기본법",
+   "공개",
+   "위험"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 4
+ },
+ {
+  "id": "c7739e262a98bcad",
+  "title": "앤트로픽, 잇단 개인정보 수집 사고 사과...전면 감사 착수",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=219114",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2027-01-02T01:46:14+00:00",
+  "collected_at": "2027-01-02T09:38:08.737025+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "개인정보"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "f6b185ddbcfe9d70",
+  "title": "미 민주당 차기 하원의장 \"첨단 AI 개발 일시 중단해야\"",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=219105",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2027-01-02T01:12:56+00:00",
+  "collected_at": "2027-01-02T09:38:08.737025+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "6ec1ba18e37ff175",
+  "title": "[AI카툰] Bob, Senior IT guy - 밥, 역사는 반복되나?",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=219094",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2027-01-02T01:00:00+00:00",
+  "collected_at": "2027-01-02T09:38:08.737025+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "4134d9b4798bb21e",
+  "title": "클로드, 최신 모델일수록 사용자 추적에 적극적...25회 모두 구현",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=219112",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2027-01-02T00:48:27+00:00",
+  "collected_at": "2027-01-02T09:38:08.737025+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [
+   "신모델"
+  ],
+  "score": 3,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "Anthropic"
+  ],
+  "orgs": [
+   "LLM·NLP"
+  ],
+  "score_v2": 3
+ },
+ {
+  "id": "909ca7691eda608e",
+  "title": "오픈AI, '리만 가설 확장판' 증명 주장...MIT 교수 기계 검증 통과",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=219109",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2027-01-02T00:17:15+00:00",
+  "collected_at": "2027-01-02T09:38:08.737025+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "OpenAI"
+  ],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "6488edcba15420e2",
+  "title": "중국 연구진, 드론으로 영농형 태양광 입지 분석…일사량 예측 오차 4.28%",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=219074",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2027-01-02T00:05:00+00:00",
+  "collected_at": "2027-01-02T09:38:08.737025+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": false,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 1
+ },
+ {
   "id": "0726919c97c250a7",
   "title": "LG전자, CES서 자동차 AI '온스파이어' 공개...엔비디아·퀄컴·구글과 협력",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=219107",
