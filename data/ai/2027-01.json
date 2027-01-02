@@ -1,5 +1,83 @@
 [
  {
+  "id": "7297b0ab873075a3",
+  "title": "머스크 \"그록으로 경쟁 AI 개발 허용\"...증류는 금지",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=219121",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2027-01-02T10:51:31+00:00",
+  "collected_at": "2027-01-02T17:06:48.445769+00:00",
+  "category": "모델·제품 출시",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "xAI"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "e4a53a8bcda42f97",
+  "title": "LG CNS, 사이버침해 여파 지속...LG AI연구원도 임직원 개인정보 유출",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=219118",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2027-01-02T10:23:38+00:00",
+  "collected_at": "2027-01-02T17:06:48.445769+00:00",
+  "category": "정책·규제·안전",
+  "sub_categories": [],
+  "tags": [
+   "개인정보"
+  ],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [
+   "LG AI연구원"
+  ],
+  "orgs": [],
+  "score_v2": 3
+ },
+ {
+  "id": "5f64e86b0e01bfaa",
+  "title": "\"AI 시대 유토피아와 디스토피아 가르는 것은 부의 분배\"",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=219120",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2027-01-02T10:22:18+00:00",
+  "collected_at": "2027-01-02T17:06:48.445769+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
+  "id": "4d1790481f21a0b2",
+  "title": "'확률적 앵무새'라던 AI, 창의력도 인간 능가할 가능성 보여",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=219119",
+  "source": "AI타임스",
+  "source_type": "media",
+  "published_at": "2027-01-02T09:44:25+00:00",
+  "collected_at": "2027-01-02T17:06:48.445769+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "AI타임스",
+  "relevant": true,
+  "companies": [],
+  "orgs": [],
+  "score_v2": 2
+ },
+ {
   "id": "7a80bc7b090142a2",
   "title": "세계 최대 AI 데이터센터는 머스크의 '콜로서스 2'...오픈AI·메타 추격",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=219117",
